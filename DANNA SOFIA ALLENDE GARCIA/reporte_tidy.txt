@@ -1,0 +1,35 @@
+Ejecutando tidy en Cursos_ponencias.html ... 
+line 9 column 101 - Warning: unescaped & or unknown entity "&display"
+line 3 column 5 - Warning: inserting missing 'title' element
+line 45 column 17 - Warning: <a> attribute "href" lacks value
+line 55 column 17 - Warning: <a> attribute "href" lacks value
+line 65 column 17 - Warning: <a> attribute "href" lacks value
+line 75 column 17 - Warning: <a> attribute "href" lacks value
+line 85 column 17 - Warning: <a> attribute "href" lacks value
+line 96 column 17 - Warning: <a> attribute "href" lacks value
+line 106 column 17 - Warning: <a> attribute "href" lacks value
+line 116 column 17 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en Inicio.html ... 
+line 9 column 101 - Warning: unescaped & or unknown entity "&display"
+line 3 column 5 - Warning: inserting missing 'title' element
+line 70 column 17 - Warning: <a> attribute "href" lacks value
+line 72 column 17 - Warning: <a> attribute "href" lacks value
+line 73 column 17 - Warning: <a> attribute "href" lacks value
+line 74 column 17 - Warning: <a> attribute "href" lacks value
+line 78 column 17 - Warning: <a> attribute "href" lacks value
+line 81 column 17 - Warning: <a> attribute "href" lacks value
+line 84 column 17 - Warning: <a> attribute "href" lacks value
+line 87 column 17 - Warning: <a> attribute "href" lacks value
+line 93 column 17 - Warning: <a> attribute "href" lacks value
+line 96 column 17 - Warning: <a> attribute "href" lacks value
+line 99 column 17 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en Registro.html ... 
+line 9 column 101 - Warning: unescaped & or unknown entity "&display"
+line 39 column 13 - Warning: missing </h2> before </h1>
+line 39 column 43 - Warning: discarding unexpected </h1>
+line 3 column 5 - Warning: inserting missing 'title' element
+line 100 column 17 - Warning: <a> attribute "href" lacks value
+line 103 column 17 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en Cursos_ponencias.html ... 
+Ejecutando tidy en Inicio.html ... 
+Ejecutando tidy en Registro.html ... 

@@ -1,0 +1,132 @@
+Ejecutando tidy en actualizacion-medica.html ... 
+line 13 column 192 - Warning: unescaped & or unknown entity "&family"
+line 13 column 210 - Warning: unescaped & or unknown entity "&family"
+line 13 column 264 - Warning: unescaped & or unknown entity "&family"
+line 13 column 296 - Warning: unescaped & or unknown entity "&family"
+line 13 column 443 - Warning: unescaped & or unknown entity "&family"
+line 13 column 465 - Warning: unescaped & or unknown entity "&family"
+line 13 column 513 - Warning: unescaped & or unknown entity "&family"
+line 13 column 541 - Warning: unescaped & or unknown entity "&family"
+line 13 column 674 - Warning: unescaped & or unknown entity "&family"
+line 13 column 687 - Warning: unescaped & or unknown entity "&family"
+line 13 column 734 - Warning: unescaped & or unknown entity "&family"
+line 13 column 760 - Warning: unescaped & or unknown entity "&family"
+line 13 column 781 - Warning: unescaped & or unknown entity "&display"
+line 19 column 13 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en cursos.html ... 
+line 13 column 192 - Warning: unescaped & or unknown entity "&family"
+line 13 column 210 - Warning: unescaped & or unknown entity "&family"
+line 13 column 264 - Warning: unescaped & or unknown entity "&family"
+line 13 column 296 - Warning: unescaped & or unknown entity "&family"
+line 13 column 443 - Warning: unescaped & or unknown entity "&family"
+line 13 column 465 - Warning: unescaped & or unknown entity "&family"
+line 13 column 513 - Warning: unescaped & or unknown entity "&family"
+line 13 column 541 - Warning: unescaped & or unknown entity "&family"
+line 13 column 674 - Warning: unescaped & or unknown entity "&family"
+line 13 column 687 - Warning: unescaped & or unknown entity "&family"
+line 13 column 734 - Warning: unescaped & or unknown entity "&family"
+line 13 column 760 - Warning: unescaped & or unknown entity "&family"
+line 13 column 781 - Warning: unescaped & or unknown entity "&display"
+line 19 column 13 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en expertos.html ... 
+line 13 column 192 - Warning: unescaped & or unknown entity "&family"
+line 13 column 210 - Warning: unescaped & or unknown entity "&family"
+line 13 column 264 - Warning: unescaped & or unknown entity "&family"
+line 13 column 296 - Warning: unescaped & or unknown entity "&family"
+line 13 column 443 - Warning: unescaped & or unknown entity "&family"
+line 13 column 465 - Warning: unescaped & or unknown entity "&family"
+line 13 column 513 - Warning: unescaped & or unknown entity "&family"
+line 13 column 541 - Warning: unescaped & or unknown entity "&family"
+line 13 column 674 - Warning: unescaped & or unknown entity "&family"
+line 13 column 687 - Warning: unescaped & or unknown entity "&family"
+line 13 column 734 - Warning: unescaped & or unknown entity "&family"
+line 13 column 760 - Warning: unescaped & or unknown entity "&family"
+line 13 column 781 - Warning: unescaped & or unknown entity "&display"
+line 19 column 13 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en interdise¤o2026.html ... 
+line 13 column 192 - Warning: unescaped & or unknown entity "&family"
+line 13 column 210 - Warning: unescaped & or unknown entity "&family"
+line 13 column 264 - Warning: unescaped & or unknown entity "&family"
+line 13 column 296 - Warning: unescaped & or unknown entity "&family"
+line 13 column 443 - Warning: unescaped & or unknown entity "&family"
+line 13 column 465 - Warning: unescaped & or unknown entity "&family"
+line 13 column 513 - Warning: unescaped & or unknown entity "&family"
+line 13 column 541 - Warning: unescaped & or unknown entity "&family"
+line 13 column 674 - Warning: unescaped & or unknown entity "&family"
+line 13 column 687 - Warning: unescaped & or unknown entity "&family"
+line 13 column 734 - Warning: unescaped & or unknown entity "&family"
+line 13 column 760 - Warning: unescaped & or unknown entity "&family"
+line 13 column 781 - Warning: unescaped & or unknown entity "&display"
+line 101 column 67 - Warning: unescaped & or unknown entity "&_r"
+line 19 column 13 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en modernizacion.html ... 
+line 13 column 192 - Warning: unescaped & or unknown entity "&family"
+line 13 column 210 - Warning: unescaped & or unknown entity "&family"
+line 13 column 264 - Warning: unescaped & or unknown entity "&family"
+line 13 column 296 - Warning: unescaped & or unknown entity "&family"
+line 13 column 443 - Warning: unescaped & or unknown entity "&family"
+line 13 column 465 - Warning: unescaped & or unknown entity "&family"
+line 13 column 513 - Warning: unescaped & or unknown entity "&family"
+line 13 column 541 - Warning: unescaped & or unknown entity "&family"
+line 13 column 674 - Warning: unescaped & or unknown entity "&family"
+line 13 column 687 - Warning: unescaped & or unknown entity "&family"
+line 13 column 734 - Warning: unescaped & or unknown entity "&family"
+line 13 column 760 - Warning: unescaped & or unknown entity "&family"
+line 13 column 781 - Warning: unescaped & or unknown entity "&display"
+line 19 column 13 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en ponencias.html ... 
+line 13 column 192 - Warning: unescaped & or unknown entity "&family"
+line 13 column 210 - Warning: unescaped & or unknown entity "&family"
+line 13 column 264 - Warning: unescaped & or unknown entity "&family"
+line 13 column 296 - Warning: unescaped & or unknown entity "&family"
+line 13 column 443 - Warning: unescaped & or unknown entity "&family"
+line 13 column 465 - Warning: unescaped & or unknown entity "&family"
+line 13 column 513 - Warning: unescaped & or unknown entity "&family"
+line 13 column 541 - Warning: unescaped & or unknown entity "&family"
+line 13 column 674 - Warning: unescaped & or unknown entity "&family"
+line 13 column 687 - Warning: unescaped & or unknown entity "&family"
+line 13 column 734 - Warning: unescaped & or unknown entity "&family"
+line 13 column 760 - Warning: unescaped & or unknown entity "&family"
+line 13 column 781 - Warning: unescaped & or unknown entity "&display"
+line 19 column 13 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en registro.html ... 
+line 14 column 192 - Warning: unescaped & or unknown entity "&family"
+line 14 column 210 - Warning: unescaped & or unknown entity "&family"
+line 14 column 264 - Warning: unescaped & or unknown entity "&family"
+line 14 column 296 - Warning: unescaped & or unknown entity "&family"
+line 14 column 443 - Warning: unescaped & or unknown entity "&family"
+line 14 column 465 - Warning: unescaped & or unknown entity "&family"
+line 14 column 513 - Warning: unescaped & or unknown entity "&family"
+line 14 column 541 - Warning: unescaped & or unknown entity "&family"
+line 14 column 674 - Warning: unescaped & or unknown entity "&family"
+line 14 column 687 - Warning: unescaped & or unknown entity "&family"
+line 14 column 734 - Warning: unescaped & or unknown entity "&family"
+line 14 column 760 - Warning: unescaped & or unknown entity "&family"
+line 14 column 781 - Warning: unescaped & or unknown entity "&display"
+line 17 column 1 - Warning: content occurs after end of body
+line 20 column 13 - Warning: <a> escaping malformed URI reference
+line 57 column 21 - Warning: <select> anchor "curso" already defined
+line 70 column 13 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en sostenibilidad.html ... 
+line 14 column 192 - Warning: unescaped & or unknown entity "&family"
+line 14 column 210 - Warning: unescaped & or unknown entity "&family"
+line 14 column 264 - Warning: unescaped & or unknown entity "&family"
+line 14 column 296 - Warning: unescaped & or unknown entity "&family"
+line 14 column 443 - Warning: unescaped & or unknown entity "&family"
+line 14 column 465 - Warning: unescaped & or unknown entity "&family"
+line 14 column 513 - Warning: unescaped & or unknown entity "&family"
+line 14 column 541 - Warning: unescaped & or unknown entity "&family"
+line 14 column 674 - Warning: unescaped & or unknown entity "&family"
+line 14 column 687 - Warning: unescaped & or unknown entity "&family"
+line 14 column 734 - Warning: unescaped & or unknown entity "&family"
+line 14 column 760 - Warning: unescaped & or unknown entity "&family"
+line 14 column 781 - Warning: unescaped & or unknown entity "&display"
+line 20 column 13 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en actualizacion-medica.html ... 
+Ejecutando tidy en cursos.html ... 
+Ejecutando tidy en expertos.html ... 
+Ejecutando tidy en interdise¤o2026.html ... 
+Ejecutando tidy en modernizacion.html ... 
+Ejecutando tidy en ponencias.html ... 
+Ejecutando tidy en registro.html ... 
+Ejecutando tidy en sostenibilidad.html ... 

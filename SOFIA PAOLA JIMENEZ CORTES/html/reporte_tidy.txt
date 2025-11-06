@@ -1,0 +1,37 @@
+Ejecutando tidy en interdise¤o_cursos.html ... 
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 53 - Warning: <img> escaping malformed URI reference
+line 24 column 53 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en interdise¤o_ponencia.html ... 
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 53 - Warning: <img> escaping malformed URI reference
+line 24 column 53 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 136 column 23 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en interdise¤o_registro.html ... 
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 14 column 153 - Warning: unescaped & or unknown entity "&display"
+line 17 column 142 - Warning: unescaped & or unknown entity "&display"
+line 23 column 17 - Warning: <a> escaping malformed URI reference
+line 23 column 53 - Warning: <img> escaping malformed URI reference
+line 23 column 53 - Warning: <img> lacks "alt" attribute
+line 26 column 17 - Warning: <a> escaping malformed URI reference
+line 29 column 17 - Warning: <a> escaping malformed URI reference
+line 32 column 17 - Warning: <a> escaping malformed URI reference
+line 94 column 33 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en interdise¤o_cursos.html ... 
+Ejecutando tidy en interdise¤o_ponencia.html ... 
+Ejecutando tidy en interdise¤o_registro.html ... 

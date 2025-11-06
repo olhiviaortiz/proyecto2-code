@@ -1,0 +1,85 @@
+Ejecutando tidy en cursos.html ... 
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 9 column 118 - Warning: unescaped & or unknown entity "&display"
+line 4 column 9 - Warning: content occurs after end of body
+line 10 column 76 - Warning: unescaped & or unknown entity "&display"
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 11 column 1 - Warning: discarding unexpected </head>
+line 13 column 1 - Warning: discarding unexpected <body>
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 2 column 1 - Warning: inserting missing 'title' element
+Ejecutando tidy en index.html ... 
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 9 column 118 - Warning: unescaped & or unknown entity "&display"
+line 4 column 9 - Warning: content occurs after end of body
+line 10 column 76 - Warning: unescaped & or unknown entity "&display"
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 11 column 1 - Warning: discarding unexpected </head>
+line 13 column 1 - Warning: discarding unexpected <body>
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 2 column 1 - Warning: inserting missing 'title' element
+Ejecutando tidy en ponencias.html ... 
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 9 column 118 - Warning: unescaped & or unknown entity "&display"
+line 4 column 9 - Warning: content occurs after end of body
+line 10 column 76 - Warning: unescaped & or unknown entity "&display"
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 11 column 1 - Warning: discarding unexpected </head>
+line 13 column 1 - Warning: discarding unexpected <body>
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 2 column 1 - Warning: inserting missing 'title' element
+Ejecutando tidy en registro.html ... 
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 9 column 118 - Warning: unescaped & or unknown entity "&display"
+line 4 column 9 - Warning: content occurs after end of body
+line 10 column 76 - Warning: unescaped & or unknown entity "&display"
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 11 column 1 - Warning: discarding unexpected </head>
+line 13 column 1 - Warning: discarding unexpected <body>
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 4 column 9 - Warning: content occurs after end of body
+line 2 column 1 - Warning: inserting missing 'title' element
+line 33 column 21 - Warning: <input> attribute "id" has invalid value "nombre completo"
+line 39 column 21 - Warning: <input> proprietary attribute "inputmode"
+Ejecutando tidy en cursos.html ... 
+Ejecutando tidy en index.html ... 
+Ejecutando tidy en ponencias.html ... 
+Ejecutando tidy en registro.html ... 

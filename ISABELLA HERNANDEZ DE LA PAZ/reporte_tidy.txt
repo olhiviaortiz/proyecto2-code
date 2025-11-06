@@ -1,0 +1,38 @@
+Ejecutando tidy en cursos.html ... 
+line 9 column 82 - Warning: unescaped & or unknown entity "&display"
+line 141 column 21 - Warning: missing </button> before <div>
+line 143 column 30 - Warning: inserting implicit <button>
+line 146 column 21 - Warning: inserting implicit <button>
+line 156 column 257 - Warning: unescaped & or unknown entity "&g_ep"
+line 44 column 26 - Warning: <a> attribute "href" lacks value
+line 58 column 25 - Warning: <a> attribute "href" lacks value
+line 72 column 25 - Warning: <a> attribute "href" lacks value
+line 89 column 26 - Warning: <a> attribute "href" lacks value
+line 103 column 25 - Warning: <a> attribute "href" lacks value
+line 117 column 25 - Warning: <a> attribute "href" lacks value
+line 126 column 17 - Warning: <img> lacks "alt" attribute
+line 146 column 21 - Warning: trimming empty <button>
+Ejecutando tidy en inicio.html ... 
+line 9 column 82 - Warning: unescaped & or unknown entity "&display"
+line 130 column 257 - Warning: unescaped & or unknown entity "&g_ep"
+line 45 column 17 - Warning: <img> lacks "alt" attribute
+line 102 column 17 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en ponencias.html ... 
+line 9 column 82 - Warning: unescaped & or unknown entity "&display"
+line 155 column 257 - Warning: unescaped & or unknown entity "&g_ep"
+line 45 column 26 - Warning: <a> attribute "href" lacks value
+line 59 column 25 - Warning: <a> attribute "href" lacks value
+line 73 column 25 - Warning: <a> attribute "href" lacks value
+line 90 column 26 - Warning: <a> attribute "href" lacks value
+line 104 column 25 - Warning: <a> attribute "href" lacks value
+line 118 column 25 - Warning: <a> attribute "href" lacks value
+line 127 column 17 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en registro.html ... 
+line 9 column 82 - Warning: unescaped & or unknown entity "&display"
+line 132 column 257 - Warning: unescaped & or unknown entity "&g_ep"
+line 97 column 17 - Warning: <img> lacks "alt" attribute
+line 105 column 21 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en cursos.html ... 
+Ejecutando tidy en inicio.html ... 
+Ejecutando tidy en ponencias.html ... 
+Ejecutando tidy en registro.html ... 

@@ -1,0 +1,58 @@
+Ejecutando tidy en cursos.html ... 
+line 20 column 21 - Warning: <img> escaping malformed URI reference
+line 20 column 21 - Warning: <img> illegal characters found in URI
+line 48 column 17 - Warning: <img> escaping malformed URI reference
+line 48 column 17 - Warning: <img> illegal characters found in URI
+line 57 column 17 - Warning: <img> escaping malformed URI reference
+line 57 column 17 - Warning: <img> illegal characters found in URI
+line 66 column 17 - Warning: <img> escaping malformed URI reference
+line 66 column 17 - Warning: <img> illegal characters found in URI
+line 75 column 17 - Warning: <img> escaping malformed URI reference
+line 75 column 17 - Warning: <img> illegal characters found in URI
+line 84 column 17 - Warning: <img> escaping malformed URI reference
+line 84 column 17 - Warning: <img> illegal characters found in URI
+line 93 column 17 - Warning: <img> escaping malformed URI reference
+line 93 column 17 - Warning: <img> illegal characters found in URI
+line 104 column 13 - Warning: <img> escaping malformed URI reference
+line 104 column 13 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en index.html ... 
+line 57 column 9 - Warning: missing </aside>
+line 37 column 5 - Warning: missing </main>
+line 20 column 21 - Warning: <img> escaping malformed URI reference
+line 20 column 21 - Warning: <img> illegal characters found in URI
+line 54 column 13 - Warning: <img> escaping malformed URI reference
+line 54 column 13 - Warning: <img> illegal characters found in URI
+line 65 column 17 - Warning: <img> escaping malformed URI reference
+line 65 column 17 - Warning: <img> illegal characters found in URI
+line 74 column 17 - Warning: <img> escaping malformed URI reference
+line 74 column 17 - Warning: <img> illegal characters found in URI
+line 83 column 17 - Warning: <img> escaping malformed URI reference
+line 83 column 17 - Warning: <img> illegal characters found in URI
+line 92 column 17 - Warning: <img> escaping malformed URI reference
+line 92 column 17 - Warning: <img> illegal characters found in URI
+line 101 column 17 - Warning: <img> escaping malformed URI reference
+line 101 column 17 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en ponencias.html ... 
+line 20 column 21 - Warning: <img> escaping malformed URI reference
+line 20 column 21 - Warning: <img> illegal characters found in URI
+line 48 column 17 - Warning: <img> escaping malformed URI reference
+line 48 column 17 - Warning: <img> illegal characters found in URI
+line 57 column 17 - Warning: <img> escaping malformed URI reference
+line 57 column 17 - Warning: <img> illegal characters found in URI
+line 66 column 17 - Warning: <img> escaping malformed URI reference
+line 66 column 17 - Warning: <img> illegal characters found in URI
+line 75 column 17 - Warning: <img> escaping malformed URI reference
+line 75 column 17 - Warning: <img> illegal characters found in URI
+line 84 column 17 - Warning: <img> escaping malformed URI reference
+line 84 column 17 - Warning: <img> illegal characters found in URI
+line 93 column 17 - Warning: <img> escaping malformed URI reference
+line 93 column 17 - Warning: <img> illegal characters found in URI
+line 104 column 13 - Warning: <img> escaping malformed URI reference
+line 104 column 13 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en registro.html ... 
+line 19 column 21 - Warning: <img> escaping malformed URI reference
+line 19 column 21 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en cursos.html ... 
+Ejecutando tidy en index.html ... 
+Ejecutando tidy en ponencias.html ... 
+Ejecutando tidy en registro.html ... 

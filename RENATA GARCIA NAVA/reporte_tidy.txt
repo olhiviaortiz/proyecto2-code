@@ -1,0 +1,68 @@
+Ejecutando tidy en parcial2.html ... 
+line 8 column 110 - Warning: unescaped & or unknown entity "&family"
+line 8 column 157 - Warning: unescaped & or unknown entity "&display"
+line 45 column 21 - Warning: missing </div>
+line 53 column 21 - Warning: missing </div>
+line 59 column 21 - Warning: discarding unexpected </div>
+line 61 column 21 - Warning: missing </div>
+line 67 column 21 - Warning: discarding unexpected </div>
+line 68 column 17 - Warning: discarding unexpected </div>
+line 71 column 21 - Warning: missing </div>
+line 79 column 21 - Warning: missing </div>
+line 85 column 21 - Warning: discarding unexpected </div>
+line 87 column 21 - Warning: missing </div>
+line 93 column 21 - Warning: discarding unexpected </div>
+line 94 column 17 - Warning: discarding unexpected </div>
+line 100 column 21 - Warning: missing </div>
+line 108 column 21 - Warning: missing </div>
+line 114 column 21 - Warning: discarding unexpected </div>
+line 116 column 21 - Warning: missing </div>
+line 122 column 21 - Warning: discarding unexpected </div>
+line 123 column 17 - Warning: discarding unexpected </div>
+line 126 column 21 - Warning: missing </div>
+line 134 column 21 - Warning: missing </div>
+line 140 column 21 - Warning: discarding unexpected </div>
+line 142 column 21 - Warning: missing </div>
+line 148 column 21 - Warning: discarding unexpected </div>
+line 149 column 17 - Warning: discarding unexpected </div>
+line 3 column 5 - Warning: inserting missing 'title' element
+line 13 column 41 - Warning: <img> lacks "alt" attribute
+line 16 column 29 - Warning: <a> attribute "href" lacks value
+line 29 column 37 - Warning: <img> lacks "alt" attribute
+line 46 column 25 - Warning: <img> lacks "alt" attribute
+line 54 column 25 - Warning: <img> lacks "alt" attribute
+line 62 column 25 - Warning: <img> lacks "alt" attribute
+line 72 column 25 - Warning: <img> lacks "alt" attribute
+line 80 column 25 - Warning: <img> lacks "alt" attribute
+line 88 column 25 - Warning: <img> lacks "alt" attribute
+line 101 column 25 - Warning: <img> lacks "alt" attribute
+line 109 column 25 - Warning: <img> lacks "alt" attribute
+line 117 column 25 - Warning: <img> lacks "alt" attribute
+line 127 column 25 - Warning: <img> lacks "alt" attribute
+line 135 column 25 - Warning: <img> lacks "alt" attribute
+line 143 column 25 - Warning: <img> lacks "alt" attribute
+line 71 column 21 - Warning: <div> proprietary attribute "href"
+Ejecutando tidy en parcial2c1.html ... 
+line 8 column 110 - Warning: unescaped & or unknown entity "&family"
+line 8 column 157 - Warning: unescaped & or unknown entity "&display"
+line 3 column 5 - Warning: inserting missing 'title' element
+line 13 column 41 - Warning: <img> lacks "alt" attribute
+line 16 column 29 - Warning: <a> attribute "href" lacks value
+line 24 column 37 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en parcial2c2.html ... 
+line 8 column 110 - Warning: unescaped & or unknown entity "&family"
+line 8 column 157 - Warning: unescaped & or unknown entity "&display"
+line 3 column 5 - Warning: inserting missing 'title' element
+line 13 column 41 - Warning: <img> lacks "alt" attribute
+line 16 column 29 - Warning: <a> attribute "href" lacks value
+line 24 column 37 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en parcial2reg.html ... 
+line 8 column 110 - Warning: unescaped & or unknown entity "&family"
+line 8 column 157 - Warning: unescaped & or unknown entity "&display"
+line 3 column 5 - Warning: inserting missing 'title' element
+line 13 column 41 - Warning: <img> lacks "alt" attribute
+line 19 column 25 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en parcial2.html ... 
+Ejecutando tidy en parcial2c1.html ... 
+Ejecutando tidy en parcial2c2.html ... 
+Ejecutando tidy en parcial2reg.html ... 

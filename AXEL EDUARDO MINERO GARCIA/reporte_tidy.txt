@@ -1,0 +1,57 @@
+Ejecutando tidy en cursos.html ... 
+line 9 column 118 - Warning: unescaped & or unknown entity "&display"
+line 12 column 65 - Warning: unescaped & or unknown entity "&display"
+line 3 column 1 - Warning: inserting missing 'title' element
+line 16 column 13 - Warning: <a> escaping malformed URI reference
+line 32 column 9 - Warning: <a> escaping malformed URI reference
+line 43 column 9 - Warning: <a> escaping malformed URI reference
+line 54 column 9 - Warning: <a> escaping malformed URI reference
+line 61 column 11 - Warning: <img> escaping malformed URI reference
+line 65 column 9 - Warning: <a> escaping malformed URI reference
+line 72 column 11 - Warning: <img> escaping malformed URI reference
+line 76 column 9 - Warning: <a> escaping malformed URI reference
+line 87 column 9 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en interdise¤o2026.html ... 
+line 1 column 1 - Error: <doctype> is not recognized!
+line 1 column 1 - Warning: missing <!DOCTYPE> declaration
+line 1 column 1 - Warning: discarding unexpected <doctype>
+line 2 column 1 - Warning: discarding unexpected <html>
+line 3 column 5 - Warning: discarding unexpected <head>
+line 9 column 124 - Warning: unescaped & or unknown entity "&display"
+line 12 column 71 - Warning: unescaped & or unknown entity "&display"
+line 1 column 1 - Warning: inserting missing 'title' element
+line 16 column 13 - Warning: <a> escaping malformed URI reference
+line 22 column 13 - Warning: <img> lacks "alt" attribute
+This document has errors that must be fixed before
+using HTML Tidy to generate a tidied up version.
+
+Ejecutando tidy en ponencias.html ... 
+line 9 column 118 - Warning: unescaped & or unknown entity "&display"
+line 12 column 65 - Warning: unescaped & or unknown entity "&display"
+line 3 column 1 - Warning: inserting missing 'title' element
+line 16 column 13 - Warning: <a> escaping malformed URI reference
+line 32 column 9 - Warning: <a> escaping malformed URI reference
+line 39 column 11 - Warning: <img> escaping malformed URI reference
+line 43 column 9 - Warning: <a> escaping malformed URI reference
+line 54 column 9 - Warning: <a> escaping malformed URI reference
+line 65 column 9 - Warning: <a> escaping malformed URI reference
+line 72 column 11 - Warning: <img> escaping malformed URI reference
+line 76 column 9 - Warning: <a> escaping malformed URI reference
+line 87 column 9 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en registro.html ... 
+line 1 column 1 - Error: <doctype> is not recognized!
+line 1 column 1 - Warning: missing <!DOCTYPE> declaration
+line 1 column 1 - Warning: discarding unexpected <doctype>
+line 2 column 1 - Warning: discarding unexpected <html>
+line 3 column 5 - Warning: discarding unexpected <head>
+line 9 column 124 - Warning: unescaped & or unknown entity "&display"
+line 12 column 71 - Warning: unescaped & or unknown entity "&display"
+line 1 column 1 - Warning: inserting missing 'title' element
+line 16 column 13 - Warning: <a> escaping malformed URI reference
+This document has errors that must be fixed before
+using HTML Tidy to generate a tidied up version.
+
+Ejecutando tidy en cursos.html ... 
+Ejecutando tidy en interdise¤o2026.html ... 
+Ejecutando tidy en ponencias.html ... 
+Ejecutando tidy en registro.html ... 

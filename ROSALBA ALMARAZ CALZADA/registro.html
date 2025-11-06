@@ -1,114 +1,156 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<meta charset="UTF-8">
-		<link rel="stylesheet" href="./css-carpeta/csscomun.css">
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
-		<link href="https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
-		<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-	</head>
-	<body>
-	    <!-- empieza Código del menú fijo-->
-		<div class="col estilo-barra">
-			<div class="position-absolute1">
-				<img src="./img-interdiseño/uaa-logotipo.png" height="50px" alt="logotipo-universidad-autonoma-de-aguascalientes">
-			</div>
-			<div class="position-absolute2">
-				<img src="./img-interdiseño/logo-ccdc.png" height="90px" alt="logotipo-ccdc-uaa">
-			</div >
-			<div class="button-size"> 
-				<a href="inicio.html" class="tipog-menu">Inicio</a>
-			</div>
-			<div class="button-size"> 
-				<a href="cursos.html" class="tipog-menu">cursos</a>
-			</div>
-			<div class="button-size"> 
-				<a href="ponencias.html"class="tipog-menu">Ponencias</a>
-			</div>
-			<div class="boton-registro">
-				<a href="Registro.html" class="tipog-boton-registro">Regístrate</a>
-			</div>
-		</div>
-		<!-- empieza Código del registro-->
-		<div class="contenedor">
-			<div class="panel-izquierdo"> <!-- aquí va imagen-->
-			</div>
-			<div class="panel-derecho">
-				<h2 class="he2-tipo-r">Registro</h2>
-				<form action="#">
-					<!-- Parte sin columnas-->
-					<div class="input-grupo">
-						<label for="nombre-completo">Nombre:</label>
-						<input type="text" id="nombre-completo" name="nombre-completo" placeholder="Escribe tu nombre">
-					</div>
-					<!-- Parte con columnas-->
-					<div class="input-columnas">
-						<div class="input-grupo ">
-							<label for="identificacion">ID:</label>
-							<input type="text" id="identificacion" name="identificacion" placeholder="Ingresa tu ID">
-						</div>
-						<div class="input-grupo ">
-							<label for="email">Correo electrónico:</label>
-							<input type="email" id="email-institucional" name="email-institucional" placeholder="Ingresa tu correo">
-						</div>
-						<div class="input-grupo">
-							<label for="carrera">Selecciona tu carrera:</label>
-							<select id="carrera" name="carrera">
-								<option value="diseno">Diseño Gráfico</option>
-								<option value="arquitectura">Arquitectura</option>
-								<option value="moda">Diseño de Moda</option>
-								<option value="interiores">Diseño de Interiores</option>
-								<option value="urbanismo">Urbanismo</option>
-								<option value="ingieneria-civil">Ingienería civil</option>
-							</select>
-						</div>
-						<div class="input-grupo">
-							<label for="semestre">Semestre:</label>
-							<select id="semestre" name="semestre">
-								<option value="primero">1</option>
-								<option value="segundo">2</option>
-								<option value="tercero">3</option>
-								<option value="cuarto">4</option>
-								<option value="quinto">5</option>
-								<option value="sexto">6</option>
-								<option value="septimo">7</option>
-								<option value="octavo">8</option>
-								<option value="noveno">9</option>
-							</select>
-						</div>
-						<div class="input-grupo">
-							<label for="seleccion-curso">Selecciona un curso*</label>
-							<select id="seleccion-curso" name="seleccion-curso">
-								<option value="diseño-web-interac">Diseño web interactivo</option>
-								<option value="animacion-2d">Animación 2D</option>
-								<option value="ia-para-creativos">I.A. para creativos</option>
-								<option value="diseño-rrss">Diseño para RR.SS</option>
-								<option value="cartel-contemporaneo">Cartel contemporáneo</option>
-								<option value="modelado-3d">Introd. modelado 3D</option>
-							</select>
-						</div>
-						<div class="input-grupo">
-							<label for="seleccion-ponencia">Selecciona una ponencia*</label>
-							<select>
-								<option value="el-fut-dis-sost">El futuro del D.S.</option>
-								<option value="storytelling-visual">Storytelling visual auténtico</option>
-								<option value="diseño-con-prop">Diseño con propósito</option>
-								<option value="diseño-exp-humanas">Diseño de exp. humanas</option>
-								<option value="el-pens-diseño">El pensamiento del diseño</option>
-								<option value="diseño-colab">Diseño colaborativo</option>
-							</select>
-					    </div>
-					</div>
-					<!-- Parte sin columnas-->
-					<div class="input-grupo">
-						<label for="sugerencia">¿Qué cursos te gustaría ver en otra edición?</label>
-						<textarea id="sugerencia" name="sugerencia" placeholder="Cuéntanos tu idea"></textarea>
-					</div>  
-					<button type="submit" class="boton-enviar">Enviar</button> <!-- Aquí la IA me dijo que era así porque es para envíar los datos de un form a un server-->
-				</form>
-			</div>
-		</div>
-	</body>
+<head>
+  <meta name="generator" content="HTML Tidy for HTML5 for Windows version 5.9.14">
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="./css-carpeta/csscomun.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet">
+  <title></title>
+</head>
+<body>
+  <!-- empieza Código del menú fijo-->
+  <div class="col estilo-barra">
+    <div class="position-absolute1"><img src="./img-interdise%C3%B1o/uaa-logotipo.png" height="50px" alt="logotipo-universidad-autonoma-de-aguascalientes"></div>
+    <div class="position-absolute2"><img src="./img-interdise%C3%B1o/logo-ccdc.png" height="90px" alt="logotipo-ccdc-uaa"></div>
+    <div class="button-size">
+      <a href="inicio.html" class="tipog-menu">Inicio</a>
+    </div>
+    <div class="button-size">
+      <a href="cursos.html" class="tipog-menu">cursos</a>
+    </div>
+    <div class="button-size">
+      <a href="ponencias.html" class="tipog-menu">Ponencias</a>
+    </div>
+    <div class="boton-registro">
+      <a href="Registro.html" class="tipog-boton-registro">Regístrate</a>
+    </div>
+  </div><!-- empieza Código del registro-->
+  <div class="contenedor">
+    <div class="panel-izquierdo">
+      <!-- aquí va imagen-->
+    </div>
+    <div class="panel-derecho">
+      <h2 class="he2-tipo-r">Registro</h2>
+      <form action="#">
+        <!-- Parte sin columnas-->
+        <div class="input-grupo">
+          <label for="nombre-completo">Nombre:</label> <input type="text" id="nombre-completo" name="nombre-completo" placeholder="Escribe tu nombre">
+        </div><!-- Parte con columnas-->
+        <div class="input-columnas">
+          <div class="input-grupo">
+            <label for="identificacion">ID:</label> <input type="text" id="identificacion" name="identificacion" placeholder="Ingresa tu ID">
+          </div>
+          <div class="input-grupo">
+            <label for="email">Correo electrónico:</label> <input type="email" id="email-institucional" name="email-institucional" placeholder="Ingresa tu correo">
+          </div>
+          <div class="input-grupo">
+            <label for="carrera">Selecciona tu carrera:</label> <select id="carrera" name="carrera">
+              <option value="diseno">
+                Diseño Gráfico
+              </option>
+              <option value="arquitectura">
+                Arquitectura
+              </option>
+              <option value="moda">
+                Diseño de Moda
+              </option>
+              <option value="interiores">
+                Diseño de Interiores
+              </option>
+              <option value="urbanismo">
+                Urbanismo
+              </option>
+              <option value="ingieneria-civil">
+                Ingienería civil
+              </option>
+            </select>
+          </div>
+          <div class="input-grupo">
+            <label for="semestre">Semestre:</label> <select id="semestre" name="semestre">
+              <option value="primero">
+                1
+              </option>
+              <option value="segundo">
+                2
+              </option>
+              <option value="tercero">
+                3
+              </option>
+              <option value="cuarto">
+                4
+              </option>
+              <option value="quinto">
+                5
+              </option>
+              <option value="sexto">
+                6
+              </option>
+              <option value="septimo">
+                7
+              </option>
+              <option value="octavo">
+                8
+              </option>
+              <option value="noveno">
+                9
+              </option>
+            </select>
+          </div>
+          <div class="input-grupo">
+            <label for="seleccion-curso">Selecciona un curso*</label> <select id="seleccion-curso" name="seleccion-curso">
+              <option value="diseño-web-interac">
+                Diseño web interactivo
+              </option>
+              <option value="animacion-2d">
+                Animación 2D
+              </option>
+              <option value="ia-para-creativos">
+                I.A. para creativos
+              </option>
+              <option value="diseño-rrss">
+                Diseño para RR.SS
+              </option>
+              <option value="cartel-contemporaneo">
+                Cartel contemporáneo
+              </option>
+              <option value="modelado-3d">
+                Introd. modelado 3D
+              </option>
+            </select>
+          </div>
+          <div class="input-grupo">
+            <label for="seleccion-ponencia">Selecciona una ponencia*</label> <select>
+              <option value="el-fut-dis-sost">
+                El futuro del D.S.
+              </option>
+              <option value="storytelling-visual">
+                Storytelling visual auténtico
+              </option>
+              <option value="diseño-con-prop">
+                Diseño con propósito
+              </option>
+              <option value="diseño-exp-humanas">
+                Diseño de exp. humanas
+              </option>
+              <option value="el-pens-diseño">
+                El pensamiento del diseño
+              </option>
+              <option value="diseño-colab">
+                Diseño colaborativo
+              </option>
+            </select>
+          </div>
+        </div><!-- Parte sin columnas-->
+        <div class="input-grupo">
+          <label for="sugerencia">¿Qué cursos te gustaría ver en otra edición?</label> 
+          <textarea id="sugerencia" name="sugerencia" placeholder="Cuéntanos tu idea"></textarea>
+        </div><button type="submit" class="boton-enviar">Enviar</button> <!-- Aquí la IA me dijo que era así porque es para envíar los datos de un form a un server-->
+      </form>
+    </div>
+  </div>
+</body>
 </html>

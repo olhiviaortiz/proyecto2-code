@@ -1,0 +1,98 @@
+Ejecutando tidy en cursos.html ... 
+line 9 column 201 - Warning: unescaped & or unknown entity "&family"
+line 9 column 262 - Warning: unescaped & or unknown entity "&display"
+line 12 column 77 - Warning: unescaped & or unknown entity "&family"
+line 12 column 123 - Warning: unescaped & or unknown entity "&display"
+line 35 column 3 - Warning: discarding unexpected </header>
+line 37 column 8 - Warning: missing </main>
+line 18 column 9 - Warning: <img> escaping malformed URI reference
+line 18 column 9 - Warning: <img> illegal characters found in URI
+line 22 column 13 - Warning: <a> escaping malformed URI reference
+line 22 column 13 - Warning: <a> illegal characters found in URI
+line 42 column 17 - Warning: <img> escaping malformed URI reference
+line 42 column 17 - Warning: <img> illegal characters found in URI
+line 42 column 17 - Warning: <img> lacks "alt" attribute
+line 51 column 17 - Warning: <img> escaping malformed URI reference
+line 51 column 17 - Warning: <img> illegal characters found in URI
+line 51 column 17 - Warning: <img> lacks "alt" attribute
+line 60 column 17 - Warning: <img> escaping malformed URI reference
+line 60 column 17 - Warning: <img> illegal characters found in URI
+line 60 column 17 - Warning: <img> lacks "alt" attribute
+line 69 column 17 - Warning: <img> escaping malformed URI reference
+line 69 column 17 - Warning: <img> illegal characters found in URI
+line 69 column 17 - Warning: <img> lacks "alt" attribute
+line 78 column 17 - Warning: <img> escaping malformed URI reference
+line 78 column 17 - Warning: <img> illegal characters found in URI
+line 78 column 17 - Warning: <img> lacks "alt" attribute
+line 87 column 17 - Warning: <img> escaping malformed URI reference
+line 87 column 17 - Warning: <img> illegal characters found in URI
+line 87 column 17 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en inicio.html ... 
+line 9 column 201 - Warning: unescaped & or unknown entity "&family"
+line 9 column 262 - Warning: unescaped & or unknown entity "&display"
+line 12 column 77 - Warning: unescaped & or unknown entity "&family"
+line 12 column 123 - Warning: unescaped & or unknown entity "&display"
+line 22 column 1 - Warning: discarding unexpected </div>
+line 18 column 5 - Warning: <img> escaping malformed URI reference
+line 18 column 5 - Warning: <img> illegal characters found in URI
+line 26 column 9 - Warning: <img> escaping malformed URI reference
+line 26 column 9 - Warning: <img> illegal characters found in URI
+line 30 column 13 - Warning: <a> escaping malformed URI reference
+line 30 column 13 - Warning: <a> illegal characters found in URI
+line 54 column 17 - Warning: <img> escaping malformed URI reference
+line 54 column 17 - Warning: <img> illegal characters found in URI
+line 54 column 17 - Warning: <img> lacks "alt" attribute
+line 63 column 17 - Warning: <img> escaping malformed URI reference
+line 63 column 17 - Warning: <img> illegal characters found in URI
+line 63 column 17 - Warning: <img> lacks "alt" attribute
+line 72 column 17 - Warning: <img> escaping malformed URI reference
+line 72 column 17 - Warning: <img> illegal characters found in URI
+line 72 column 17 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en ponencias.html ... 
+line 9 column 201 - Warning: unescaped & or unknown entity "&family"
+line 9 column 262 - Warning: unescaped & or unknown entity "&display"
+line 12 column 77 - Warning: unescaped & or unknown entity "&family"
+line 12 column 123 - Warning: unescaped & or unknown entity "&display"
+line 35 column 3 - Warning: discarding unexpected </header>
+line 37 column 8 - Warning: missing </main>
+line 18 column 9 - Warning: <img> escaping malformed URI reference
+line 18 column 9 - Warning: <img> illegal characters found in URI
+line 22 column 13 - Warning: <a> escaping malformed URI reference
+line 22 column 13 - Warning: <a> illegal characters found in URI
+line 42 column 17 - Warning: <img> escaping malformed URI reference
+line 42 column 17 - Warning: <img> illegal characters found in URI
+line 42 column 17 - Warning: <img> lacks "alt" attribute
+line 51 column 17 - Warning: <img> escaping malformed URI reference
+line 51 column 17 - Warning: <img> illegal characters found in URI
+line 51 column 17 - Warning: <img> lacks "alt" attribute
+line 60 column 17 - Warning: <img> escaping malformed URI reference
+line 60 column 17 - Warning: <img> illegal characters found in URI
+line 60 column 17 - Warning: <img> lacks "alt" attribute
+line 69 column 17 - Warning: <img> escaping malformed URI reference
+line 69 column 17 - Warning: <img> illegal characters found in URI
+line 69 column 17 - Warning: <img> lacks "alt" attribute
+line 78 column 17 - Warning: <img> escaping malformed URI reference
+line 78 column 17 - Warning: <img> illegal characters found in URI
+line 78 column 17 - Warning: <img> lacks "alt" attribute
+line 87 column 17 - Warning: <img> escaping malformed URI reference
+line 87 column 17 - Warning: <img> illegal characters found in URI
+line 87 column 17 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en registro.html ... 
+line 9 column 201 - Warning: unescaped & or unknown entity "&family"
+line 9 column 262 - Warning: unescaped & or unknown entity "&display"
+line 12 column 77 - Warning: unescaped & or unknown entity "&display"
+line 15 column 5 - Warning: inserting implicit <body>
+line 35 column 3 - Warning: discarding unexpected </header>
+line 36 column 1 - Warning: discarding unexpected <body>
+line 77 column 5 - Warning: discarding unexpected </div>
+line 78 column 10 - Warning: discarding unexpected </section>
+line 100 column 9 - Warning: discarding unexpected </main>
+line 39 column 4 - Warning: missing </form>
+line 17 column 9 - Warning: <img> escaping malformed URI reference
+line 17 column 9 - Warning: <img> illegal characters found in URI
+line 22 column 13 - Warning: <a> escaping malformed URI reference
+line 22 column 13 - Warning: <a> illegal characters found in URI
+Ejecutando tidy en cursos.html ... 
+Ejecutando tidy en inicio.html ... 
+Ejecutando tidy en ponencias.html ... 
+Ejecutando tidy en registro.html ... 

@@ -1,0 +1,73 @@
+Ejecutando tidy en conferenciass.html ... 
+line 10 column 86 - Warning: unescaped & or unknown entity "&family"
+line 10 column 117 - Warning: unescaped & or unknown entity "&family"
+line 10 column 167 - Warning: unescaped & or unknown entity "&display"
+line 15 column 68 - Warning: <img> escaping malformed URI reference
+line 18 column 13 - Warning: <a> escaping malformed URI reference
+line 18 column 73 - Warning: <img> escaping malformed URI reference
+line 18 column 73 - Warning: <img> illegal characters found in URI
+line 38 column 21 - Warning: <a> attribute "href" lacks value
+line 38 column 51 - Warning: <img> escaping malformed URI reference
+line 49 column 21 - Warning: <a> attribute "href" lacks value
+line 49 column 51 - Warning: <img> escaping malformed URI reference
+line 60 column 25 - Warning: <a> attribute "href" lacks value
+line 60 column 55 - Warning: <img> escaping malformed URI reference
+line 73 column 21 - Warning: <a> attribute "href" lacks value
+line 73 column 51 - Warning: <img> escaping malformed URI reference
+line 84 column 21 - Warning: <a> attribute "href" lacks value
+line 84 column 51 - Warning: <img> escaping malformed URI reference
+line 95 column 25 - Warning: <a> attribute "href" lacks value
+line 95 column 55 - Warning: <img> escaping malformed URI reference
+Ejecutando tidy en inicio-interdise¤o.html ... 
+line 10 column 86 - Warning: unescaped & or unknown entity "&family"
+line 10 column 117 - Warning: unescaped & or unknown entity "&family"
+line 10 column 167 - Warning: unescaped & or unknown entity "&display"
+line 14 column 68 - Warning: <img> escaping malformed URI reference
+line 17 column 13 - Warning: <a> escaping malformed URI reference
+line 17 column 73 - Warning: <img> escaping malformed URI reference
+line 17 column 73 - Warning: <img> illegal characters found in URI
+line 33 column 21 - Warning: <a> attribute "href" lacks value
+line 33 column 49 - Warning: <img> escaping malformed URI reference
+line 42 column 21 - Warning: <a> attribute "href" lacks value
+line 42 column 62 - Warning: <img> escaping malformed URI reference
+line 51 column 21 - Warning: <a> attribute "href" lacks value
+line 51 column 62 - Warning: <img> escaping malformed URI reference
+line 59 column 21 - Warning: <a> attribute "href" lacks value
+line 59 column 49 - Warning: <img> escaping malformed URI reference
+Ejecutando tidy en Registro.html ... 
+line 10 column 86 - Warning: unescaped & or unknown entity "&family"
+line 10 column 117 - Warning: unescaped & or unknown entity "&family"
+line 10 column 167 - Warning: unescaped & or unknown entity "&display"
+line 14 column 68 - Warning: <img> escaping malformed URI reference
+line 17 column 13 - Warning: <a> escaping malformed URI reference
+line 17 column 73 - Warning: <img> escaping malformed URI reference
+line 17 column 73 - Warning: <img> illegal characters found in URI
+line 45 column 25 - Warning: <img> escaping malformed URI reference
+line 45 column 25 - Warning: <img> illegal characters found in URI
+line 45 column 25 - Warning: <img> lacks "alt" attribute
+line 48 column 17 - Warning: <img> escaping malformed URI reference
+line 48 column 17 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en talleres.html ... 
+line 10 column 86 - Warning: unescaped & or unknown entity "&family"
+line 10 column 117 - Warning: unescaped & or unknown entity "&family"
+line 10 column 167 - Warning: unescaped & or unknown entity "&display"
+line 15 column 68 - Warning: <img> escaping malformed URI reference
+line 18 column 13 - Warning: <a> escaping malformed URI reference
+line 18 column 73 - Warning: <img> escaping malformed URI reference
+line 18 column 73 - Warning: <img> illegal characters found in URI
+line 37 column 21 - Warning: <a> attribute "href" lacks value
+line 37 column 51 - Warning: <img> escaping malformed URI reference
+line 47 column 21 - Warning: <a> attribute "href" lacks value
+line 47 column 51 - Warning: <img> escaping malformed URI reference
+line 57 column 25 - Warning: <a> attribute "href" lacks value
+line 57 column 55 - Warning: <img> escaping malformed URI reference
+line 69 column 21 - Warning: <a> attribute "href" lacks value
+line 69 column 51 - Warning: <img> escaping malformed URI reference
+line 79 column 21 - Warning: <a> attribute "href" lacks value
+line 79 column 51 - Warning: <img> escaping malformed URI reference
+line 89 column 25 - Warning: <a> attribute "href" lacks value
+line 89 column 55 - Warning: <img> escaping malformed URI reference
+Ejecutando tidy en conferenciass.html ... 
+Ejecutando tidy en inicio-interdise¤o.html ... 
+Ejecutando tidy en Registro.html ... 
+Ejecutando tidy en talleres.html ... 
