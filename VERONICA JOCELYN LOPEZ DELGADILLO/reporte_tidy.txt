@@ -1,0 +1,100 @@
+Ejecutando tidy en 1_inicio.html ... 
+line 5 column 5 - Warning: discarding unexpected <head>
+line 9 column 120 - Warning: unescaped & or unknown entity "&display"
+line 10 column 107 - Warning: unescaped & or unknown entity "&display"
+line 32 column 9 - Warning: discarding unexpected </div>
+line 36 column 17 - Warning: missing </h1> before <p>
+line 40 column 17 - Warning: discarding unexpected </h1>
+line 3 column 1 - Warning: inserting missing 'title' element
+line 14 column 13 - Warning: <img> lacks "alt" attribute
+line 30 column 13 - Warning: <img> lacks "alt" attribute
+line 36 column 17 - Warning: trimming empty <h1>
+line 72 column 25 - Warning: <button> proprietary attribute "href"
+line 95 column 21 - Warning: <button> proprietary attribute "href"
+line 117 column 25 - Warning: <button> proprietary attribute "href"
+Ejecutando tidy en 2_formulario.html ... 
+line 5 column 5 - Warning: discarding unexpected <head>
+line 9 column 120 - Warning: unescaped & or unknown entity "&display"
+line 10 column 107 - Warning: unescaped & or unknown entity "&display"
+line 32 column 9 - Warning: discarding unexpected </div>
+line 41 column 17 - Warning: missing </label> before <div>
+line 42 column 47 - Warning: inserting implicit <label>
+line 46 column 17 - Warning: inserting implicit <label>
+line 49 column 17 - Warning: missing </label> before <div>
+line 50 column 47 - Warning: inserting implicit <label>
+line 54 column 17 - Warning: inserting implicit <label>
+line 61 column 17 - Warning: missing </label> before <div>
+line 62 column 47 - Warning: inserting implicit <label>
+line 66 column 17 - Warning: inserting implicit <label>
+line 69 column 17 - Warning: missing </label> before <div>
+line 70 column 47 - Warning: inserting implicit <label>
+line 74 column 17 - Warning: inserting implicit <label>
+line 81 column 17 - Warning: missing </label> before <div>
+line 82 column 47 - Warning: inserting implicit <label>
+line 86 column 17 - Warning: inserting implicit <label>
+line 89 column 17 - Warning: missing </label> before <div>
+line 90 column 47 - Warning: inserting implicit <label>
+line 94 column 17 - Warning: inserting implicit <label>
+line 3 column 1 - Warning: inserting missing 'title' element
+line 14 column 13 - Warning: <img> lacks "alt" attribute
+line 30 column 13 - Warning: <img> lacks "alt" attribute
+line 151 column 17 - Warning: <button> attribute "href" lacks value
+line 155 column 17 - Warning: <button> attribute "href" lacks value
+line 44 column 25 - Warning: trimming empty <span>
+line 46 column 17 - Warning: trimming empty <label>
+line 52 column 25 - Warning: trimming empty <span>
+line 54 column 17 - Warning: trimming empty <label>
+line 64 column 25 - Warning: trimming empty <span>
+line 66 column 17 - Warning: trimming empty <label>
+line 72 column 25 - Warning: trimming empty <span>
+line 74 column 17 - Warning: trimming empty <label>
+line 84 column 25 - Warning: trimming empty <span>
+line 86 column 17 - Warning: trimming empty <label>
+line 92 column 25 - Warning: trimming empty <span>
+line 94 column 17 - Warning: trimming empty <label>
+line 151 column 17 - Warning: <button> proprietary attribute "href"
+line 155 column 17 - Warning: <button> proprietary attribute "href"
+Ejecutando tidy en 3_cards_cursos.html ... 
+line 5 column 5 - Warning: discarding unexpected <head>
+line 9 column 120 - Warning: unescaped & or unknown entity "&display"
+line 10 column 107 - Warning: unescaped & or unknown entity "&display"
+line 32 column 9 - Warning: discarding unexpected </div>
+line 3 column 1 - Warning: inserting missing 'title' element
+line 14 column 13 - Warning: <img> lacks "alt" attribute
+line 30 column 13 - Warning: <img> lacks "alt" attribute
+line 66 column 25 - Warning: <button> attribute "href" lacks value
+line 89 column 21 - Warning: <button> attribute "href" lacks value
+line 111 column 25 - Warning: <button> attribute "href" lacks value
+line 138 column 25 - Warning: <button> attribute "href" lacks value
+line 161 column 21 - Warning: <button> attribute "href" lacks value
+line 183 column 25 - Warning: <button> attribute "href" lacks value
+line 66 column 25 - Warning: <button> proprietary attribute "href"
+line 89 column 21 - Warning: <button> proprietary attribute "href"
+line 111 column 25 - Warning: <button> proprietary attribute "href"
+line 138 column 25 - Warning: <button> proprietary attribute "href"
+line 161 column 21 - Warning: <button> proprietary attribute "href"
+line 183 column 25 - Warning: <button> proprietary attribute "href"
+Ejecutando tidy en 4_cards_ponencias.html ... 
+line 5 column 5 - Warning: discarding unexpected <head>
+line 9 column 120 - Warning: unescaped & or unknown entity "&display"
+line 10 column 107 - Warning: unescaped & or unknown entity "&display"
+line 32 column 9 - Warning: discarding unexpected </div>
+line 3 column 1 - Warning: inserting missing 'title' element
+line 14 column 13 - Warning: <img> lacks "alt" attribute
+line 30 column 13 - Warning: <img> lacks "alt" attribute
+line 66 column 25 - Warning: <button> attribute "href" lacks value
+line 89 column 21 - Warning: <button> attribute "href" lacks value
+line 111 column 25 - Warning: <button> attribute "href" lacks value
+line 138 column 25 - Warning: <button> attribute "href" lacks value
+line 161 column 21 - Warning: <button> attribute "href" lacks value
+line 183 column 25 - Warning: <button> attribute "href" lacks value
+line 66 column 25 - Warning: <button> proprietary attribute "href"
+line 89 column 21 - Warning: <button> proprietary attribute "href"
+line 111 column 25 - Warning: <button> proprietary attribute "href"
+line 138 column 25 - Warning: <button> proprietary attribute "href"
+line 161 column 21 - Warning: <button> proprietary attribute "href"
+line 183 column 25 - Warning: <button> proprietary attribute "href"
+Ejecutando tidy en 1_inicio.html ... 
+Ejecutando tidy en 2_formulario.html ... 
+Ejecutando tidy en 3_cards_cursos.html ... 
+Ejecutando tidy en 4_cards_ponencias.html ... 

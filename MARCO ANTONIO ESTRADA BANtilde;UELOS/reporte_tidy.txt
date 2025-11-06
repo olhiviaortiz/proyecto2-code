@@ -1,0 +1,52 @@
+Ejecutando tidy en Cursos.html ... 
+line 9 column 78 - Warning: unescaped & or unknown entity "&display"
+line 12 column 3 - Warning: content occurs after end of body
+line 12 column 3 - Warning: content occurs after end of body
+line 12 column 3 - Warning: content occurs after end of body
+line 16 column 9 - Warning: <img> attribute "height" has invalid value "40px"
+line 46 column 9 - Warning: <img> escaping malformed URI reference
+line 46 column 9 - Warning: <img> illegal characters found in URI
+line 64 column 9 - Warning: <img> escaping malformed URI reference
+line 64 column 9 - Warning: <img> illegal characters found in URI
+line 82 column 9 - Warning: <img> escaping malformed URI reference
+line 82 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en InicioPrincipal.html ... 
+line 9 column 84 - Warning: unescaped & or unknown entity "&display"
+line 30 column 5 - Warning: discarding unexpected </div>
+line 11 column 1 - Warning: content occurs after end of body
+line 47 column 18 - Warning: discarding unexpected </section>
+line 11 column 1 - Warning: content occurs after end of body
+line 86 column 9 - Warning: discarding unexpected </main>
+line 76 column 13 - Warning: missing </div>
+line 55 column 9 - Warning: missing </section>
+line 14 column 13 - Warning: <img> attribute "height" has invalid value "40px"
+line 14 column 13 - Warning: <img> lacks "alt" attribute
+line 57 column 17 - Warning: <img> lacks "alt" attribute
+line 67 column 17 - Warning: <img> lacks "alt" attribute
+line 77 column 17 - Warning: <img> lacks "alt" attribute
+line 16 column 9 - Warning: <div> proprietary attribute "img"
+Ejecutando tidy en Ponencias.html ... 
+line 9 column 78 - Warning: unescaped & or unknown entity "&display"
+line 12 column 3 - Warning: content occurs after end of body
+line 12 column 3 - Warning: content occurs after end of body
+line 12 column 3 - Warning: content occurs after end of body
+line 16 column 9 - Warning: <img> attribute "height" has invalid value "40px"
+line 46 column 9 - Warning: <img> escaping malformed URI reference
+line 46 column 9 - Warning: <img> illegal characters found in URI
+line 64 column 9 - Warning: <img> escaping malformed URI reference
+line 64 column 9 - Warning: <img> illegal characters found in URI
+line 82 column 9 - Warning: <img> escaping malformed URI reference
+line 82 column 9 - Warning: <img> illegal characters found in URI
+line 100 column 9 - Warning: <img> escaping malformed URI reference
+line 100 column 9 - Warning: <img> illegal characters found in URI
+line 118 column 9 - Warning: <img> escaping malformed URI reference
+line 118 column 9 - Warning: <img> illegal characters found in URI
+line 136 column 9 - Warning: <img> escaping malformed URI reference
+line 136 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en Registro.html ... 
+line 10 column 76 - Warning: unescaped & or unknown entity "&display"
+line 17 column 7 - Warning: <img> attribute "height" has invalid value "40px"
+Ejecutando tidy en Cursos.html ... 
+Ejecutando tidy en InicioPrincipal.html ... 
+Ejecutando tidy en Ponencias.html ... 
+Ejecutando tidy en Registro.html ... 

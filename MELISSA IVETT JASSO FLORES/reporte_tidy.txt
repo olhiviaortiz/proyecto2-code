@@ -1,0 +1,114 @@
+Ejecutando tidy en 1-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 15 column 9 - Warning: <img> escaping malformed URI reference
+line 15 column 9 - Warning: <img> illegal characters found in URI
+line 43 column 13 - Warning: <img> escaping malformed URI reference
+line 43 column 13 - Warning: <img> illegal characters found in URI
+line 44 column 13 - Warning: <img> escaping malformed URI reference
+line 44 column 13 - Warning: <img> illegal characters found in URI
+line 45 column 13 - Warning: <img> escaping malformed URI reference
+line 45 column 13 - Warning: <img> illegal characters found in URI
+line 46 column 13 - Warning: <img> escaping malformed URI reference
+line 46 column 13 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 2-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+line 89 column 54 - Warning: <a> attribute "href" lacks value
+line 90 column 55 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en 3-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+line 61 column 17 - Warning: <img> escaping malformed URI reference
+line 61 column 17 - Warning: <img> illegal characters found in URI
+line 79 column 17 - Warning: <img> escaping malformed URI reference
+line 79 column 17 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 3.1-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 3.2-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 3.3-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 3.4-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+line 33 column 17 - Warning: <img> escaping malformed URI reference
+line 33 column 17 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 3.5-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 3.6-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+line 33 column 17 - Warning: <img> escaping malformed URI reference
+line 33 column 17 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 4-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 4.1-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 4.2-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 4.3-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 4.4-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 4.5-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 4.6-pag-inter.html ... 
+line 8 column 187 - Warning: unescaped & or unknown entity "&display"
+line 9 column 83 - Warning: unescaped & or unknown entity "&display"
+line 16 column 9 - Warning: <img> escaping malformed URI reference
+line 16 column 9 - Warning: <img> illegal characters found in URI
+Ejecutando tidy en 1-pag-inter.html ... 
+Ejecutando tidy en 2-pag-inter.html ... 
+Ejecutando tidy en 3-pag-inter.html ... 
+Ejecutando tidy en 3.1-pag-inter.html ... 
+Ejecutando tidy en 3.2-pag-inter.html ... 
+Ejecutando tidy en 3.3-pag-inter.html ... 
+Ejecutando tidy en 3.4-pag-inter.html ... 
+Ejecutando tidy en 3.5-pag-inter.html ... 
+Ejecutando tidy en 3.6-pag-inter.html ... 
+Ejecutando tidy en 4-pag-inter.html ... 
+Ejecutando tidy en 4.1-pag-inter.html ... 
+Ejecutando tidy en 4.2-pag-inter.html ... 
+Ejecutando tidy en 4.3-pag-inter.html ... 
+Ejecutando tidy en 4.4-pag-inter.html ... 
+Ejecutando tidy en 4.5-pag-inter.html ... 
+Ejecutando tidy en 4.6-pag-inter.html ... 

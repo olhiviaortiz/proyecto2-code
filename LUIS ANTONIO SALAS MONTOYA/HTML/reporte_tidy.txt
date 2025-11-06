@@ -1,0 +1,57 @@
+Ejecutando tidy en interdise¤o26pantallacursos.html ... 
+line 7 column 96 - Warning: unescaped & or unknown entity "&display"
+line 17 column 1 - Warning: inserting implicit <body>
+line 22 column 5 - Warning: <a> escaping malformed URI reference
+line 27 column 8 - Warning: <a> escaping malformed URI reference
+line 32 column 10 - Warning: <a> escaping malformed URI reference
+line 39 column 10 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en interdise¤o26pantallaponencias.html ... 
+line 7 column 96 - Warning: unescaped & or unknown entity "&display"
+line 16 column 1 - Warning: inserting implicit <body>
+line 21 column 6 - Warning: <a> escaping malformed URI reference
+line 26 column 9 - Warning: <a> escaping malformed URI reference
+line 30 column 10 - Warning: <a> escaping malformed URI reference
+line 35 column 10 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en interdise¤o26pantallaprincipal.html ... 
+line 7 column 96 - Warning: unescaped & or unknown entity "&display"
+line 51 column 60 - Warning: <button> dropping value "registrateaquiboton" for repeated attribute "class"
+line 51 column 60 - Warning: missing </button> before </a>
+line 51 column 151 - Warning: discarding unexpected </button>
+line 26 column 8 - Warning: <a> escaping malformed URI reference
+line 32 column 8 - Warning: <a> escaping malformed URI reference
+line 36 column 9 - Warning: <a> escaping malformed URI reference
+line 40 column 9 - Warning: <a> escaping malformed URI reference
+line 51 column 15 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en interdise¤o26pantallaregistro.html ... 
+line 7 column 96 - Warning: unescaped & or unknown entity "&display"
+line 64 column 9 - Warning: <input> dropping value "rectanguloparatxtbase" for repeated attribute "class"
+line 82 column 9 - Warning: <input> dropping value "rectanguloparatxtbase" for repeated attribute "class"
+line 99 column 9 - Warning: <input> dropping value "rectanguloparatxtbase" for repeated attribute "class"
+line 118 column 9 - Warning: <input> dropping value "rectanguloparatxtbase02" for repeated attribute "class"
+line 152 column 120 - Warning: discarding unexpected <label>
+line 152 column 127 - Warning: discarding unexpected plain text
+line 152 column 183 - Warning: discarding unexpected </label>
+line 154 column 11 - Warning: discarding unexpected <form>
+line 170 column 9 - Warning: discarding unexpected </form>
+line 171 column 7 - Warning: discarding unexpected </div>
+line 152 column 9 - Warning: missing </select>
+line 149 column 9 - Warning: missing </form>
+line 147 column 4 - Warning: missing </div>
+line 143 column 6 - Warning: missing </div>
+line 139 column 3 - Warning: missing </div>
+line 130 column 13 - Warning: missing </div>
+line 26 column 7 - Warning: <a> escaping malformed URI reference
+line 32 column 8 - Warning: <a> escaping malformed URI reference
+line 37 column 8 - Warning: <a> escaping malformed URI reference
+line 41 column 9 - Warning: <a> escaping malformed URI reference
+line 82 column 9 - Warning: <input> anchor "Camponombre" already defined
+line 99 column 9 - Warning: <input> anchor "Camponombre" already defined
+line 118 column 9 - Warning: <input> anchor "Camponombre" already defined
+line 63 column 9 - Warning: trimming empty <label>
+line 81 column 9 - Warning: trimming empty <label>
+line 98 column 9 - Warning: trimming empty <label>
+line 117 column 9 - Warning: trimming empty <label>
+Ejecutando tidy en interdise¤o26pantallacursos.html ... 
+Ejecutando tidy en interdise¤o26pantallaponencias.html ... 
+Ejecutando tidy en interdise¤o26pantallaprincipal.html ... 
+Ejecutando tidy en interdise¤o26pantallaregistro.html ... 

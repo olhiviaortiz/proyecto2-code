@@ -1,0 +1,169 @@
+Ejecutando tidy en Accesibilidad.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Agilidad.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Comunicacion_Visual.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Dise¤o_Critico.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Ecoinovacion.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Empaque_Funcional.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en etica.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 48 column 17 - Warning: missing </div>
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 56 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Experiencias.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Impacto.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Metodologia.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Proposito.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Tendencias.html ... 
+line 8 column 9 - Warning: <link> missing '>' for end of tag
+line 11 column 106 - Warning: unescaped & or unknown entity "&display"
+line 12 column 106 - Warning: unescaped & or unknown entity "&display"
+line 15 column 153 - Warning: unescaped & or unknown entity "&display"
+line 18 column 142 - Warning: unescaped & or unknown entity "&display"
+line 24 column 17 - Warning: <a> escaping malformed URI reference
+line 24 column 56 - Warning: <img> escaping malformed URI reference
+line 24 column 56 - Warning: <img> lacks "alt" attribute
+line 27 column 17 - Warning: <a> escaping malformed URI reference
+line 30 column 17 - Warning: <a> escaping malformed URI reference
+line 33 column 17 - Warning: <a> escaping malformed URI reference
+line 57 column 29 - Warning: <a> escaping malformed URI reference
+Ejecutando tidy en Accesibilidad.html ... 
+Ejecutando tidy en Agilidad.html ... 
+Ejecutando tidy en Comunicacion_Visual.html ... 
+Ejecutando tidy en Dise¤o_Critico.html ... 
+Ejecutando tidy en Ecoinovacion.html ... 
+Ejecutando tidy en Empaque_Funcional.html ... 
+Ejecutando tidy en etica.html ... 
+Ejecutando tidy en Experiencias.html ... 
+Ejecutando tidy en Impacto.html ... 
+Ejecutando tidy en Metodologia.html ... 
+Ejecutando tidy en Proposito.html ... 
+Ejecutando tidy en Tendencias.html ... 

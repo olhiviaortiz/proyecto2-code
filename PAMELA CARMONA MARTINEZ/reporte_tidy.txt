@@ -1,0 +1,58 @@
+Ejecutando tidy en Conferencia1.html ... 
+line 8 column 101 - Warning: unescaped & or unknown entity "&family"
+line 8 column 133 - Warning: unescaped & or unknown entity "&display"
+line 27 column 1 - Warning: discarding unexpected <body>
+line 49 column 13 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en Conferencias.html ... 
+line 8 column 101 - Warning: unescaped & or unknown entity "&family"
+line 8 column 133 - Warning: unescaped & or unknown entity "&display"
+line 30 column 13 - Warning: <img> lacks "alt" attribute
+line 38 column 13 - Warning: <img> lacks "alt" attribute
+line 42 column 17 - Warning: <a> attribute "href" lacks value
+line 46 column 13 - Warning: <img> lacks "alt" attribute
+line 57 column 13 - Warning: <img> lacks "alt" attribute
+line 61 column 17 - Warning: <a> attribute "href" lacks value
+line 65 column 13 - Warning: <img> lacks "alt" attribute
+line 69 column 17 - Warning: <a> attribute "href" lacks value
+line 73 column 13 - Warning: <img> lacks "alt" attribute
+line 77 column 13 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en Curso1.html ... 
+line 8 column 101 - Warning: unescaped & or unknown entity "&family"
+line 8 column 133 - Warning: unescaped & or unknown entity "&display"
+line 27 column 1 - Warning: discarding unexpected <body>
+line 28 column 5 - Warning: missing </div>
+line 48 column 13 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en Cursos.html ... 
+line 8 column 101 - Warning: unescaped & or unknown entity "&family"
+line 8 column 133 - Warning: unescaped & or unknown entity "&display"
+line 30 column 13 - Warning: <img> lacks "alt" attribute
+line 38 column 13 - Warning: <img> lacks "alt" attribute
+line 42 column 13 - Warning: <a> attribute "href" lacks value
+line 46 column 13 - Warning: <img> lacks "alt" attribute
+line 50 column 17 - Warning: <a> attribute "href" lacks value
+line 57 column 13 - Warning: <img> lacks "alt" attribute
+line 61 column 17 - Warning: <a> attribute "href" lacks value
+line 65 column 13 - Warning: <img> lacks "alt" attribute
+line 69 column 17 - Warning: <a> attribute "href" lacks value
+line 73 column 13 - Warning: <img> lacks "alt" attribute
+line 77 column 13 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en Proyecto2.html ... 
+line 8 column 101 - Warning: unescaped & or unknown entity "&family"
+line 8 column 133 - Warning: unescaped & or unknown entity "&display"
+line 35 column 13 - Warning: <img> lacks "alt" attribute
+line 48 column 13 - Warning: <img> lacks "alt" attribute
+line 56 column 13 - Warning: <img> lacks "alt" attribute
+line 60 column 13 - Warning: <a> attribute "href" lacks value
+line 64 column 13 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en registro.html ... 
+line 8 column 101 - Warning: unescaped & or unknown entity "&family"
+line 8 column 133 - Warning: unescaped & or unknown entity "&display"
+line 54 column 5 - Warning: discarding unexpected </div>
+line 28 column 13 - Warning: <img> attribute "width" has invalid value "700px"
+line 28 column 13 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en Conferencia1.html ... 
+Ejecutando tidy en Conferencias.html ... 
+Ejecutando tidy en Curso1.html ... 
+Ejecutando tidy en Cursos.html ... 
+Ejecutando tidy en Proyecto2.html ... 
+Ejecutando tidy en registro.html ... 

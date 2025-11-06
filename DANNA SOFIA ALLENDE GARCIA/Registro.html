@@ -1,110 +1,150 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-        <link rel="stylesheet" href="./CSS/Index.css">
-        <link rel="stylesheet" href="./CSS/Pagina_principal.css">
-        <link rel="stylesheet" href="./CSS/Registro.css">
-        <link rel="stylesheet" href="./CSS/Cursos_ponencias.css">
-    </head>
-
-    <body class="img-fondo">
-<!--menu-->
-        <div class="columnas menu">
-            <a href="./Inicio.html" class="fondo">
-                <div class="logo"></div>
-            </a>
-            <div class="link-m">
-                <a href="./Inicio.html" class="a">Inicio</a>
-            </div>
-            <div class="link-m">
-                <a href="./Cursos_ponencias.html" class="a">Cursos</a>
-            </div>
-            <div class="link-m">
-                <a href="./Cursos_ponencias.html" class="a2">Ponencias</a>
-            </div>
-            <div class="link-m">
-                <a href="./Registro.html" class="a">Registro</a>
-            </div>
-        </div>
-<!--fin menu-->
-<!--Registro-->
-        <div class="registro">
-            <h2 class="titulo">Registrarse</h1>
-            <h3 class="t-input">Correo institucional</h3>
-            <input type="email" id="correo" class="i-normal" placeholder="al123456@gmail.com">
-            <div class="columnas">
-                <h3 class="t-input">Nombre(S)</h3>                
-                <h3 class="t-input">Apellidos</h3>
-            </div>
-            <div class="columnas txt-c2">
-                <input type="text" id="nombres" class="a-centro i-dividido" placeholder="Benito">
-                <input type="text" id="apellidos" class="a-centro i-dividido" placeholder="Benítez">                              
-            </div>
-            <h3 class="t-input a-centro i-normal">Carrera</h3>
-                <select>
-                    <option value="elegir"></option>
-                    <option value="arquitectura">Arquitectura</option>
-                    <option value="ing-civil">Ingenieria civil</option>  
-                    <option value="diseño-grafico">Diseño gráfico</option>
-                    <option value="diseño-interiores">Diseño de interiores</option>
-                    <option value="diseño-moda">Diseño de Moda</option>
-                    <option value="diseño-industrial">Diseño industrial</option>
-                    <option value="urbanismo">Urbanismo</option>
-                </select>
-            <div class="columnas">
-                <h3 class="t-input">Semestre</h3>
-                <h3 class="t-input">ID</h3>
-            </div>
-            <div class="columnas txt-c2">
-                <select class="a-centro i-dividido">
-                    <option value="elegir"></option>
-                    <option value="1ro">Primer semestre</option>
-                    <option value="2do">Segundo semestre</option>  
-                    <option value="3ro">Tercer semestre</option>
-                    <option value="4to">Cuarto semestre</option>
-                    <option value="5to">Quinto semestre</option>
-                    <option value="6to">Sexto semestre</option>
-                    <option value="7mo">Septimo semestre</option>
-                    <option value="8vo">Octavo semestre</option>
-                    <option value="9no">Noveno semestre</option>
-                    <option value="10mo">Decimo semestre</option>
-                </select>
-                <input type="number" class="a-centro i-dividido" placeholder="ej. 301234">
-            </div>
-            <h3 class="t-input">Contraseña</h3>
-                <input type="password" class="a-centro i-normal">
-            <h3 class="t-input">Cursos</h3>
-                <select>
-                    <option value="elegir">Elegir</option>
-                    <option value="promptlab">Prompt lab</option>
-                    <option value="comic">Bien Mucho Comic</option>  
-                    <option value="historiasconplumon">Historias en plumón</option>
-                    <option value="caligrafitti">Caligrafitti</option>
-                </select>
-            <h3 class="t-input">Ponencias</h3>
-                <select class="s-final">
-                    <option value="elegir">Elegir</option>
-                    <option value="serigrafia">Inclinación y efecto</option>
-                    <option value="Ux-ui">Bases del UX y UI</option>  
-                    <option value="diseña-poder">Disena con poder</option>
-                    <option value="branding">Branding personal</option>
-                </select>
-            <div class="columnas space">
-                <a href="">
-                    <button type="reset" value="Reset" class="b-secundario">Borrar</button>
-                </a>
-                <a href="">
-                    <button type="submit" value="Submit" class="b-principal">Registrarse</button>
-                </a>            
-            </div>
-        </div>
-<!--Fin registro-->
-    </body>
+<head>
+  <meta name="generator" content="HTML Tidy for HTML5 for Windows version 5.9.14">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./CSS/Index.css">
+  <link rel="stylesheet" href="./CSS/Pagina_principal.css">
+  <link rel="stylesheet" href="./CSS/Registro.css">
+  <link rel="stylesheet" href="./CSS/Cursos_ponencias.css">
+  <title></title>
+</head>
+<body class="img-fondo">
+  <!--menu-->
+  <div class="columnas menu">
+    <a href="./Inicio.html" class="fondo">
+    <div class="logo"></div></a>
+    <div class="link-m">
+      <a href="./Inicio.html" class="a">Inicio</a>
+    </div>
+    <div class="link-m">
+      <a href="./Cursos_ponencias.html" class="a">Cursos</a>
+    </div>
+    <div class="link-m">
+      <a href="./Cursos_ponencias.html" class="a2">Ponencias</a>
+    </div>
+    <div class="link-m">
+      <a href="./Registro.html" class="a">Registro</a>
+    </div>
+  </div><!--fin menu-->
+  <!--Registro-->
+  <div class="registro">
+    <h2 class="titulo">Registrarse</h2>
+    <h3 class="t-input">Correo institucional</h3><input type="email" id="correo" class="i-normal" placeholder="al123456@gmail.com">
+    <div class="columnas">
+      <h3 class="t-input">Nombre(S)</h3>
+      <h3 class="t-input">Apellidos</h3>
+    </div>
+    <div class="columnas txt-c2">
+      <input type="text" id="nombres" class="a-centro i-dividido" placeholder="Benito"> <input type="text" id="apellidos" class="a-centro i-dividido" placeholder="Benítez">
+    </div>
+    <h3 class="t-input a-centro i-normal">Carrera</h3><select>
+      <option value="elegir">
+      </option>
+      <option value="arquitectura">
+        Arquitectura
+      </option>
+      <option value="ing-civil">
+        Ingenieria civil
+      </option>
+      <option value="diseño-grafico">
+        Diseño gráfico
+      </option>
+      <option value="diseño-interiores">
+        Diseño de interiores
+      </option>
+      <option value="diseño-moda">
+        Diseño de Moda
+      </option>
+      <option value="diseño-industrial">
+        Diseño industrial
+      </option>
+      <option value="urbanismo">
+        Urbanismo
+      </option>
+    </select>
+    <div class="columnas">
+      <h3 class="t-input">Semestre</h3>
+      <h3 class="t-input">ID</h3>
+    </div>
+    <div class="columnas txt-c2">
+      <select class="a-centro i-dividido">
+        <option value="elegir">
+        </option>
+        <option value="1ro">
+          Primer semestre
+        </option>
+        <option value="2do">
+          Segundo semestre
+        </option>
+        <option value="3ro">
+          Tercer semestre
+        </option>
+        <option value="4to">
+          Cuarto semestre
+        </option>
+        <option value="5to">
+          Quinto semestre
+        </option>
+        <option value="6to">
+          Sexto semestre
+        </option>
+        <option value="7mo">
+          Septimo semestre
+        </option>
+        <option value="8vo">
+          Octavo semestre
+        </option>
+        <option value="9no">
+          Noveno semestre
+        </option>
+        <option value="10mo">
+          Decimo semestre
+        </option>
+      </select> <input type="number" class="a-centro i-dividido" placeholder="ej. 301234">
+    </div>
+    <h3 class="t-input">Contraseña</h3><input type="password" class="a-centro i-normal">
+    <h3 class="t-input">Cursos</h3><select>
+      <option value="elegir">
+        Elegir
+      </option>
+      <option value="promptlab">
+        Prompt lab
+      </option>
+      <option value="comic">
+        Bien Mucho Comic
+      </option>
+      <option value="historiasconplumon">
+        Historias en plumón
+      </option>
+      <option value="caligrafitti">
+        Caligrafitti
+      </option>
+    </select>
+    <h3 class="t-input">Ponencias</h3><select class="s-final">
+      <option value="elegir">
+        Elegir
+      </option>
+      <option value="serigrafia">
+        Inclinación y efecto
+      </option>
+      <option value="Ux-ui">
+        Bases del UX y UI
+      </option>
+      <option value="diseña-poder">
+        Disena con poder
+      </option>
+      <option value="branding">
+        Branding personal
+      </option>
+    </select>
+    <div class="columnas space">
+      <a href=""><button type="reset" value="Reset" class="b-secundario">Borrar</button></a> <a href=""><button type="submit" value="Submit" class="b-principal">Registrarse</button></a>
+    </div>
+  </div><!--Fin registro-->
+</body>
 </html>

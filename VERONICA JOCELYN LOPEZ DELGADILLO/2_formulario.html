@@ -1,166 +1,102 @@
 <!DOCTYPE html>
 <html>
-<meta charset="UTF-8">
-
-    <head>
-        <link rel="stylesheet" href="css/2_formulario.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
-    <body class="imagentextura">
-<!--Default-->      
-        <div class="columna barra">
-            <img src="./imagenes/logouaa.png" style="height: 55px; padding-top: .5%; padding-right: 5%;">
-            <div class="estilo hover_bordes">
-                <a href="1_inicio.html" style="text-align: center;">Inicio</a>
-            </div>
-
-            <div class="estilo hover_bordes">
-                <a href="2_formulario.html" style="text-align: center;">Registro</a>
-            </div>
-
-            <div class="estilo hover_bordes">
-                <a href="3_cards_cursos.html" style="text-align: center;">Cursos</a>
-            </div>
-
-            <div class="estilo hover_bordes">
-                <a href="4_cards_ponencias.html" style="text-align: center;">Ponencias</a>
-            </div>
-            <img src="./imagenes/ccdc.png" style="height: 55px; padding-top: .5%; padding-left: 5%;">
-        </div>
-        </div>
-<!--fin barra superior-->
-        <div class="imagenfondo_cursos">
-        </div>
-        <h2 class="centro">¡Bienvenido Gallo! Comienza esta nueva experiencia de diseño completando<br>tu registro para que recibas todas las novedades</h2>
-
-        
-        <div class="columnas">
-            <form>
-                <label for="PrimerNombre">Nombre completo: *
-                    <div class="form-control">
-                        <input class="input input-alt" placeholder="Ej. Juan Pedro Lira Perez" required="" type="text">
-                        <span class="input-border input-border-alt"></span>
-                    </div>
-                </label>
-            </form>
-            <form>
-                <label for="PrimerNombre">Carrera: *
-                    <div class="form-control">
-                        <input class="input input-alt" placeholder="Ej. Diseño industrial" required="" type="text">
-                        <span class="input-border input-border-alt"></span>
-                    </div>
-                </label>
-            </form>
-        </div>
-        <br>
-
-        <div class="columnas">
-            <form>
-                <label for="PrimerNombre">ID: *
-                    <div class="form-control">
-                        <input class="input input-alt" placeholder="226699" required="" type="text">
-                        <span class="input-border input-border-alt"></span>
-                    </div>
-                </label>
-            </form>
-            <form>
-                <label for="PrimerNombre">Semestre: *
-                    <div class="form-control">
-                        <input class="input input-alt" placeholder="3er semestre" required="" type="text">
-                        <span class="input-border input-border-alt"></span>
-                    </div>
-                </label>
-            </form>
-        </div>
-        <br>
-      
-        <div class="columnas">
-            <form>
-                <label for="PrimerNombre">Correo institucional: *
-                    <div class="form-control">
-                        <input class="input input-alt" placeholder="Ej. juan@edu.uaa.mx" required="" type="text">
-                        <span class="input-border input-border-alt"></span>
-                    </div>
-                </label>
-            </form>
-            <form>
-                <label for="PrimerNombre">Número de teléfono: *
-                    <div class="form-control">
-                        <input class="input input-alt" placeholder="449 333 4735" required="" type="text">
-                        <span class="input-border input-border-alt"></span>
-                    </div>
-                </label>
-            </form>
-        </div>
-        <br>
-
-        <div class="columnas">
-            <form>
-                <label for="cursos">Selecciona un curso: *</label>
-                <br>
-                    <input  type="radio" id="acuarela" name="cursos" value="acuarela">
-                <label style="color:#D13384" for="acuarela">Paisaje en acuarela</label>
-                <br>
-                    <input type="radio" id="personajes" name="cursos" value="personajes">
-                <label style="color:#D13384" for="otoño">Ilustración de personajes</label>
-                <br>
-                    <input type="radio" id="Grafitti" name="cursos" value="Grafitti">
-                <label style="color:#D13384" for="Grafitti">Grafitti</label>
-                <br>
-                    <input type="radio" id="carteles" name="cursos" value="carteles">
-                <label style="color:#D13384" for="carteles">Diseño de carteles</label>
-                <br>
-                    <input type="radio" id="animacion" name="cursos" value="animacion">
-                <label style="color:#D13384" for="animacion">Animación 2D</label>
-                <br>
-                    <input type="radio" id="mascaras" name="cursos" value="mascaras">
-                <label style="color:#D13384" for="mascaras">Expresión y mascaras</label>
-                <br>
-            </form>
-
-            <form>
-                <label for="ponencias">Selecciona una ponencia: *</label>
-                <br>
-                    <input type="radio" id="concepto" name="ponencias" value="concepto">
-                <label style="color:#D13384" for="concepto">Conceptualiza-te</label>
-                <br>
-                    <input type="radio" id="diseñando" name="ponencias" value="diseñando">
-                <label style="color:#D13384" for="diseñando">Diseñando-Ando</label>
-                <br>
-                    <input type="radio" id="diseño" name="ponencias" value="diseño">
-                <label style="color:#D13384" for="diseño">Accesibilidad y diseño</label>
-                <br>
-                    <input type="radio" id="expresion" name="ponencias" value="expresion">
-                <label style="color:#D13384" for="expresion">Stickers y expresión</label>
-                <br>
-                    <input type="radio" id="story" name="ponencias" value="story">
-                <label style="color:#D13384" for="story">Storytelling</label>
-                <br>
-                    <input type="radio" id="mexico" name="ponencias" value="mexico">
-                <label style="color:#D13384" for="mexico">México y su diseño</label>
-                <br>
-                
-            </form>
-        </div>
-
-
-        <div class="columnas">
-            <form>
-                <button class="buttone" href="">Enviar </button>
-            </form>
-
-            <form>
-                <button class="button" href="">Cancelar </button>
-            </form>
-
-        </div>
-
-
-
-
-
-
-    </body>
+<head>
+  <meta name="generator" content="HTML Tidy for HTML5 for Windows version 5.9.14">
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/2_formulario.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;display=swap" rel="stylesheet">
+  <title></title>
+</head>
+<body class="imagentextura">
+  <!--Default-->
+  <div class="columna barra"><img src="./imagenes/logouaa.png" style="height: 55px; padding-top: .5%; padding-right: 5%;">
+  <div class="estilo hover_bordes">
+    <a href="1_inicio.html" style="text-align: center;">Inicio</a>
+  </div>
+  <div class="estilo hover_bordes">
+    <a href="2_formulario.html" style="text-align: center;">Registro</a>
+  </div>
+  <div class="estilo hover_bordes">
+    <a href="3_cards_cursos.html" style="text-align: center;">Cursos</a>
+  </div>
+  <div class="estilo hover_bordes">
+    <a href="4_cards_ponencias.html" style="text-align: center;">Ponencias</a>
+  </div><img src="./imagenes/ccdc.png" style="height: 55px; padding-top: .5%; padding-left: 5%;"></div><!--fin barra superior-->
+  <div class="imagenfondo_cursos"></div>
+  <h2 class="centro">¡Bienvenido Gallo! Comienza esta nueva experiencia de diseño completando<br>
+  tu registro para que recibas todas las novedades</h2>
+  <div class="columnas">
+    <form>
+      <label for="PrimerNombre">Nombre completo: *</label>
+      <div class="form-control">
+        <label for="PrimerNombre"><input class="input input-alt" placeholder="Ej. Juan Pedro Lira Perez" required="" type="text"> </label>
+      </div>
+    </form>
+    <form>
+      <label for="PrimerNombre">Carrera: *</label>
+      <div class="form-control">
+        <label for="PrimerNombre"><input class="input input-alt" placeholder="Ej. Diseño industrial" required="" type="text"> </label>
+      </div>
+    </form>
+  </div><br>
+  <div class="columnas">
+    <form>
+      <label for="PrimerNombre">ID: *</label>
+      <div class="form-control">
+        <label for="PrimerNombre"><input class="input input-alt" placeholder="226699" required="" type="text"> </label>
+      </div>
+    </form>
+    <form>
+      <label for="PrimerNombre">Semestre: *</label>
+      <div class="form-control">
+        <label for="PrimerNombre"><input class="input input-alt" placeholder="3er semestre" required="" type="text"> </label>
+      </div>
+    </form>
+  </div><br>
+  <div class="columnas">
+    <form>
+      <label for="PrimerNombre">Correo institucional: *</label>
+      <div class="form-control">
+        <label for="PrimerNombre"><input class="input input-alt" placeholder="Ej. juan@edu.uaa.mx" required="" type="text"> </label>
+      </div>
+    </form>
+    <form>
+      <label for="PrimerNombre">Número de teléfono: *</label>
+      <div class="form-control">
+        <label for="PrimerNombre"><input class="input input-alt" placeholder="449 333 4735" required="" type="text"> </label>
+      </div>
+    </form>
+  </div><br>
+  <div class="columnas">
+    <form>
+      <label for="cursos">Selecciona un curso: *</label><br>
+      <input type="radio" id="acuarela" name="cursos" value="acuarela"> <label style="color:#D13384" for="acuarela">Paisaje en acuarela</label><br>
+      <input type="radio" id="personajes" name="cursos" value="personajes"> <label style="color:#D13384" for="otoño">Ilustración de personajes</label><br>
+      <input type="radio" id="Grafitti" name="cursos" value="Grafitti"> <label style="color:#D13384" for="Grafitti">Grafitti</label><br>
+      <input type="radio" id="carteles" name="cursos" value="carteles"> <label style="color:#D13384" for="carteles">Diseño de carteles</label><br>
+      <input type="radio" id="animacion" name="cursos" value="animacion"> <label style="color:#D13384" for="animacion">Animación 2D</label><br>
+      <input type="radio" id="mascaras" name="cursos" value="mascaras"> <label style="color:#D13384" for="mascaras">Expresión y mascaras</label><br>
+    </form>
+    <form>
+      <label for="ponencias">Selecciona una ponencia: *</label><br>
+      <input type="radio" id="concepto" name="ponencias" value="concepto"> <label style="color:#D13384" for="concepto">Conceptualiza-te</label><br>
+      <input type="radio" id="diseñando" name="ponencias" value="diseñando"> <label style="color:#D13384" for="diseñando">Diseñando-Ando</label><br>
+      <input type="radio" id="diseño" name="ponencias" value="diseño"> <label style="color:#D13384" for="diseño">Accesibilidad y diseño</label><br>
+      <input type="radio" id="expresion" name="ponencias" value="expresion"> <label style="color:#D13384" for="expresion">Stickers y expresión</label><br>
+      <input type="radio" id="story" name="ponencias" value="story"> <label style="color:#D13384" for="story">Storytelling</label><br>
+      <input type="radio" id="mexico" name="ponencias" value="mexico"> <label style="color:#D13384" for="mexico">México y su diseño</label><br>
+    </form>
+  </div>
+  <div class="columnas">
+    <form>
+      <button class="buttone" href="">Enviar</button>
+    </form>
+    <form>
+      <button class="button" href="">Cancelar</button>
+    </form>
+  </div>
+</body>
 </html>

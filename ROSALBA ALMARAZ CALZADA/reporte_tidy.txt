@@ -1,0 +1,57 @@
+Ejecutando tidy en cursos.html ... 
+line 8 column 102 - Warning: unescaped & or unknown entity "&display"
+line 9 column 117 - Warning: unescaped & or unknown entity "&display"
+line 10 column 103 - Warning: unescaped & or unknown entity "&display"
+line 105 column 1 - Warning: discarding unexpected <html>
+line 3 column 5 - Warning: inserting missing 'title' element
+line 16 column 17 - Warning: <img> escaping malformed URI reference
+line 16 column 17 - Warning: <img> attribute "height" has invalid value "50px"
+line 19 column 17 - Warning: <img> escaping malformed URI reference
+line 19 column 17 - Warning: <img> attribute "height" has invalid value "90px"
+line 47 column 60 - Warning: <a> attribute "href" lacks value
+line 57 column 60 - Warning: <a> attribute "href" lacks value
+line 67 column 60 - Warning: <a> attribute "href" lacks value
+line 80 column 60 - Warning: <a> attribute "href" lacks value
+line 90 column 60 - Warning: <a> attribute "href" lacks value
+line 100 column 60 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en inicio.html ... 
+line 8 column 102 - Warning: unescaped & or unknown entity "&display"
+line 9 column 117 - Warning: unescaped & or unknown entity "&display"
+line 10 column 103 - Warning: unescaped & or unknown entity "&display"
+line 3 column 5 - Warning: inserting missing 'title' element
+line 16 column 17 - Warning: <img> escaping malformed URI reference
+line 16 column 17 - Warning: <img> attribute "height" has invalid value "50px"
+line 19 column 17 - Warning: <img> escaping malformed URI reference
+line 19 column 17 - Warning: <img> attribute "height" has invalid value "90px"
+line 49 column 60 - Warning: <a> attribute "href" lacks value
+line 59 column 60 - Warning: <a> attribute "href" lacks value
+line 69 column 60 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en ponencias.html ... 
+line 8 column 102 - Warning: unescaped & or unknown entity "&display"
+line 9 column 117 - Warning: unescaped & or unknown entity "&display"
+line 10 column 103 - Warning: unescaped & or unknown entity "&display"
+line 105 column 1 - Warning: discarding unexpected <html>
+line 3 column 5 - Warning: inserting missing 'title' element
+line 16 column 17 - Warning: <img> escaping malformed URI reference
+line 16 column 17 - Warning: <img> attribute "height" has invalid value "50px"
+line 19 column 17 - Warning: <img> escaping malformed URI reference
+line 19 column 17 - Warning: <img> attribute "height" has invalid value "90px"
+line 47 column 60 - Warning: <a> attribute "href" lacks value
+line 57 column 60 - Warning: <a> attribute "href" lacks value
+line 67 column 60 - Warning: <a> attribute "href" lacks value
+line 80 column 60 - Warning: <a> attribute "href" lacks value
+line 90 column 60 - Warning: <a> attribute "href" lacks value
+line 100 column 60 - Warning: <a> attribute "href" lacks value
+Ejecutando tidy en registro.html ... 
+line 8 column 110 - Warning: unescaped & or unknown entity "&display"
+line 9 column 125 - Warning: unescaped & or unknown entity "&display"
+line 10 column 111 - Warning: unescaped & or unknown entity "&display"
+line 3 column 9 - Warning: inserting missing 'title' element
+line 16 column 33 - Warning: <img> escaping malformed URI reference
+line 16 column 33 - Warning: <img> attribute "height" has invalid value "50px"
+line 19 column 33 - Warning: <img> escaping malformed URI reference
+line 19 column 33 - Warning: <img> attribute "height" has invalid value "90px"
+Ejecutando tidy en cursos.html ... 
+Ejecutando tidy en inicio.html ... 
+Ejecutando tidy en ponencias.html ... 
+Ejecutando tidy en registro.html ... 

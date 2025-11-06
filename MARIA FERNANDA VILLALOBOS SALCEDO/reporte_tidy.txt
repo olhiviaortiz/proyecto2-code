@@ -1,0 +1,43 @@
+Ejecutando tidy en P2_01_Villalobos_Salcedo_Marifer.html ... 
+line 9 column 80 - Warning: unescaped & or unknown entity "&display"
+line 10 column 118 - Warning: unescaped & or unknown entity "&family"
+line 10 column 144 - Warning: unescaped & or unknown entity "&display"
+line 38 column 14 - Warning: inserting implicit <p>
+line 29 column 17 - Warning: <a> attribute "href" lacks value
+line 38 column 14 - Warning: trimming empty <p>
+line 14 column 13 - Warning: <div> proprietary attribute "href"
+Ejecutando tidy en P2_02_registro_marifer.html ... 
+line 9 column 80 - Warning: unescaped & or unknown entity "&display"
+line 10 column 118 - Warning: unescaped & or unknown entity "&family"
+line 10 column 144 - Warning: unescaped & or unknown entity "&display"
+line 57 column 29 - Warning: <select> dropping value "opciones" for repeated attribute "id"
+line 71 column 29 - Warning: <select> dropping value "opciones" for repeated attribute "id"
+line 32 column 25 - Warning: <input> attribute "id" has invalid value "nombre (s)"
+line 57 column 29 - Warning: <select> anchor "opciones" already defined
+line 71 column 29 - Warning: <select> anchor "opciones" already defined
+line 91 column 25 - Warning: <input> attribute "type" has invalid value "cel"
+line 14 column 13 - Warning: <div> proprietary attribute "href"
+Ejecutando tidy en P2_03_cursos_marifer.html ... 
+line 9 column 80 - Warning: unescaped & or unknown entity "&display"
+line 10 column 118 - Warning: unescaped & or unknown entity "&family"
+line 10 column 144 - Warning: unescaped & or unknown entity "&display"
+line 147 column 9 - Warning: discarding unexpected </div>
+line 28 column 17 - Warning: <a> attribute "href" lacks value
+line 14 column 13 - Warning: <div> proprietary attribute "href"
+Ejecutando tidy en P2_04_ponencias_marifer.html ... 
+line 9 column 80 - Warning: unescaped & or unknown entity "&display"
+line 10 column 118 - Warning: unescaped & or unknown entity "&family"
+line 10 column 144 - Warning: unescaped & or unknown entity "&display"
+line 147 column 9 - Warning: discarding unexpected </div>
+line 28 column 17 - Warning: <a> attribute "href" lacks value
+line 14 column 13 - Warning: <div> proprietary attribute "href"
+Ejecutando tidy en P2_05_mas_info_marifer.html ... 
+line 9 column 80 - Warning: unescaped & or unknown entity "&display"
+line 10 column 118 - Warning: unescaped & or unknown entity "&family"
+line 10 column 144 - Warning: unescaped & or unknown entity "&display"
+line 14 column 13 - Warning: <div> proprietary attribute "href"
+Ejecutando tidy en P2_01_Villalobos_Salcedo_Marifer.html ... 
+Ejecutando tidy en P2_02_registro_marifer.html ... 
+Ejecutando tidy en P2_03_cursos_marifer.html ... 
+Ejecutando tidy en P2_04_ponencias_marifer.html ... 
+Ejecutando tidy en P2_05_mas_info_marifer.html ... 

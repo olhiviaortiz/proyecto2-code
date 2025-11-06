@@ -1,0 +1,45 @@
+Ejecutando tidy en Cursos.html ... 
+line 9 column 84 - Warning: unescaped & or unknown entity "&family"
+line 9 column 107 - Warning: unescaped & or unknown entity "&family"
+line 9 column 170 - Warning: unescaped & or unknown entity "&family"
+line 9 column 189 - Warning: unescaped & or unknown entity "&display"
+line 12 column 9 - Warning: missing </div>
+line 37 column 25 - Warning: <img> lacks "alt" attribute
+line 55 column 25 - Warning: <img> lacks "alt" attribute
+line 72 column 25 - Warning: <img> lacks "alt" attribute
+line 91 column 25 - Warning: <img> lacks "alt" attribute
+line 108 column 25 - Warning: <img> lacks "alt" attribute
+line 124 column 25 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en Inicio.html ... 
+line 9 column 84 - Warning: unescaped & or unknown entity "&family"
+line 9 column 107 - Warning: unescaped & or unknown entity "&family"
+line 9 column 170 - Warning: unescaped & or unknown entity "&family"
+line 9 column 189 - Warning: unescaped & or unknown entity "&display"
+line 38 column 21 - Warning: <img> lacks "alt" attribute
+line 43 column 21 - Warning: <img> lacks "alt" attribute
+line 48 column 21 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en Ponencias.html ... 
+line 9 column 84 - Warning: unescaped & or unknown entity "&family"
+line 9 column 107 - Warning: unescaped & or unknown entity "&family"
+line 9 column 170 - Warning: unescaped & or unknown entity "&family"
+line 9 column 189 - Warning: unescaped & or unknown entity "&display"
+line 12 column 9 - Warning: missing </div>
+line 38 column 25 - Warning: <img> lacks "alt" attribute
+line 55 column 25 - Warning: <img> escaping malformed URI reference
+line 55 column 25 - Warning: <img> lacks "alt" attribute
+line 71 column 25 - Warning: <img> lacks "alt" attribute
+line 90 column 25 - Warning: <img> escaping malformed URI reference
+line 90 column 25 - Warning: <img> lacks "alt" attribute
+line 106 column 25 - Warning: <img> lacks "alt" attribute
+line 121 column 25 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en Registro.html ... 
+line 9 column 84 - Warning: unescaped & or unknown entity "&family"
+line 9 column 107 - Warning: unescaped & or unknown entity "&family"
+line 9 column 170 - Warning: unescaped & or unknown entity "&family"
+line 9 column 189 - Warning: unescaped & or unknown entity "&display"
+line 12 column 9 - Warning: missing </div>
+line 34 column 17 - Warning: <img> lacks "alt" attribute
+Ejecutando tidy en Cursos.html ... 
+Ejecutando tidy en Inicio.html ... 
+Ejecutando tidy en Ponencias.html ... 
+Ejecutando tidy en Registro.html ... 

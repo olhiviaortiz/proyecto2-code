@@ -1,0 +1,62 @@
+Ejecutando tidy en index.html ... 
+line 85 column 21 - Warning: <a> unexpected or duplicate quote mark
+line 85 column 43 - Error: <ion-icon> is not recognized! Did you mean to enable the custom-tags option?
+line 85 column 43 - Warning: discarding unexpected <ion-icon>
+line 85 column 86 - Warning: discarding unexpected </ion-icon>
+line 295 column 5 - Warning: discarding unexpected </div>
+line 20 column 13 - Warning: <img> lacks "alt" attribute
+line 34 column 13 - Warning: <div> anchor "divide" already defined
+line 40 column 13 - Warning: <div> anchor "divide" already defined
+line 67 column 21 - Warning: <img> escaping malformed URI reference
+line 67 column 21 - Warning: <img> illegal characters found in URI
+line 67 column 21 - Warning: <img> lacks "alt" attribute
+line 73 column 21 - Warning: <img> lacks "alt" attribute
+line 79 column 21 - Warning: <img> lacks "alt" attribute
+line 108 column 21 - Warning: <img> lacks "alt" attribute
+line 118 column 21 - Warning: <img> escaping malformed URI reference
+line 118 column 21 - Warning: <img> illegal characters found in URI
+line 118 column 21 - Warning: <img> lacks "alt" attribute
+line 128 column 21 - Warning: <img> escaping malformed URI reference
+line 128 column 21 - Warning: <img> lacks "alt" attribute
+line 138 column 21 - Warning: <img> escaping malformed URI reference
+line 138 column 21 - Warning: <img> lacks "alt" attribute
+line 148 column 21 - Warning: <img> lacks "alt" attribute
+line 158 column 21 - Warning: <img> lacks "alt" attribute
+line 183 column 21 - Warning: <img> escaping malformed URI reference
+line 183 column 21 - Warning: <img> lacks "alt" attribute
+line 193 column 21 - Warning: <img> escaping malformed URI reference
+line 193 column 21 - Warning: <img> lacks "alt" attribute
+line 203 column 21 - Warning: <img> lacks "alt" attribute
+line 213 column 21 - Warning: <img> lacks "alt" attribute
+line 223 column 21 - Warning: <img> escaping malformed URI reference
+line 223 column 21 - Warning: <img> lacks "alt" attribute
+line 233 column 21 - Warning: <img> lacks "alt" attribute
+line 112 column 29 - Warning: <p> proprietary attribute "type"
+line 113 column 29 - Warning: <p> proprietary attribute "type"
+line 122 column 29 - Warning: <p> proprietary attribute "type"
+line 123 column 29 - Warning: <p> proprietary attribute "type"
+line 132 column 29 - Warning: <p> proprietary attribute "type"
+line 133 column 29 - Warning: <p> proprietary attribute "type"
+line 142 column 29 - Warning: <p> proprietary attribute "type"
+line 143 column 29 - Warning: <p> proprietary attribute "type"
+line 152 column 29 - Warning: <p> proprietary attribute "type"
+line 153 column 29 - Warning: <p> proprietary attribute "type"
+line 162 column 29 - Warning: <p> proprietary attribute "type"
+line 163 column 29 - Warning: <p> proprietary attribute "type"
+line 187 column 29 - Warning: <p> proprietary attribute "type"
+line 188 column 29 - Warning: <p> proprietary attribute "type"
+line 197 column 29 - Warning: <p> proprietary attribute "type"
+line 198 column 29 - Warning: <p> proprietary attribute "type"
+line 207 column 29 - Warning: <p> proprietary attribute "type"
+line 208 column 29 - Warning: <p> proprietary attribute "type"
+line 217 column 29 - Warning: <p> proprietary attribute "type"
+line 218 column 29 - Warning: <p> proprietary attribute "type"
+line 227 column 29 - Warning: <p> proprietary attribute "type"
+line 228 column 29 - Warning: <p> proprietary attribute "type"
+line 237 column 29 - Warning: <p> proprietary attribute "type"
+line 238 column 29 - Warning: <p> proprietary attribute "type"
+line 298 column 1 - Warning: <script> proprietary attribute "nomodule"
+This document has errors that must be fixed before
+using HTML Tidy to generate a tidied up version.
+
+Ejecutando tidy en index.html ... 
