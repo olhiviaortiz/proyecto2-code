@@ -1,0 +1,365 @@
+/* CUERPO gral NO ME ACUERDO SI SE PONENLAS NOTAS ASÍ*/
+body{
+  margin: 0%;
+  padding: 0%;
+  background-color: #FFEAB8;
+}
+.col{
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.estilo {
+  background-color: #FFD26B;
+}
+.bk{
+  background-image: url(../recursosimg/fondo_inicio.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 600px;
+  display: flex;
+  }
+.logo{
+  background-image: url(../recursosimg/logointer.svg);
+  background-repeat: no-repeat;
+  width: 50%;
+  background-position: center;
+}
+h1{font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+  color: #CA2916;
+}
+h2{font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+  color: #CA2916;
+}
+h3{font-family: "Space Mono", monospace;
+  font-style: normal;
+}
+p{font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: 200;
+  font-style: normal;
+  color: #6E160C;
+}
+.imga{
+  width: 140px;
+  height: 50px;
+}
+.lugar{
+  position: absolute;
+  left: 3%;
+  top: 10%;
+}
+.place{
+  position: absolute;
+  left: 15%;
+  top: 10%; 
+}
+.lin{
+  width: 10px;
+  height: 40px;
+  background-color: #CA2916;
+  position: absolute;
+  left: 49%;
+  right: 49%;
+  top: 20%; }
+/* CUERPO gral */
+/* botones */
+.topb{
+  color: #D60020;
+  padding: 2%;
+  border: 3px solid transparent;
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.topb:hover {
+  background-color: #FFD6DC;
+  color: #6E160C;
+}
+.topb:active {
+  background-color: #9cefff;
+  color: #6E160C;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+  transform: translateY(1px);
+}
+.topb.error {
+  background-color: #FFD26B;
+  color: #D60020;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+a:active, a{
+  text-decoration: none !important;
+  color: #CA2916;
+}
+a {
+  text-decoration: none !important;
+  color: #CA2916; 
+  transition: color 0.3s ease; 
+}
+a:hover {
+  color: #4B2E05; 
+}
+a:active {
+  color: #9C2E00; 
+}
+.botar{
+  width: 106px;
+  height: 32px;
+  background-color: #D60020;
+  color: #FFD26B;
+  border: none;
+  border-radius: 33px;
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  position: absolute;
+  top: 24px;
+  left: 85%;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+  transition: all 0.2s ease;
+}
+.botar:hover {
+  background-color: #FFD6DC;
+  color: #6E160C;
+}
+.botar:active {
+  background-color: #9cefff;
+  color: #6E160C;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+  transform: translateY(1px);
+}
+.botar.error {
+  background-color: #FFD26B;
+  color: #D60020;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+} 
+/* botones menu*/
+.ver{
+  width: 106px;
+  height: 32px;
+  background-color: #D60020;
+  color: #FFD26B;
+  border: none;
+  border-radius: 33px;
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  position: absolute;
+  top: 88%;
+  left: 26%;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+  transition: all 0.2s ease;
+}
+.ver:hover {
+  background-color: #F39F96;
+  color: #6E160C;
+}
+.ver:active {
+  background-color: #6dcadd;
+  color: #6E160C;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+  transform: translateY(1px);
+}
+.ver.error {
+  background-color: #FFD26B;
+  color: #D60020;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+/* botones */
+/* cards */
+.fondo{
+  background-color: #EF796B;
+  height: 370px;
+  width: 89%;
+  margin-top: 2%;
+  margin-left: 10%;
+  margin-bottom: 2%;
+  border-radius: 102px 0px 0px 104px;
+  left: 1%;
+}
+.scardblue{
+  width: 280px;
+  background-color: #BFE8F0;
+  border-radius: 20px;
+  height: 330px;
+  position: relative;
+  margin: 2%;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.scardyellow{
+  width: 280px;
+  background-color: #FFD26B;
+  border-radius: 20px;
+  height: 330px;
+  position: relative;
+  margin: 2%;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.scardpink{
+  width: 280px;
+  background-color: #FFD1D8;
+  border-radius: 20px;
+  height: 330px;
+  position: relative;
+  margin: 2%;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.prip{
+  background-image: url(../recursosimg/pon_a.png);
+  background-repeat: no-repeat;
+  height: 165px;
+  position: relative;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.segp{
+  background-image: url(../recursosimg/curs_a.png);
+  background-repeat: no-repeat;
+  height: 165px;
+  position: relative;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.terp{
+  background-image: url(../recursosimg/pon_b.png);
+  background-repeat: no-repeat;
+  height: 165px;
+  position: relative;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.clase{
+  background-color: gold;
+  border-radius: 20px;
+  width: 90px;
+  font-family: "Space Mono", monospace;
+  font-weight: 200;
+  text-align: center;
+  padding-top: 5px;
+  position: absolute;
+  left: 63%;
+  top: 5%;
+  z-index: 2;
+  transition: opacity 0.3s ease;
+}
+.textocards{
+  position: absolute;
+  width: 80%;
+  top: 52%;
+  left: 10%;
+  text-align: justify;
+  color: #6E160C;
+  transition: opacity 0.3s ease;
+}
+.titc{
+  background-color: rgba(255, 200, 0, 0.6);
+  color: #D60020;
+  position: absolute;
+  top: 59%;
+  width: 100%;
+  height: 67px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+}
+.tcard{
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  text-align: center;
+}
+.scardblue:hover .textocards,
+.scardpink:hover .textocards,
+.scardyellow:hover .textocards {
+  opacity: 0;
+}
+.scardblue:hover .ver,
+.scardpink:hover .ver,
+.scardyellow:hover .ver {
+  opacity: 1;
+}
+.scardblue:hover .prip,
+.scardpink:hover .segp,
+.scardyellow:hover .terp {
+  height: 100%; /
+}
+.scardblue:hover .titc,
+.scardpink:hover .titc,
+.scardyellow:hover .titc,
+.scardblue:hover .clase,
+.scardpink:hover .clase,
+.scardyellow:hover .clase {
+  opacity: 1;
+}
+/* cards */
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.space-mono-bold {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+.space-mono-regular-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+.space-mono-bold-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+.plus-jakarta-sans-uniquifier{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: 200;
+  font-style: normal;
+}
+/* div raro de fondo */
+.bordes{
+  background-color: #FFA2B0;
+  border-radius: 0px 33px 33px 0px;
+  width: 700px ;
+  height: 50px;
+}
+.sec{
+  margin-left: 60%;
+  padding-top: 1%;
+}
+.info{
+  margin-left: 61%;
+  margin-top: 12%;
+}
+.parra{
+  width: 586px;
+  height: 219px;
+  background-color: rgba(240, 179, 179, 0.8);
+  border-radius: 53px;
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  margin-left: 3%;
+  text-align: center;
+}

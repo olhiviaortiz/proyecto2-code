@@ -1,0 +1,77 @@
+.contenedor-formulario{
+    background-color: #ff9800;
+    padding: 160px;
+    border-radius: 12px;
+    box-shadow: 10px 10px 4px rgba(182, 181, 181, 0.726);
+    width: 600px;
+    margin-top: 80px;
+    margin-left: 200px;
+}
+.h2registro{
+    color: white;
+    font-family: "Zain", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 70px;
+    margin-top: -85px;
+    margin-left: -45px;
+}
+.separacioncampos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 20px;
+}
+.estilolabel{
+    color: black;
+    font-family: "Zain", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+}
+.estiloselect{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-family: "Zain", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 17px;
+}
+.estiloinput{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-family: "Zain", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 17px;
+}
+.contenedor-boton-enviar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-column: 1 / -1;
+}
+.boton-enviar{
+    grid-column: span 2;
+    background-color: #2c2c2c;
+    color: white;
+    border: none;
+    padding: 6px 60px;
+    border-radius: 14px;
+    box-shadow: 10px 10px 4px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: "Zain", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    margin-top: 30px;
+}
+.boton-enviar:hover{
+    background-color: #000000;
+}

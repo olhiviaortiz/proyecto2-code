@@ -1,0 +1,448 @@
+.button-size{
+    padding: 2%;
+    border: 3px solid transparent;
+    margin-left: 10%;
+}
+
+.botonnormal{
+    background-color: #272C2A;
+    border-color: #272C2A;
+    color: white;
+    border: 9px  solid #272C2A;
+    padding: 0% 3%;
+    opacity: 80%;
+    font-weight: bold;
+}
+
+.botonn:hover a {
+    color: #FB607F;
+    padding: 0% 3%;
+    opacity: 90%;
+    font-weight: bold;
+}
+
+.button:hover a {
+    background-color: #272C2A;
+    border-color: #272C2A;
+    color: white;
+    border: 11px  solid #272C2A;
+    padding: 1% 15%;
+    opacity: 80%;
+    font-weight: bold;
+}
+
+.col{
+    display: flex;
+    justify-content: center;
+    gap: 1%;
+    margin: 0%;
+}
+
+.col2{
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+    margin:-11%;
+}
+
+.fondo{
+    background-color: #CEDC1F;
+    position:relative;
+    height: 50px;
+    width: 100%;
+}
+
+.fondoarriba{
+    background-color: #CEDC1F;
+    height: 202px;
+}
+
+body{
+    margin: 0; 
+    padding: 0;     
+    font-family: 'Roboto', sans-serif;
+    background-color: transparent;
+    color: #000;
+}
+
+a:active, a{
+    text-decoration: none !important;
+    color: inherit;
+}
+
+.roboto-serif{
+  font-family: "Roboto Serif", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.intro{
+    width: 50%;
+}
+
+.textomenu{
+    font-size: 16px;
+}
+
+.textoaparecer{
+    text-align: center;
+    width: 438px;
+    margin-left: 19%;
+    margin-top: 5%;
+}
+
+.textoaparecer2{
+    text-align: center;
+    width: 400px;
+    margin-left: 9%;
+    margin-top: 12%;
+}
+
+.textoaparecer3{
+    text-align: center;
+    width: 400px;
+    margin-left: 5%;
+    margin-top: 15%;
+}
+
+.textoaparecer4{
+    text-align: center;
+    width: 372px;
+    margin-left: 5%;
+    margin-top: 15%;
+}
+
+.textoaparecer5{
+    text-align: center;
+    width: 282px;
+    margin-left: 7%;
+    margin-top: 13%;
+}
+
+.contenedortexto1{
+    width: 720px;
+    background-color: transparent;
+    height: 250px;
+    margin-top: 3%;
+    border-radius: 6px;
+    font-size: 16px;
+    color: transparent;
+    transition: color 0.5s ease;
+    position: absolute;
+    margin-left: -38%;
+}
+
+.contenedortexto1:hover{
+    width: 720px;
+    background-color: #272C2A;
+    height: 250px;
+    margin-top: 3%;
+    border-radius: 6px;
+    color: #CEDC1F;
+}
+
+.contenedortexto2{
+    width: 500px;
+    background-color: transparent;
+    height: 250px;
+    margin-top: 3%;
+    border-radius: 6px;
+    font-size: 16px;
+    color: transparent;
+    transition: color 0.5s ease;
+    position: absolute;
+    margin-left: 54%;
+}
+
+.contenedortexto2:hover{
+    width: 500px;
+    background-color: #272C2A;
+    height: 250px;
+    margin-top: 3%;
+    border-radius: 6px;
+    color: #CEDC1F;
+}
+
+.contenedortexto3{
+    width: 450px;
+    background-color: transparent;
+    height: 225px;
+    margin-top: 8%;
+    border-radius: 6px;
+    font-size: 16px;
+    color: transparent;
+    transition: color 0.5s ease;
+    position: absolute;
+    margin-left: -57%;
+}
+
+.contenedortexto3:hover{
+    width: 450px;
+    background-color: #272C2A;
+    height: 225px;
+    border-radius: 6px;
+    color: #CEDC1F;
+}
+
+.contenedortexto4{
+    width: 420px;
+    background-color: transparent;
+    height: 225px;
+    margin-top: 8%;
+    border-radius: 6px;
+    font-size: 16px;
+    color: transparent;
+    transition: color 0.5s ease;
+    position: absolute;
+    margin-left: 9%;
+}
+
+.contenedortexto4:hover{
+    width: 420px;
+    background-color: #272C2A;
+    height: 225px;
+    border-radius: 6px;
+    color: #CEDC1F;
+}
+
+.contenedortexto5{
+    width: 333px;
+    background-color: transparent;
+    height: 225px;
+    margin-top: 8%;
+    border-radius: 6px;
+    font-size: 16px;
+    color: transparent;
+    transition: color 0.5s ease;
+    position: absolute;
+    margin-left: 66%;
+}
+
+.contenedortexto5:hover{
+    width: 333px;
+    background-color: #272C2A;
+    height: 225px;
+    border-radius: 6px;
+    color: #CEDC1F;
+}
+
+.contenedorponencia1{
+    width: 720px;
+    background-color: transparent;
+    height: 250px;
+    margin-top: 3%;
+    border-radius: 6px;
+}
+
+.contenedorponencia2{
+    width: 500px;
+    background-color: transparent;
+    height: 250px;
+    margin-top: 3%;
+    border-radius: 6px;
+}
+
+.contenedorponencia3{
+    width: 450px;
+    background-color: transparent;
+    height: 225px;
+    margin-top: 8%;
+    border-radius: 6px;
+}
+
+.contenedorponencia4{
+    width: 420px;
+    background-color: transparent;
+    height: 225px;
+    margin-top: 8%;
+    border-radius: 6px;
+}
+
+.contenedorponencia5{
+    width: 333px;
+    background-color: transparent;
+    height: 225px;
+    margin-top: 8%;
+    border-radius: 6px;
+}
+
+.ponencia1{
+    background-image: url(ponencia1.png);
+    background-repeat: no-repeat;
+    width: 720px;
+    height: 250px;
+    position: relative;
+    border-radius: 6px;
+}
+
+.ponencia2{
+    background-image: url(ponencia2.png);
+    background-repeat: no-repeat;
+    width: 500px;
+    height: 250px;
+    position: relative;
+    border-radius: 6px;
+}
+
+.ponencia3{
+    background-image: url(ponencia3.png);
+    background-repeat: no-repeat;
+    width: 450px;
+    height: 225px;
+    position: relative;
+    border-radius: 6px;
+}
+
+.ponencia4{
+    background-image: url(ponencia4.png);
+    background-repeat: no-repeat;
+    width: 420px;
+    height: 225px;
+    position: relative;
+    border-radius: 6px;
+}
+
+.ponencia5{
+    background-image: url(ponencia5.png);
+    background-repeat: no-repeat;
+    width: 333px;
+    height: 225px;
+    position: relative;
+    border-radius: 6px;
+}
+
+.text-nuevo{
+    color: white;
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: #FB607F;
+    text-align: center;
+    width: 70px;
+    position: relative;
+    left: 88%;
+    top: 5%;
+}
+
+.text-nuevo2{
+    color: white;
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: #FB607F;
+    text-align: center;
+    width: 70px;
+    position: relative;
+    left: 83%;
+    top: 5%;
+}
+
+.text-nuevo3{
+    color: white;
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: #FB607F;
+    text-align: center;
+    width: 70px;
+    position: relative;
+    left: 80%;
+    top: 5%;
+}
+
+.text-nuevo4{
+    color: white;
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: #FB607F;
+    text-align: center;
+    width: 70px;
+    position: relative;
+    left: 79%;
+    top: 5%;
+}
+
+.text-nuevo5{
+    color: white;
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: #FB607F;
+    text-align: center;
+    width: 70px;
+    position: relative;
+    left: 74%;
+    top: 5%;
+}
+
+.text-ponencia{
+    color: #CEDC1F;
+    font-family:"Roboto serif", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-size: 25px;
+    font-style: normal;
+    padding: 3%;
+    background-color: transparent;
+    padding-left: 5%;
+    position: relative;
+    top: 52%;
+}
+
+.texto-ponencia{
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-size: px;
+    font-style: normal;
+    position: relative;
+    top: 49%;
+    left: 5%;
+    color: #FB607F;
+}
+
+.boton2{
+    background-color: #272C2A;
+    border-color: #272C2A;
+    width: 93px;
+    height: 27px;
+    position: relative;
+    top: 90%;
+    left: 57%;
+    color: white;
+}
+
+.texto-corrido{
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-size: 16px;
+    font-style: normal;
+    position: relative;
+    top: 80%;
+    left: 3%;
+}

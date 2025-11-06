@@ -1,0 +1,128 @@
+body {
+    font-family: "Nunito", sans-serif;
+    margin: 0;
+    background-color: #fafafa;
+}
+
+/* BARRA SUPERIOR */
+.barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #004c91;
+    color: white;
+    padding: 10px 20px;
+}
+
+.logo-u img {
+    height: 50px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* INICIO */
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #eaf3fa;
+    padding: 40px;
+}
+
+.texto-bienvenida {
+    width: 45%;
+}
+
+.img-bienvenida {
+    width: 45%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+/* CARDS */
+.cards-inicio, .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 30px;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    width: 28%;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* REGISTRO */
+.registro {
+    background-color: #f2f2f2;
+    padding: 40px;
+}
+
+.registro form {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin: auto;
+    gap: 10px;
+}
+
+.registro input, .registro select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.registro button {
+    background-color: #004c91;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.registro button:hover {
+    background-color: #003a6e;
+}
+
+/* SECCIONES */
+.ponencias, .cursos {
+    padding: 40px;
+    text-align: center;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #004c91;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* ESTILO CANSADO */
+h1, h2, h3 {
+    font-weight: 700;
+}
+p {
+    font-weight: 300;
+}

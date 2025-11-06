@@ -1,0 +1,35 @@
+.columna{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    margin:0%;
+    padding: 0%;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600px;
+    font-style: normal;
+    background-color: #FEFEF6;
+}
+
+.estilo{
+    padding: 2%;
+    border: 3px solid transparent;
+
+}
+
+a:active, a{
+    text-decoration: none !important;
+    color: #FCF2F7;
+}
+
+.hover_bordes:hover{
+    border: 3px solid;
+    border-color: #F4CCE0;
+}
+
+.barra{
+    background-color: #DC74DC;
+    box-shadow: 10px 10px 10px gray;
+}

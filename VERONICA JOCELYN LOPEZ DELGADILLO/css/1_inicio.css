@@ -1,0 +1,286 @@
+.columna{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    margin:0%;
+    padding: 0%;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 1000px;
+    font-size: 15px;
+    font-style: normal;
+    background-color: #FEFEF6;
+}
+
+.estilo{
+    padding: 1.5%;
+    border: 3px solid transparent;
+
+}
+
+a:active, a{
+    text-decoration: none !important;
+    color: #FCF2F7;
+}
+
+.hover_bordes:hover{
+    background-color: #DD66A3;
+    scale: 1.1;
+    transition: 0.5s ease;
+}
+
+.barra{
+    background-color: #DC74DC;
+    box-shadow: 10px 10px 10px gray;
+}
+
+.imagenfondo{
+    background-image: url(./../imagenes/fondo_inicio.jpg);
+    background-repeat: no-repeat;
+    height: 300px;
+    background-size: 100%;
+    position: relative;
+}
+
+.cuadro{
+    display:flex;
+    position: absolute;
+    background-color: rgba(255, 255, 185, 0.9);
+    color: #C60065;
+    padding-left: 5%;
+    top: 30px;
+    left: 150px;
+    right: 200px;
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.centro{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 400px;
+    color: #C418C4;
+
+}
+
+a:active, a{
+    text-decoration: none !important;
+    color: #FCF2F7;
+}
+
+.cot{
+    display:flex;
+    position: absolute;
+    padding: 1%;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    top: 100px;
+    left: 700px;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    color:#D13384;
+}
+
+
+.an_cards:hover{
+    scale: 1.1;
+    color: #C60065;
+    transition: 0.5s ease;
+}
+
+
+
+/*Cards*/
+.columnaC{
+    display: flex;
+    justify-content: center;
+}
+
+/*Card 1*/
+.card1{
+    background-image: url(./../imagenes/Acuarela.jpg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+    height: 170px;
+    width: 300px;
+    top: 10px;
+    right: 30px;
+    position: relative;
+}
+
+.textC1{
+    display:flex;
+    position: absolute;
+    background-color: rgb(221, 102, 163, 0.9);
+    color: #FCF3FC;
+    padding: 1%;
+    padding-right: 173.9px;
+    font-size: 14px;
+    font-weight: 400px;
+    font-style: normal;
+}
+
+.cuadroCard1{
+    display:flex;
+    position: absolute;
+    background-color: #FEFBDE;
+    color: black;
+    padding: 7%;
+    padding-top: 10px;
+    padding-right: 92.3px;
+    padding-bottom: 55px;
+    flex: 1%;
+    top: 164px;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*Card 2*/
+.card2{
+    background-image: url(./../imagenes/ponenciad.jpg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+    height: 170px;
+    width: 299px;
+    top: 10px;
+    position: relative;
+}
+
+.textC2{
+    display:flex;
+    position: absolute;
+    background-color: rgb(220, 116, 220, 0.9);
+    color: #FCF3FC;
+    padding: 1%;
+    padding-right: 186px;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 400px;
+    font-style: normal;
+}
+
+.cuadroCard2{
+    display:flex;
+    position: absolute;
+    background-color: #FEFBDE;
+    color: black;
+    white-space: nowrap;
+    padding: 7%;
+    padding-top: 10px;
+    padding-right: 48px;
+    padding-bottom: 55px;
+    top: 164px;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*Card 3*/
+.card3{
+    background-image: url(./../imagenes/graffiti.jpg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+    height: 170px;
+    width: 300px;
+    top: 10px;
+    left: 30px;
+    position: relative;
+}
+
+.textC3{
+    display:flex;
+    position: absolute;
+    background-color: rgb(221, 102, 163, 0.9);
+    color: #FCF3FC;
+    padding: 1%;
+    padding-right: 252px;
+    font-size: 14px;
+    font-weight: 400px;
+    font-style: normal;
+}
+
+.cuadroCard3{
+    display:flex;
+    position: absolute;
+    background-color: #FEFBDE;
+    color: black;
+    padding: 7%;
+    padding-top: 10px;
+    padding-right: 95px;
+    white-space: nowrap;
+    padding-bottom: 55px;
+    top: 164px;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+/*Botón info*/
+.button {
+  cursor: pointer;
+  display:flex;
+  position: absolute;
+  padding: 5%;
+  padding-top: 1%;
+  padding-bottom: 1%;
+  margin: 0px;
+  margin-left: 20px;
+  left: 150px;
+  top: 110px;
+  background-color: #C60065;
+  color: #FAE8FA;
+  border: transparent;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-optical-sizing: auto;
+  font-size: 15px;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.320, 1);
+  overflow: hidden;
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 50px;
+  height: 50px;
+  border-radius: inherit;
+  scale: 0;
+  z-index: -1;
+  background-color: #FAE8FA;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.button:hover::before {
+  scale: 3;
+
+}
+.button:hover {
+  color: #C60065;
+  scale: 1.1;
+  box-shadow: 0 0px 20px rgb(244, 204, 224, 0.6);
+  transition: 0.3s;
+}
+
+.button:active{
+    color: #FAE8FA;
+    background-color: #DD66A3;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 2000px;
+}
+
+.button:active::before {
+  scale: 2;
+  color: #FAE8FA;
+  background-color: #DD66A3;
+}
+/*Fin info*/

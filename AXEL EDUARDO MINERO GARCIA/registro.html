@@ -1,0 +1,70 @@
+<DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"> 
+        <link rel="stylesheet" href="./css/estilos-formulario.css">
+        <link rel="stylesheet" href="./css/estilos-menu.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="menu">
+            <a href="interdiseño2026.html">Inicio</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="ponencias.html">Ponencias</a>
+            <a href="registro.html">Registro</a>
+        </div>
+        <div class="contenedor-formulario">
+           <h2 class="h2registro">Regístrate</h2>
+           <form class="separacioncampos">
+            <div>
+                <label for="nombre" class="estilolabel">Nombre</label>
+                <input type="text" id="nombre" name="nombre" class="estiloinput" required>
+            </div>
+            <div>
+                <label for="id" class="estilolabel">ID</label>
+                <input type="text" id="id" name="id" class="estiloinput" required>
+            </div>
+            <div>
+                <label for="correo" class="estilolabel">Correo</label>
+                <input type="email" id="correo" name="correo" class="estiloinput" required>
+            </div>
+            <div>
+                <label for="carrera" class="estilolabel">Carrera</label>
+                <input type="text" id="carrera" name="carrera" class="estiloinput" required>
+            </div>
+            <div>
+                <label for="curso" class="estilolabel">Curso</label>
+            <select id="curso" name="curso" class="estiloselect" required>
+                <option value="" disabled selected>Selecciona un curso</option>
+                <option value="Digital">Ilustración Digital</option>
+                <option value="3D">Modelado y Prototipado 3D</option>
+                <option value="Lettering">Lettering</option>
+                <option value="Textil">Diseño Textil Experimental</option>
+                <option value="Ergonomico">Diseño Ergonómico</option>
+                <option value="Audiovisual">Producción Audiovisual</option>
+            </select>
+            </div>
+            <div>
+                <label for="ponencia" class="estilolabel">Ponencia</label>
+            <select id="ponencia" name="ponencia" class="estiloselect" required>
+                <option value="" disabled selected>Selecciona una ponencia</option>
+                <option value="Imagen">Poder de la Imagen</option>
+                <option value="Colaborativo">Diseño Colaborativo</option>
+                <option value="UXUI">Experiencias Digitales</option>
+                <option value="Innovador">Innovación y Creatividad</option>
+                <option value="Sustentable">Diseño Sustentable</option>
+                <option value="Procesos Creativos">Procesos Creativos</option>
+            </select>
+            </div>
+            <div class="contenedor-boton-enviar">
+                <button type="submit" class="boton-enviar">Enviar</button>
+            </div>
+            </form>
+        </div>
+    </body>
+</html>

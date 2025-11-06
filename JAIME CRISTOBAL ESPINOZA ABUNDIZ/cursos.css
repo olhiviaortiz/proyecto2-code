@@ -1,0 +1,197 @@
+:root {
+    --color-primario: #1D3DA0; /* Tu azul */
+    --color-acento: #CAEB78;   /* Tu verde lima */
+    --color-texto: #333333;     /* Gris oscuro para texto */
+    --color-fondo: #FFFFFF;     /* Blanco */
+    --color-fondo-seccion: #F8F9FA; /* Gris muy claro */
+    --fuente-principal: 'Roboto', sans-serif;
+}
+
+* {
+    box-sizing: border-box; 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ======== ESTILOS DEL MENÚ (HEADER) ======== */
+/*
+  Copiamos y pegamos esto desde index.css.
+  Los estilos son idénticos para que el menú no cambie
+  entre páginas.
+*/
+header {
+    background-color: var(--color-primario);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+}
+
+.menu-principal ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex; 
+    justify-content: center;
+}
+
+.menu-principal a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 25px;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.menu-principal a:hover {
+    background-color: var(--color-acento);
+    color: var(--color-texto);
+}
+
+.menu-principal a.active {
+    background-color: white;
+    color: var(--color-primario);
+}
+
+
+/* ======== ESTILOS NUEVOS: PÁGINA DE CURSOS ======== */
+
+/* Título de la página (similar al Hero del registro) */
+.hero-cursos {
+    background-color: var(--color-fondo-seccion);
+    padding: 40px 0;
+    text-align: center;
+}
+
+.hero-cursos h1 {
+    font-size: 2.8em; /* Un poco más grande para el título */
+    color: var(--color-primario);
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Sección que contiene la cuadrícula de cards */
+.grid-cursos {
+    padding: 40px 0;
+}
+
+/*
+  =============================================================
+  ¡AQUÍ ESTÁ LA MAGIA! (Basado en tu Wireframe)
+  Este es el contenedor de la cuadrícula de 2 columnas.
+  =============================================================
+*/
+.card-container {
+    display: grid; /* ¡Activamos CSS Grid! */
+    
+    /* Esto le dice al navegador: "Quiero 2 columnas,
+      y que cada una ocupe 1 fracción (1fr) del espacio disponible".
+      ¡Es todo! Automáticamente crea 2 columnas iguales.
+    */
+    grid-template-columns: 1fr 1fr;
+    
+    /* Esto es el espacio (separación) entre las cards */
+    gap: 30px; 
+}
+
+
+/* ======== ESTILOS DE COMPONENTES REUTILIZADOS ======== */
+/*
+  Copiamos y pegamos las clases .card y .btn-secundario
+  de nuestro archivo index.css para que se vean igual.
+*/
+
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    
+    /*
+      NOTA: En el index, teníamos un `text-align: center`.
+      En tu wireframe de cursos, el texto de la card
+      está alineado a la izquierda, lo cual es mejor para
+      listas. Así que lo quitamos o ponemos 'left'.
+    */
+    text-align: left;
+    
+    /* Añadimos overflow: hidden para que la imagen
+       respete los bordes redondeados */
+    overflow: hidden; 
+    
+    /* Animación sencilla */
+    transition: all 0.3s ease;
+}
+
+/* Animación: Al pasar el mouse, la card "flota" */
+.card:hover {
+    transform: translateY(-5px); /* La mueve 5px hacia arriba */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+    width: 100%; /* La imagen ocupa todo el ancho de la card */
+    display: block; /* Quita un pequeño espacio fantasma bajo la imagen */
+}
+
+/* Damos padding solo al contenido de texto de la card */
+.card h3,
+.card p,
+.card .btn-secundario {
+    margin: 15px 20px; /* Espacio interno */
+}
+
+.card h3 {
+    color: var(--color-primario);
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Botón secundario (copiado de index.css) */
+.btn-secundario {
+    display: inline-block;
+    background-color: #eee;
+    color: var(--color-primario);
+    padding: 8px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    margin-bottom: 10px; /* Espacio extra al final */
+}
+
+.btn-secundario:hover {
+    background-color: #ddd;
+}
+
+
+
+/* ======== PIE DE PÁGINA (FOOTER) ======== */
+/*
+  Copiamos y pegamos esto desde index.css.
+  Estilos idénticos para consistencia.
+*/
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+    background-color: var(--color-fondo-seccion);
+    color: #888;
+    font-size: 0.9em;
+}

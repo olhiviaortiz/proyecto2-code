@@ -1,0 +1,196 @@
+.col{
+    display: flex;
+    justify-content: center;
+    gap:5%;
+}
+
+.barra{
+    background-color: rgb(250, 255, 240);
+    box-shadow: 0px 1px 6px rgb(116, 116, 116);
+    top:0%;
+    left:0%;
+    bottom:0%;
+    position:sticky ;
+    top:0px;
+    z-index:1;
+}
+
+.menu{
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    text-align: left;
+    padding-bottom: 2%;
+    padding-top: 2%;
+    padding-left: 1%;
+    padding-right: 1%;
+}
+
+.hover:hover{
+font-weight: 500;
+a{
+    color: #ABD857 !important;
+}
+}
+
+.index_menu{
+    padding-top: 1%;
+    padding-bottom: 1%;
+    margin-right: 50%;
+}
+
+.logo_menu{
+    height: 35px;
+    width: 35px;
+}
+
+a:active,a{
+    text-decoration: none !important;
+    color: black;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.head1{
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 125px;
+}
+
+.head1_index{
+    padding: 0%;
+    position: absolute;
+    top:0px;
+}
+
+.head2{
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 66px;
+}
+
+
+.head3{
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.titulo_card2{
+        margin-bottom: -4%;
+}
+
+.head4{
+    font-family: "Kodchasan", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+}
+
+.parrafo1{
+    font-family: "Kulim Park", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size:25px;
+}
+
+.expositor_card2{
+    margin-bottom: 6%;
+}
+
+.fecha_card2{
+    margin-bottom:-7%;
+}
+
+.parrafo2{
+    font-family: "Kulim Park", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.span{
+    color: #ABD857;
+}
+
+.linea {
+    border: none;
+    border-top: 3px solid #000000;
+    margin-left: 7.5%;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    width: 85%;
+}
+
+.card2{
+    background-color:#E6FFB8;
+    height:251px;
+    margin-top: -2%;
+    margin-bottom: 7%;
+    margin-left: 6%;
+    margin-right: 6%;
+    border-top-left-radius: 24%;
+}
+
+.card_descrip{
+    width: 45%;
+    padding-top: 2%;
+}
+
+.card_fecha{
+    width: 25%;
+    padding-right: 4%;
+    padding-top: 4%;
+    text-align: center;
+}
+
+.margin{
+    margin-right: 10%;
+}
+
+.linea_vertical{
+    width:0.3%;
+    height: 200px;
+    background-color: #000000;
+    margin-top: 2%;
+}
+
+.ver{
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px; 
+    background-color: #ABD857;
+    padding: 2%;
+    text-align: center;
+    margin-top: 5%;
+    margin-left: 30%;
+    margin-right: 30%;
+        a{
+        color: white !important;
+    }
+}
+
+.ver:hover{
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px; 
+    background-color: #90F5D2;
+    padding: 2%;
+    text-align: center;
+    margin-top: 5%;
+    margin-left: 30%;
+    margin-right: 30%;
+        a{
+        color: white !important;
+    }
+    }

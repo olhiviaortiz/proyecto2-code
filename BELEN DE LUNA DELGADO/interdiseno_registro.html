@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+        <link rel="stylesheet" href="./css/interdiseno.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="col">
+        <div class="logo_1"></div>
+        <div class="boton_espacio boton boton_hover"><a href="/Users/belendeluna/Downloads/FUNDAMENTOS DE MAQUETACION WEB/belen-de-luna/interdiseno/interdiseno.html">INICIO</a></div>
+        <div class="boton_espacio boton_actual"><a href="/Users/belendeluna/Downloads/FUNDAMENTOS DE MAQUETACION WEB/belen-de-luna/interdiseno/interdiseno_registro.html">REGISTRO</a></div>
+        <div class="boton_espacio boton boton_hover"><a href="/Users/belendeluna/Downloads/FUNDAMENTOS DE MAQUETACION WEB/belen-de-luna/interdiseno/interdiseno_cursos.html">CURSOS</a></div>
+        <div class="boton_espacio boton boton_hover"><a href="/Users/belendeluna/Downloads/FUNDAMENTOS DE MAQUETACION WEB/belen-de-luna/interdiseno/interdiseno_ponencias.html">PONENCIAS</a></div>
+        <div class="logo_2"></div>
+    </div>
+
+    <div class="col_registro">
+
+        <div><h class="titulo">Registro</h></div>
+        
+        <div class="espaciado">
+            <label class="label">Nombre(s)</label><br>
+            <input class="input" id="nombre" name="nombre" placeholder="Ej. Alicia">
+         <br><br><br>
+            <label class="label">Apellido(s)</label><br>
+            <input class="input" id="apellido" name="apellido" placeholder="Ej. Vazquez">
+         <br><br><br>
+            <p class="label">Pronombres</p>
+            <input type="radio" id="m" name="genero" value="Él">
+            <label for="m" class="label">Él</label>
+            <input type="radio" id="f" name="genero" value="Ella">
+            <label for="f" class="label">Ella</label>
+            <input type="radio" id="nb" name="genero" value="Elle">
+            <label for="nb" class="label">Elle</label>
+         <br><br><br>
+            <label class="label" for="carrera">Carrera</label> <br>
+            <select id="carrera" name="carrera">
+                <option value="" disabled selected hidden>Selecciona una opción...</option>
+                <option value="dg">Diseño Gráfico</option>
+                <option value="dm">Diseño de Moda e Indumentaria Textil</option>
+                <option value="dind">Diseño Industrial</option>
+                <option value="dint">Diseño de Interiores</option>
+                <option value="arq">Arquitectura</option>
+                <option value="ing">Ingeniería Civil</option>
+                <option value="urb">Urbanismo</option>
+            </select>
+         <br><br><br>
+            <label class="label" for="semestre">Semestre</label> <br>
+            <select id="semestre" name="semestre">
+                <option value="" disabled selected hidden>Selecciona una opción...</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+            </select>
+        </div>
+        
+        <div class="espaciado">
+            <label class="label">ID</label><br>
+            <input class="input" id="id" name="id" placeholder="Ej. 350565">
+         <br><br><br>
+            <label class="label">Correo institucional</label><br>
+            <input class="input" id="correo" name="correo" placeholder="Ej. al350565@edu.uaa.mx">
+         <br><br><br>
+            <label class="label" for="curso">Curso</label> <br>
+            <select id="curso" name="curso">
+                <option value="" disabled selected hidden>Selecciona una opción...</option>
+                <option value="1">Bolsa upcycling</option>
+                <option value="2">Fanzine</option>
+                <option value="3">Cerámica</option>
+                <option value="4">Maqueta</option>
+                <option value="5">Ilustración</option>
+                <option value="6">Render</option>
+            </select>
+         <br><br><br>
+            <label class="label" for="ponencia">Ponencia</label> <br>
+            <select id="ponencia" name="ponencia">
+                <option value="" disabled selected hidden>Selecciona una opción...</option>
+                <option value="1">La IA como herramien...</option>
+                <option value="2">¿Sabes investigar?</option>
+                <option value="3">Ponencia de Arquite...</option>
+                <option value="4">El diseño como medio...</option>
+                <option value="5">La moda de la generac...</option>
+                <option value="6">Interiorismo para creati...</option>
+            </select>
+
+            <div class="boton_enviar pos_bot1_registro">
+                <a href="">Enviar</a>
+            </div>
+
+            <div class="boton_cancelar pos_bot1_cancel">
+                <a href="">Cancelar</a>
+            </div>
+        </div>
+
+    </div>
+
+     
+   
+
+    <div class="barra_abajo col">
+        <div>
+            <p class="texto15 pos_barra_iz">Para mayor información, consulta la página oficial de la UAA</p>
+            <a class="uaa texto15 pos_barra_iz" href="https://www.uaa.mx/portal/">https://www.uaa.mx/portal/</a>
+        </div>
+        <div>
+            <p class="texto15 pos_barra_der">Av. Universidad # 940, Ciudad Universitaria,<br>
+            C.P. 20100, Aguascalientes, Ags. México.<br>
+            Tel. conmutador: 449 910 74 00</p>
+        </div>
+    </div>
+
+</body>
+</html>

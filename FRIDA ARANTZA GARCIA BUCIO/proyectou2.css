@@ -1,0 +1,440 @@
+/*BARRA*/
+
+.flex{
+    display:flex;
+}
+
+.estilo-barra{
+    background-color: #FAF7EE;
+    padding: 0px;
+}
+
+/*HOVER Y CLIC*/
+.buttons a,
+.button-inicio a {
+    transition: all 0.25s ease;
+}
+
+.buttons a:hover,
+.button-inicio a:hover {
+    color: #788F4F; 
+}
+
+
+/*BOTONES*/
+
+a{
+    font-family: "Nunito", sans-serif;
+}
+
+a:active, a{
+    text-decoration: none !important; /*Le digo que esto debe de priorizarlo con el !important*/
+    color: #40630B;
+
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+.button-inicio{
+    position: absolute;
+    background-color: #40630B;
+    padding: 3px 18px;
+    border-radius: 20px;
+    top: 3%;
+    left: 11%;
+}
+
+.button-inicio a {
+    color: white; /* solo el texto de "Inicio" en blanco */
+    font-weight: 600 !important;
+}
+
+.buttons{
+    padding: 2%;
+    border: 1px solid transparent;
+    position: relative;
+    left: 18%;
+} 
+
+/*INDEX*/
+.inicio {
+    background: url("IndexBG.png") no-repeat center center;
+    background-size: cover;
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.inicio-content h1 {
+    font-family: "Nunito", sans-serif;
+    font-size: 26px;
+    color: #375CB8;
+    margin-bottom: 10px;
+}
+
+.inicio-content p {
+    font-family: "Nunito", sans-serif;
+    color: #595349;
+    font-size: 14px;
+    max-width: 400px;
+    margin: 0 auto 25px auto;
+}
+
+.btn-registrarme {
+    background-color: #40630B;
+    color: white;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    padding: 6px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+/* SECCIÓN DE CURSOS Y PONENCIAS */
+.cursos-home {
+    background-color: #EDEAE3;
+    padding: 60px 100px;
+    text-align: center;
+}
+
+.cursos-home h2 {
+    font-family: "Nunito", sans-serif;
+    color: #375CB8;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* CONTENEDOR DE LAS CARDS */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 40px;
+    flex-wrap: nowrap;
+}
+
+/* TARJETA */
+.card {
+    background-color: #9D9A93;
+    width: 160px;
+    height: 160px;
+    border-radius: 18px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.card.grande {
+    width: 200px;
+    height: 200px;
+    transform: translateY(-15px); /* sube la del centro */
+}
+
+/* IMAGEN */
+.imagen {
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/*INFO CARDS*/
+.card-info {
+    position: relative;
+    z-index: 2;
+    color: white;
+    font-family: "Nunito", sans-serif;
+    text-align: left;
+}
+
+.titulo {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.autor {
+    font-size: 12px;
+}
+
+/*FLECHA*/
+.flecha {
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+    font-size: 16px;
+    color: white;
+    z-index: 2;
+}
+
+/*IMÁGENES EN CARDS*/
+.card {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: #9D9A93;
+}
+
+.card .imagen {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.card .imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-info {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: white;
+    z-index: 2;
+    font-family: "Nunito", sans-serif;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.card-info .titulo {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.card-info .autor {
+    font-size: 13px;
+    margin: 2px 0 0;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+    z-index: 1;
+}
+
+
+/*CURSOS*/
+.pagina {
+    padding: 40px;
+}
+
+.curso-info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+}
+
+.img {
+    width: 100px;
+    height: 100px;
+    background-color: #EDEAE3;
+    border-radius: 8px;
+}
+
+/*PÁGINA DE CURSOS*/
+.cursos-pagina {
+    background-color: #EDEAE3;
+    height: 80vh;
+}
+
+.grid-cursos {
+    display: grid;
+    font-family: "Nunito", sans-serif;
+    color: #FAF7EE;
+    grid-template-columns: repeat(3, 220px);
+    gap: 40px;
+    justify-content: center;
+}
+
+.cursos-pagina h2 {
+    font-family: "Nunito", sans-serif;
+    color: #375CB8;
+    margin-bottom: 35px;
+    margin-top: -5px;
+    padding: 50px;
+    text-align: center;
+}
+
+
+/* DETALLE DEL CURSO */
+.detalle {
+    display: grid;
+    grid-template-columns: 1.2fr 1.2fr 0.6fr;
+    align-items: center;
+    background-color: #FAF7EE;
+    padding: 45px 125px;
+    height: 80vh;
+}
+
+.detalle-texto h2 {
+    font-family: "Nunito", sans-serif;
+    color:#375CB8;
+}
+
+.detalle-texto p {
+    color: #595349;
+    font-family: "Nunito", sans-serif;
+    max-width: 400px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.detalle-imagen {
+    width: 100%;
+    height: 330px;
+    border-radius: 12px;
+    overflow: hidden; 
+    background-color: #D9D6CE; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detalle-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.detalle-lateral {
+    background-color: #BF5933;
+    color: #E7EF41;
+    font-family: "Nunito", sans-serif;
+    padding: 50px;
+    margin: 40px;
+    border-radius: 15px;
+}
+
+/*PONENCIAS*/
+.pagina {
+    padding: 40px;
+    height: 100vh;
+}
+
+.PIN-info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+}
+
+.img {
+    width: 100px;
+    height: 100px;
+    background-color: #EDEAE3;
+    border-radius: 8px;
+}
+
+
+/*PÁGINA DE PONENCIAS*/
+.ponencias-pagina {
+    background-color: #EDEAE3;
+    padding: 80px 120px;
+}
+
+.grid-ponencias {
+    display: grid;
+    grid-template-columns: repeat(3, 220px);
+    gap: 40px;
+    justify-content: center;
+}
+
+.ponencias-pagina h2 {
+    font-family: "Nunito", sans-serif;
+    color: #375CB8;
+    margin-bottom: 35px;
+    margin-top: -5px;
+    padding: 50px;
+    text-align: center;
+}
+/* REGISTRO */
+.registro-section {
+    background-color: #FAF7EE;
+    text-align: center;
+    padding: 80px;
+    height: 80vh;
+}
+
+.registro-section h2 {
+    font-family: "Nunito", sans-serif;
+    color: #375CB8;
+    margin-bottom: 40px;
+}
+
+.formulario {
+    background-color: #9DAD7D;
+    width: 280px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulario label {
+    color: white;
+    font-family: "Nunito", sans-serif;
+    font-size: 13px;
+    text-align: left;
+}
+
+.formulario input {
+    background-color: #FAF7EE;
+    color: #292820;
+    border: none;
+    border-radius: 20px;
+    padding: 6px;
+    font-family: "Nunito", sans-serif;
+}
+
+.formulario button {
+    background-color: #40630B;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+

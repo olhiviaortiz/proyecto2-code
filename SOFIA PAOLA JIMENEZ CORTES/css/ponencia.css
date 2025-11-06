@@ -1,0 +1,66 @@
+.titulo_ponencia{
+    margin-left: 64%;
+    margin-top:-1%;
+}
+
+.ecoinovacion{
+    background-image: url(../img/Ecoinovacion.jpg);
+    background-repeat: no-repeat;
+    background-size: 135%;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.comunicacion{
+    background-image: url(../img/comunicacion.jpg);
+    background-repeat: no-repeat;
+    background-size: 135%;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.empaque{
+    background-image: url(../img/empaques.jpg);
+    background-repeat: no-repeat;
+    background-size: 135%;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.metodologia{
+    background-image: url(../img/Metodologia.jpg);
+    background-repeat: no-repeat;
+    background-size: 135%;
+    background-position: center;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.critico{
+    background-image: url(../img/Critico.jpg);
+    background-repeat: no-repeat;
+    background-size: 135%;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.impacto{
+    background-image: url(../img/Impacto.jpg);
+    background-repeat: no-repeat;
+    background-size: 135%;
+    background-position: center;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}

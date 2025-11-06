@@ -1,0 +1,222 @@
+s:root {
+    --color-primario: #1D3DA0; /* Tu azul */
+    --color-acento: #CAEB78;   /* Tu verde lima */
+    --color-texto: #333333;     /* Gris oscuro para texto */
+    --color-fondo: #FFFFFF;     /* Blanco */
+    --color-fondo-seccion: #F8F9FA; /* Gris muy claro */
+    --fuente-principal: 'Roboto', sans-serif;
+}
+
+/*
+  Reseteo básico y estilos globales para el <body>
+*/
+* {
+    /* Esto hace que el tamaño de las cajas sea más fácil de manejar */
+    box-sizing: border-box; 
+}
+
+body {
+    margin: 0; /* Quitamos el margen que ponen los navegadores */
+    padding: 0;
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6; /* Espacio entre líneas, mejora legibilidad */
+}
+
+/* Esta clase la usaremos en varias secciones para centrar el contenido
+  y darle un ancho máximo.
+*/
+.container {
+    max-width: 1000px; /* Ancho máximo de tu contenido */
+    margin: 0 auto;    /* Esto lo centra horizontalmente */
+    padding: 20px;     /* Espacio en los lados (para móviles) */
+}
+
+/* ======== ESTILOS DEL MENÚ (HEADER) ======== */
+
+header {
+    background-color: var(--color-primario);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+}
+
+.menu-principal ul {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Quita los puntos de la lista */
+    
+    /* ¡Magia de Flexbox! Pone los items en línea */
+    display: flex; 
+    justify-content: center; /* Centra los items horizontalmente */
+}
+
+.menu-principal a {
+    color: white;
+    text-decoration: none; /* Quita el subrayado */
+    font-weight: bold;
+    padding: 15px 25px; /* Espacio interno para que sea fácil hacer clic */
+    display: block; /* Necesario para que el padding funcione bien */
+    
+    /* Animación sencilla */
+    transition: all 0.3s ease;
+}
+
+/* Animación: Al pasar el mouse, usamos tu color de acento */
+.menu-principal a:hover {
+    background-color: var(--color-acento);
+    color: var(--color-texto); /* Cambiamos el texto a oscuro */
+}
+
+/* Así marcamos la página en la que estamos */
+.menu-principal a.active {
+    background-color: white;
+    color: var(--color-primario);
+}
+
+/* ======== ESTILOS DE BOTONES REUTILIZABLES ======== */
+
+/* Creamos una clase "btn" genérica para todos los botones principales.
+  Así, todos se verán iguales.
+*/
+.btn {
+    display: inline-block; /* Para que respete el padding */
+    background-color: var(--color-primario);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px; /* Bordes redondeados */
+    
+    /* Animación sencilla */
+    transition: all 0.3s ease;
+}
+
+/* Animación: Al pasar el mouse, usamos el color de acento */
+.btn:hover {
+    background-color: var(--color-acento);
+    color: var(--color-texto);
+    transform: scale(1.05); /* Lo hace un poco más grande */
+}
+
+/* Este es el botón para las cards, es más sutil */
+.btn-secundario {
+    display: inline-block;
+    background-color: #eee; /* Fondo gris claro */
+    color: var(--color-primario);
+    padding: 8px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-secundario:hover {
+    background-color: #ddd; /* Se oscurece un poco */
+}
+
+/* ======== SECCIÓN 1: HERO ======== */
+
+.hero {
+    background-color: var(--color-fondo-seccion);
+    padding: 60px 0; /* 60px arriba/abajo, 0 a los lados */
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3em; /* 3 veces el tamaño de fuente normal */
+    color: var(--color-primario);
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* ======== SECCIÓN 2: DESTACADOS (CARDS) ======== */
+
+.destacados {
+    padding: 40px 0;
+    text-align: center;
+}
+
+/*
+  ¡Más Flexbox! Este contenedor pondrá las 3 cards en una fila.
+*/
+.card-container {
+    display: flex;
+    justify-content: center; /* Centra las cards en el espacio */
+    gap: 20px; /* ¡Mágico! Pone 20px de espacio ENTRE las cards */
+    margin-top: 30px;
+    flex-wrap: wrap; /* Si no caben, las pasa a la línea de abajo */
+}
+
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    
+    /* Cada card ocupará un 30% del ancho del contenedor */
+    /* Usamos flex-basis para un control más robusto que "width" */
+    flex-basis: 300px; 
+    
+    padding: 20px;
+    
+    /* Animación sencilla */
+    transition: all 0.3s ease;
+}
+
+/* Animación: Al pasar el mouse, la card "flota" */
+.card:hover {
+    transform: translateY(-5px); /* La mueve 5px hacia arriba */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+    width: 100%; /* La imagen ocupa todo el ancho de la card */
+    border-radius: 5px;
+}
+
+.card h3 {
+    color: var(--color-primario);
+}
+
+/* ======== SECCIÓN 3: CTA (LLAMADA AL REGISTRO) ======== */
+
+.cta-registro {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+/* Sobreescribimos el color del h2 solo en esta sección */
+.cta-registro h2 {
+    color: white;
+    font-size: 2.5em;
+    margin-top: 0;
+}
+
+/*
+  Para el botón dentro del CTA, queremos que "invierta" los colores
+  para que destaque sobre el fondo azul.
+*/
+.cta-registro .btn {
+    background-color: var(--color-acento);
+    color: var(--color-texto);
+}
+
+/* Animación: Al pasar el mouse, se vuelve blanco */
+.cta-registro .btn:hover {
+    background-color: white;
+    color: var(--color-primario);
+    transform: scale(1.05);
+}
+
+/* ======== PIE DE PÁGINA (FOOTER) ======== */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+    background-color: var(--color-fondo-seccion);
+    color: #888;
+    font-size: 0.9em;
+}

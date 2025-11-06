@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<!--Inicio de menú para inicio-->
+
+    <head>
+        <link rel="stylesheet" href="SHORTCUT.css">
+        
+        <div class="col estilo-barra text">
+        
+        <div class="button-size boton-hover text">
+            <a href="Página de Inicio.html"> Inicio </a>
+        </div> 
+
+        <div class="button-size boton-hover text">
+            <a href="Ponencias.html">Ponencias</a>
+         </div>
+
+        <div class="button-size boton-hover text">
+            <a href="Cursos.html">Cursos</a>
+        </div>
+        
+        <div class="button-size boton-hover text">
+            <a href="Registro.html">Registro</a>
+        
+            
+        </div></a>
+        </div>
+
+<!-- Inicio de banner -->
+        <div class="banner-2">
+            <div class="uaa-2">
+            <img src="./Imagenes/UAA-LOGO.png" alt="UAA" height="180">
+            </div>
+        </div>
+  <!--Fin de banner-->
+    </head>
+<!--Fin de menú para inicio-->
+
+
+ <!--Caja de registro-->
+  <main style="display:flex; justify-content:center; padding:16px;">
+    <div style="width:100%; max-width:720px; margin:24px auto; background:#0D2C6C; color:#ffffff; border-radius:12px; padding:22px;">
+      <h1 style="margin-top:0;">Registro</h1>
+      <p style="margin-top:0; color:rgba(255,255,255,.92);">
+        Llena tus datos y elige <b>1 curso</b> y <b>1 ponencia</b>. Los campos con * son obligatorios.
+      </p>
+
+      <form action="#" method="post">
+        <label>Nombre completo*<br>
+          <input type="text" name="nombre" required
+                 style="width:100%; padding:10px; margin:6px 0 10px; border:1px solid #d1d5db; border-radius:8px;">
+        </label>
+
+        <label>Correo*<br>
+          <input type="email" name="correo" required
+                 style="width:100%; padding:10px; margin:6px 0 10px; border:1px solid #d1d5db; border-radius:8px;">
+        </label>
+
+        <label>Teléfono*<br>
+          <input type="tel" name="telefono" required
+                 style="width:100%; padding:10px; margin:6px 0 10px; border:1px solid #d1d5db; border-radius:8px;">
+        </label>
+
+<!--CURSOS-->
+        <fieldset style="border:0; padding:0; margin:14px 0 0;">
+          <legend style="font-weight:bold; margin-bottom:6px;">Elige 1 curso</legend>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="curso" value="curso1" required> Introducción a UX</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="curso" value="curso2"> Ilustración vectorial</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="curso" value="curso3"> Modelado 3D básico</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="curso" value="curso4"> Fotografía para web</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="curso" value="curso5"> Branding esencial</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="curso" value="curso6"> Front-end para principiantes</label>
+        </fieldset>
+
+<!--PONENCIAS-->
+        <fieldset style="border:0; padding:0; margin:14px 0 0;">
+          <legend style="font-weight:bold; margin-bottom:6px;">Elige 1 ponencia</legend>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="ponencia" value="pon1" required> Diseño accesible en la UAA</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="ponencia" value="pon2"> IA y creatividad</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="ponencia" value="pon3"> Tendencias en packaging</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="ponencia" value="pon4"> Emprender en diseño</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="ponencia" value="pon5"> Tipografía y legibilidad</label>
+          <label style="display:block; margin:4px 0;"><input type="radio" name="ponencia" value="pon6"> Diseño sostenible</label>
+        </fieldset>
+
+        <div style="text-align:center; margin-top:16px;">
+          <button type="submit"
+                  style="padding:10px 16px; background:#ffffff; color:#0D2C6C; border:0; border-radius:8px; cursor:pointer;">
+            Enviar
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>

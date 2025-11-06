@@ -1,0 +1,266 @@
+.montserrat{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 0;
+  font-style: normal;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+a:active,a{
+    text-decoration: none !important;
+    color: rgb(0, 59, 153);
+
+}
+
+/*CARDS*/
+
+.col-center{
+    display: flex;
+    justify-content: center;
+    margin-top: 34%;
+}
+
+.Card{
+    height: 364px;
+    width: 317px;
+    background-color: white;
+    margin-left: 2%;
+    border-radius: 25px;
+    padding-bottom: 5%;
+    margin-bottom: 1%;
+    border: 3px solid;
+    color: rgb(0, 59, 153);
+}
+
+.Card-scale{
+    scale: .99;
+    box-shadow: 3px 3px white;
+    transition: scale 0.1s ease, box-shadow 0.4s ease-in-out;
+}
+
+.Card-scale:hover{
+    scale: 1;
+    box-shadow: 3px 3px 7px 0px #0000009e;;
+}
+
+
+.button-vermas{
+    border: 3px solid;
+    color: rgb(0, 59, 153);
+    a{
+        color: rgb(0, 59, 153);
+    }
+}
+
+.button-vermas:hover{
+    background-color: rgb(0, 59, 153);
+    transition: 0.2s ease-in-out;
+    a{
+        color: white
+    }
+}
+
+.button-vermas:active{
+    background-color: white;
+    border: 3px solid;
+    a{
+        color: rgb(0, 59, 153);
+    }
+}
+
+.text-card{
+    color: black;
+    position: relative;
+    bottom: -215px;
+    font-size: 18px;
+    padding-left: 33px;
+    padding-right: 33px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.text-parrafo{
+    color: black;
+    z-index: 1;
+    bottom: -210px;
+    padding-left: 30px;
+    text-align: left;
+    padding-right: 13px;
+    position: relative;
+    font-weight: 500;
+}
+
+.chip{
+    background-color: rgb(138, 0, 0);
+    color: white;
+    text-align: center;
+    width: 57px;
+    font-weight: bold;
+    font-size: 12px;
+    border-radius: 17px;
+    padding-top: 6px;
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 6px;
+    position: absolute;
+    left: 69%;
+    top: 6%;
+}
+
+.chip-vermas{
+    color: white;
+    text-align: center;
+    border: 3px solid;
+    font-weight: bold;
+    font-size: 12px;
+    color: rgb(0, 59, 153);
+    border-radius: 17px;
+    padding-top: 6px;
+    padding-left: 5px;
+    padding-right: 7px;
+    padding-bottom: 6px;
+    position: absolute;
+    left: 67%;
+    top: 184%;
+}
+
+
+/*BARRA DE MENÚ*/
+.cuadrom{
+    margin: 0;
+}
+.col-menu{
+    display: flex;
+    justify-content: right;
+}
+
+.barra{
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 3px 29px black;
+    position: relative;
+    z-index: 1;
+}
+
+.button-menu{
+    padding: 2%;
+    border: 3px solid transparent;
+    color:  rgb(0, 59, 153);
+    font-weight: bold;
+}
+
+.button-menu:hover{
+    background-color: rgb(0, 59, 153);
+    font-weight: bold;
+    border: 3px solid transparent;
+    transition: 0.5s ease-in-out;
+    a{
+        color: white;
+    }
+}
+
+.button-menu:active{
+    background-color: white;
+    font-weight: bold;
+    border: 3px solid; color: rgb(0, 59, 153);
+    a{
+        color: rgb(0, 59, 153) !important;
+    }
+}
+
+.logo{
+    background-repeat: no-repeat;
+    position: absolute;
+    z-index: 2;
+    height: 75px;
+    left: 3%;
+}
+
+/*CURSO*/
+.col2-center{
+    display: flex;
+    justify-content: center;
+    margin-top: 5%;
+}
+
+.col3-center{
+    display: flex;
+    justify-content: center;
+    margin-top: 1%;
+}
+
+.text-center{
+    text-align: center;
+    margin: 5%;
+}
+
+.Italic{
+    font-style: italic;
+    font-size: 26px;
+    margin: 0%;
+}
+
+.imgc4{
+    background-image: url(../IMAGEN/IMGC5.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    border-radius: 20px;
+    height: 205px;
+    box-shadow: 0 5px 9px black;
+}
+
+.imgc2{
+    background-image: url(../IMAGEN/IMGC3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    border-radius: 20px;
+    height: 205px;
+    box-shadow: 0 5px 9px black;
+}
+
+.imgc3{
+    background-image: url(../IMAGEN/IMGC4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    border-radius: 20px;
+    height: 205px;
+    box-shadow: 0 5px 9px black;
+}
+
+.imgc5{
+    background-image: url(../IMAGEN/IMGC6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    border-radius: 20px;
+    height: 205px;
+    box-shadow: 0 5px 9px black;
+}
+
+.imgc6{
+    background-image: url(../IMAGEN/IMGC7.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    border-radius: 20px;
+    height: 205px;
+    box-shadow: 0 5px 9px black;
+}
+
+.imgc7{
+    background-image: url(../IMAGEN/IMGC8.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    border-radius: 20px;
+    height: 205px;
+    box-shadow: 0 5px 9px black;
+}

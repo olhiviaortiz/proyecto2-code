@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+        <body style="background-color:white;"></body>
+        <title>Registro | Interdiseño 2025</title>
+        <link rel="stylesheet" href="css/registro.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap" rel="stylesheet">
+</head>
+
+<body>
+     <div class="col-barra estilo-barra">
+            <div class="button-size barra-button-hover"><a href="index.html">INICIO</a></div>
+            <div class="button-size barra-button-hover"><a href="registro.html">REGISTRO</a></div>
+            <div class="button-size barra-button-hover"><a href="cursos.html">CURSOS</a></div>
+            <div class="button-size barra-button-hover"><a href="ponencias.html">PONENCIAS</a></div>
+            <div class="titulo-barra"><p>INTERDISEÑO</p></div>
+            <div class="buscar-barra"><p>BUSCAR</p></div>
+    </div>
+
+    <div class="contenedor-registro">
+        <div class="registro-izquierda">
+            <p class="titulo-registro">Registro</p>
+            <p class="subtitulo-registro">Inscríbete a tu curso y a ponencia favorita</p>
+        </div>
+
+        <div class="registro-cuadro">
+            <form class="registro-formulario" action="#" method="post" novalidate>
+                <div class="field">
+                    <label for="nombre completo">Nombre completo</label>
+                    <input id="nombre completo" name="nombre" type="text" required>
+                
+                    <label for="correo">Correo electrónico</label>
+                    <input id="correo" name="correo" type="email" required>
+
+                    <label for="telefono">Teléfono</label>
+                    <input id="telefono" name="telefono" type="tel" inputmode="numeric" required>
+            
+                    <label for="curso">Curso</label>
+                    <select id="curso" name="curso" required>
+                        <option value="" disabled selected>Selecciona un curso</option>
+                        <option>UX + UI Future Lab</option>
+                        <option>Branding Emocional</option>
+                        <option>Diseño Sensorial</option>
+                        <option>Moda con Conciencia</option>
+                        <option>Espacios que Respiran</option>
+                        <option>Color y Psicología</option>
+                    </select>
+            
+                    <label for="ponencia">Ponencia</label>
+                    <select id="ponencia" name="ponencia" required>
+                        <option value="" disabled selected>Selecciona una ponencia</option>
+                        <option>Diseñar para el Caos</option>
+                        <option>Moda y Sostenibilidad</option>
+                        <option>Arquitectura Efímera</option>
+                        <option>Diseño con Propósito</option>
+                        <option>Visual Thinking</option>
+                        <option>Narrativas Visuales</option>
+                    </select>
+
+                    <button class="boton-enviar">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="fondo-footer">
+        <p class="titulo-footer">INTERDISEÑO 2026</p>
+        <p class="info-footer">Universidad Autónoma de Aguascalientes<br>Centro de Ciencias del Diseño y la Construcción<br>semanainterdiseño@edu.uaa.mx</p>
+        <div class="contenedor-redes-sociales">
+            <a href="https://www.facebook.com/ccdcUAAoficial/?locale=es_LA">
+                <div class="boton-red-social boton-facebook"></div>
+            </a>
+
+            <a href="https://www.instagram.com/ccdc_uaa/">
+                <div class="boton-red-social boton-instagram"></div>
+            </a>
+
+            <a href="https://x.com/uaa_mx?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor">
+                <div class="boton-red-social boton-x"></div>
+            </a>
+        </div>
+    </div>
+</body>

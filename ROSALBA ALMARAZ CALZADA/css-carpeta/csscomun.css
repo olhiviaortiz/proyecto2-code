@@ -1,0 +1,552 @@
+
+/* cuerpo*/
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* menú fijo */
+.col{
+    display: flex;
+    justify-content: right;
+    position: relative;
+} 
+
+.estilo-barra{
+    background-color: #012259;
+    height: 97px;
+}
+
+.button-size{
+    padding: 2%;
+    padding-top: 2.5%;
+    border: 3px solid transparent;
+}
+
+.button-size:hover{
+    padding: 2%;
+    padding-top: 2.5%;
+    border: 3px solid transparent;
+    background-color: #8092B2;
+}
+
+.button-size:active{
+    padding: 2%;
+    padding-top: 2.5%;
+    border: 3px solid transparent;
+    background-color:#01173D;
+}
+
+a:active, a, button, button:hover{
+    text-decoration: none !important; /* Cuano no nos quiere hacer caso */
+}
+
+.position-absolute1{
+    position: absolute;
+    left: 10%;
+    top: 25%;
+}
+
+.position-absolute2{
+    position: absolute;
+    left: 20%;
+    top: 5%;
+}
+
+.tipog-menu{
+    font-family: "Sofia Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: white;
+}
+
+.tipog-boton-registro{
+    font-family: "Sofia Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    background-color: #FFA400;
+    border-radius: 23px;
+    padding: 7% 36%;
+}
+
+.boton-registro{
+    border: 3px solid transparent;
+    padding-right: 12%;
+    padding-top: 2.5%;
+}
+
+.tipog-boton-registro:hover{
+    font-family: "Sofia Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    background-color: #FFD180;
+    border-radius: 23px;
+    padding: 7% 36%;
+}
+
+.tipog-boton-registro:active{
+    font-family: "Sofia Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    background-color: #D18600;
+    border-radius: 23px;
+    padding: 7% 36%;
+}
+
+/* cards */
+.col-menu{
+    display: flex;
+    justify-content: center;
+}
+
+.format-cards{
+    background-color: #D4DCEC;
+    width: 340px;
+    height: 465px;
+    border-radius: 5%;
+    position: relative;
+    margin: 0% 2% 2%;
+    scale: 1;
+    box-shadow: white;
+    transition: scale 0.3s ease box-shadow 0.3s ease in; 
+}
+
+.format-cards:hover{
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.429);
+    scale: 1.04;
+}
+
+.format-cinta{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 13px;
+    width: 91%;
+    font-variation-settings: "wdth" 100;
+    color: rgb(0, 0, 0);
+    background-color: #ffbf4dc7;
+    position: absolute;
+    top: 82%;
+    height: 11%;
+    padding-left: 9%;
+    padding-top: 4%;
+    margin: 0px;
+}
+
+/*textos*/
+
+.he2-tipo{
+    font-family: "Sofia Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 25px;
+    color: #002665;
+    margin: 3% 12% 3%;
+    text-align: left;
+}
+
+.tipo-h1-p-c{
+    font-family: "Sansation", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    font-size: 49px;
+    position: absolute;
+    left: 13%;
+    top: 55%;
+}
+
+.he3-cards{
+    font-family: "Sofia Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 18px;
+    color: #002665;
+    padding-left: 9%;
+    margin-bottom: 2%;
+}
+
+.text-corr-cards{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    color: #002665;
+    font-size: 13px;
+    padding: 0% 15% 5% 9%;
+}
+
+/*botón ver más*/
+.class-button{
+    background-color: #D4DCEC;
+    border-color: #002665;
+    border-radius: 13px;
+    padding: 1% 7%;
+    margin: 0% 0% 0% 58%;
+}
+
+.class-button:hover{
+    background-color: #9FB1D1;
+    border-radius: 13px;
+    padding: 1% 7%;
+    margin: 0% 0% 0% 58%;  
+    color: white;
+}
+
+.class-button:active{
+    background-color: #636f84;
+    border-radius: 13px;
+    padding: 1% 7%;
+    margin: 0% 0% 0% 58%;
+    color: white;
+}
+
+a:visited{
+   color: inherit;        /* evita el color morado de un enlace visitado*/
+}
+
+.tipo-menu{
+    font-family: "Sofia Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 14px;
+    color: #002665;
+}
+
+/*html ponencias*/
+.img-port-pon{
+    background-image: url(./../img-interdiseño/imgs-ponen/img-ponencia.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    height: 336px;
+    box-shadow: 2px 10px 9px rgba(0, 0, 0, 0.25);
+    margin-bottom: 5%;
+}
+
+.img-card4{
+    background-image: url(./../img-interdiseño/imgs-ponen/ponencia1.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card5{
+    background-image: url(./../img-interdiseño/imgs-ponen/ponencia2.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card6{
+    background-image: url(./../img-interdiseño/imgs-ponen/ponencia3.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card7{
+    background-image: url(./../img-interdiseño/imgs-ponen/ponencia4.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card8{
+    background-image: url(./../img-interdiseño/imgs-ponen/ponencia5.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card9{
+    background-image: url(./../img-interdiseño/imgs-ponen/ponencia6.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+/*hmtl index*/
+.img-alumnos{
+    background-image: url(./../img-interdiseño/imgs-index/chavos.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    position: relative;
+    height: 431px;
+    box-shadow: 2px 10px 9px rgba(0, 0, 0, 0.25);
+}
+
+.tipo-h1{
+    font-family: "Sansation", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    font-size: 49px;
+    position: absolute;
+    left: 56%;
+    top: 8%;
+}
+
+.tipo-textocorrido{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    color: white;
+    font-size: 14px;
+    position: absolute;
+    left: 56%;
+    right: 10%;
+    top: 40%;
+}
+
+.he2-tipo{
+    font-family: "Sofia Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 25px;
+    color: #002665;
+    margin: 3% 12% 3%;
+}
+
+.col-menu{
+    display: flex;
+    justify-content: center;
+}
+
+.img-card1{
+    background-image: url(./../img-interdiseño/imgs-index/gabo-y-chavos.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card2{
+    background-image: url(./../img-interdiseño/imgs-index/serigrafia.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card3{
+    background-image: url(./../img-interdiseño/imgs-index/lettering.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+/*html cursos*/
+.img-port-curs{
+    background-image: url(./../img-interdiseño/imgs-cursos/img-cursos.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    height: 336px;
+    box-shadow: 2px 10px 9px rgba(0, 0, 0, 0.25);
+    margin-bottom: 5%;   
+}
+
+.img-card10{
+    background-image: url(./../img-interdiseño/imgs-cursos/curso1.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card11{
+    background-image: url(./../img-interdiseño/imgs-cursos/curso2.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card12{
+    background-image: url(./../img-interdiseño/imgs-cursos/curso3.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card13{
+    background-image: url(./../img-interdiseño/imgs-cursos/curso4.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card14{
+    background-image: url(./../img-interdiseño/imgs-cursos/curso5.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+.img-card15{
+    background-image: url(./../img-interdiseño/imgs-cursos/curso6.png);
+    background-repeat: no-repeat;
+    position: relative;
+    height: 246px;
+    background-size: contain;
+}
+
+/*html registro*/
+.contenedor{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  height: 540px;
+  width: 890px;
+  margin: 3% 24%;
+}
+
+.panel-izquierdo{
+  background-image:url(./../img-interdiseño/imgs-registro/img-registro.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 18px 0 0 18px;
+}
+
+.panel-derecho{
+  background: #D4DCEC;
+  border-radius: 0 30px 30px 0;
+  display: flex;
+  flex-direction: column;
+  padding: 8%;
+  position: relative;
+}
+
+.formulario{
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Dos columnas para inputs alineados */
+  gap: 16px; /* separación entre elementos */
+  width: 80%; /* ajusta según diseño */
+  background: transparent;
+  margin: auto;
+  flex-direction: column;
+}
+
+.he2-tipo-r{
+  font-family: "Sofia Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 25px;
+  color: #002665;
+  margin: 2% 13% 3%;
+  text-align: center;
+}
+
+.input-grupo{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2%;
+  margin-top: 7px;
+}
+
+.input-columnas{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0% 4%;
+}
+
+label{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+input, select{
+  border-color: transparent;
+  height: 10px;
+  height: 20px;
+  border-radius: 30px;
+}
+
+textarea{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:300;
+  font-style: normal;
+  font-size: 14px;
+  border: transparent;
+  height: 80px;
+}
+
+.boton-enviar{
+  background-color: #002665;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 23px;
+  font-weight: 600;
+  padding: 2% 12%;
+  position: absolute;
+  left: 55%;
+  top: 86%;
+}
+
+.boton-enviar:hover{
+  background-color:#8092B2;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 23px;
+  font-weight: 600;
+  padding: 2% 12%;
+  position: absolute;
+  left: 55%;
+  top: 86%;
+  cursor: pointer;
+}
+
+.boton-enviar:active{
+  background-color:#01173D;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 23px;
+  font-weight: 600;
+  padding: 2% 12%;
+  position: absolute;
+  left: 55%;
+  top: 86%;
+  cursor: pointer;
+}
+
+
+

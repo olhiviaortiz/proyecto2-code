@@ -1,0 +1,158 @@
+.card {
+    background-image: url("./Giraffa.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    width: 280px;
+    height: 380px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem;
+  }
+  
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  }
+  
+  .card h2 {
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+  }
+  
+  .card p {
+    font-size: 0.95rem;
+    margin: 0 0 1rem 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+  }
+  
+  .card button {
+    background-color: rgba(255, 255, 255, 0.85);
+    color: #000;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    align-self: flex-start;
+  }
+  
+  .card button:hover {
+    background-color: #f29f05;
+    color: #fff;
+    transform: scale(1.05);
+  }
+  
+  .btn-ver {
+    background-color: #263650;
+    color: #f5e6ca;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn-ver:hover {
+    background-color: #f29f05;
+    color: #000;
+    body {
+        margin:0px;
+        font-family:'Montserrat', sans-serif;
+        background-image:url("./Patron1\ .jpeg");
+        background-repeat:repeat;
+        background-size:300px;
+        color:#1a1a1a;
+        position:relative;
+      }
+      
+      .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.9);
+        z-index: -1;
+      }
+      
+      .nav-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(34, 34, 34, 0.9);
+        color: #f0e8da;
+        padding: 1rem 2rem;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        position: sticky;
+        top: 0;
+      }
+      
+      .logo {
+        font-weight: 700;
+        letter-spacing: 2px;
+      }
+      
+      .menu a {
+        color: #f0e8da;
+        margin: 0 1rem;
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+      
+      .menu a:hover {
+        color: #f29f05;
+      }
+      
+      .main-content {
+        text-align: center;
+        padding: 5rem 2rem;
+      }
+      
+      .intro h1 {
+        font-size: 2.5rem;
+        color: #263650;
+        margin-bottom: 1rem;
+      }
+      
+      .intro p {
+        max-width: 700px;
+        margin: 0 auto 2rem auto;
+        font-size: 1.1rem;
+        color: #333;
+      }
+      
+      .btn-registro {
+        background-color: #263650;
+        color: #f5e6ca;
+        border: none;
+        padding: 0.8rem 1.8rem;
+        font-size: 1rem;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: transform 0.3s ease, background-color 0.3s ease;
+      }
+      
+      .btn-registro:hover {
+        background-color: #f29f05;
+        color: #000;
+        transform: scale(1.05);
+      }
+      
+      .cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 2rem;
+        padding: 2rem;
+      }

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>REGISTRO</title>
+  <link rel="stylesheet" href="estilos_páginas.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap" rel="stylesheet">
+</head>
+ <!-- Barra de navegación -->
+    <nav class="navbar">
+    <div class="logo">
+        <img src="./IMAGENES/LOGO UAA.png" alt="Logo UAA">
+        </div>
+
+      <ul class="menu">
+        <div class="menu-item boton-hover button-size solo-borde-derecho">
+            <a href="PÁGINA INICIO 2.html">INICIO</a>
+         </div>
+         <div class="menu-item boton-hover button-size solo-borde-derecho">
+            <a href="CURSOS.html">CURSOS</a>
+        </div>
+        <div class="menu-item boton-hover button-size solo-borde-derecho">
+            <a href="PONENCIAS.html">PONENCIAS</a>
+        </div>
+        <div class="menu-item boton-hover button-size">
+            <a href="REGISTRO.html">REGISTRO</a>
+        </div>
+      </ul>
+    </nav>
+  </header>
+<body>
+    <h1>Inscríbete a INTERDISEÑO 2025 y elige<br>tu curso y ponencia preferida</h1>
+    <!-- Registro -->
+   <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" class="input-largo" id="nombre" name="nombre" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" class="input-mediano" id="correo" name="correo" required />
+
+      <label for="edad">Edad:</label>
+      <input type="number" class="input-corto" id="edad" name="edad" min="10" required />
+
+      <label for="curso">Selecciona 1 curso:</label>
+      <select id="curso" class="input-mediano" name="curso" required>
+        <option value="">-- Selecciona una opción --</option>
+        <option value="1">Diseño y Comunicación Visual</option>
+        <option value="2">Identidad de Marca</option>
+        <option value="3">Diseño Digital Interactivo</option>
+        <option value="4">Creatividad y Conceptualización</option>
+        <option value="5">Producción Gráfica y Editorial</option>
+        <option value="46">Diseño Sustentable</option>
+      </select>
+
+      <label for="ponencia">Selecciona 1 ponencia:</label>
+      <select id="ponencia" class="input-mediano" name="ponencia" required>
+        <option value="">-- Selecciona una opción --</option>
+        <option value="1">El futuro del diseño interdisciplinario</option>
+        <option value="2">Creatividad en tiempos digitales</option>
+        <option value="3">Diseñar con propósito</option>
+        <option value="4">Tendencias visuales 2025</option>
+        <option value="5">Del boceto a la experiencia</option>
+        <option value="6">Diseño y emociones</option>
+      </select>
+
+       <div class="checkbox texto-light">
+            <input type="radio" id="confirmacion" name="registro">
+            <label for="confirmacion" style="color: black;">
+                Mis datos son correctos y acepto compartirlos con la UAA para mi registro
+            </label>
+        </div>
+    </div>
+         </section>
+          <!-- Botón ir a registro -->
+         <section class="registro-boton">
+            <a href="#" class="btn-registro" onclick="mostrarModal()">TERMINAR REGISTRO</a>
+         </section>
+    <!-- Modal de confirmación -->
+    <div id="modal" class="modal">
+    <div class="modal-contenido">
+        <h2>¡Registro completado con éxito!</h2>
+        <p>Tu información ha sido guardada correctamente.</p>
+        <button onclick="irInicio()">Ir a la página de inicio</button>
+    </div>
+    </div>
+    <script>
+    function mostrarModal() {
+        document.getElementById("modal").style.display = "flex";
+    }
+
+    function irInicio() {
+        window.location.href = "inicio.html";
+    }
+    </script>   
+        </main>
+    </body>
+</html>

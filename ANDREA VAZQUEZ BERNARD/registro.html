@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+    <head>
+        <title>Interdiseno UAA</title>
+        <link rel="stylesheet" href="registro.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!--Aqui va el menu-->
+        <div class="col fondo shadow">
+            <div class="roboto textomenu button-size button">
+                <a href="paginadeinicio.html">Inicio</a>
+            </div>
+            <div class="roboto textomenu button-size button">
+                <a href="cursos.html">Cursos</a>
+            </div>
+            <div class="roboto textomenu button-size button">
+                <a href="ponencias.html">Ponencias</a>
+            </div>
+        </div>
+        <!--Voy a poner el texto inicial aqui-->
+        <div>
+            <div class="col fondoarriba">
+                <div class="intro">
+                    <h1 class="roboto-serif textoregistro2">
+                        Registro</h1>
+                    <p class="roboto textocorridomedio">
+                        Por medio del registro se puede acceder 
+                        a los diversos cursos y ponencias, recuerda 
+                        que es obligatorio inscribirte a un curso 
+                        y a una ponencia para que se pueda completar 
+                        correctamente tu registro, serás notificado
+                        por correo de cualquier cambio.
+                    </p>
+               </div>
+            </div> 
+        </div>
+        <!--Empieza el formulario-->
+        <div>
+            <form action="paginadeinicio.html">
+            <div class="col3">
+                <label for="fname">Nombre completo</label>
+            </div>
+            <div class="col">
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre completo...">
+            </div>
+            <div class="col3">
+                <label for="correo">Correo electrónico</label>
+            </div>
+            <div class="col">
+                <input type="text" id="correo" name="correo" placeholder="Correo institucional...">
+            </div>
+            <div class="col3">
+            <label for="numero">Número de teléfono</label>
+            </div>
+            <div class="col">
+            <input type="text" id="numero" name="numero" placeholder="Número de contacto..">
+            </div>
+    <!--Parte de las ponencias-->
+            <div class="col3">
+                <label for="ponencia">Ponencia a registrar *</label>
+            </div>
+            <div class="col">
+                    <select id="ponencia" name="ponencia">
+                    <option value="ponencia1">La moda medieval: evolución y revolución</option>
+                    <option value="ponencia2">Moda como herramienta de cambio en la Edad Media</option>
+                    <option value="ponencia3">El fascinante mundo de las túnicas</option>
+                    <option value="ponencia4">Juana de Arco como referente</option>
+                    <option value="ponencia5">Guía de indumentaria medieval</option>
+            </select>
+            </div>
+    <!--Parte de cursos-->
+            <div class="col3">
+                <label for="curso">Curso a registrar *</label>
+            </div>
+            <div class="col">
+                <select id="curso" name="curso">
+                    <option value="curso1">Curso de bufonería</option>
+                    <option value="curso2">Curso de armadura medieval</option>
+                    <option value="curso3">Curso de armaduras para especies</option>
+                    <option value="curso4">Curso de creación de especies</option>
+                    <option value="curso5">Curso de personajes de la tierra media</option>
+                    <option value="curso6">Curso de forjadura de espadas</option>
+                </select>
+            </div>
+            <div class="col">
+    <input type="submit" value="Registrar">
+    <!--Aqui acaban el registro de todo-->
+</form>
+        </div>
+    </body>
+</HTML>

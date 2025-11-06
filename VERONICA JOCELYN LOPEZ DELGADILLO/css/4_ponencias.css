@@ -1,0 +1,481 @@
+
+/*BASE*/
+.columna{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    margin:0%;
+    padding: 0%;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 15px;
+    font-style: normal;
+    background-color: #FEFEF6;
+}
+
+.estilo{
+    padding: 1.5%;
+    border: 3px solid transparent;
+
+}
+
+a:active, a{
+    text-decoration: none !important;
+    color: #FCF2F7;
+    
+}
+
+.hover_bordes:hover{
+    background-color: #DD66A3;
+    scale: 1.1;
+    transition: 0.5s ease;
+}
+
+.barra{
+    background-color: #DC74DC;
+    box-shadow: 10px 10px 10px gray;
+}
+
+.imagentextura{
+    background-image: url(./../imagenes/Textura_p.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.imagenfondo_cursos{
+    background-image: url(./../imagenes/fondo_ponencias.jpg);
+    background-repeat: no-repeat;
+    height: 150px;
+    background-size: 100%;
+    position: relative;
+}
+
+.cuadro_cursos{
+    display:flex;
+    position: absolute;
+    text-align: start;
+    background-color: rgba(255, 255, 185, 0.8);
+    color: #C60065;
+    top: 15px;
+    left: 350px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.centro{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 400px;
+    color: #C418C4;
+
+}
+
+
+.cot{
+    display:flex;
+    position: absolute;
+    padding: 1%;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    top: 100px;
+    left: 700px;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    color:#D13384;
+}
+
+
+.an_cards:hover{
+    scale: 1.1;
+    transition: 0.5s ease;
+    outline: #C60065;
+}
+
+/*FIN BASE*/
+
+.texto_vertical{
+    writing-mode: sideways-lr; /* Texto de arriba hacia abajo */
+    text-orientation :mixed; /* Mantiene las letras en posición normal */
+    text-align: center;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600px;
+    font-style: normal;
+    font-size: 60px;
+    right: 70px;
+    color: #E7A3E7;
+    top: 100px;
+}
+
+/*Cards*/
+.columnaC{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+/*Card 1*/
+.card1{
+    background-image: url(./../imagenes/conceptualizate.jpg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+    height: 170px;
+    width: 300px;
+    top:-220px;
+    left: 10px;
+    position: relative;
+}
+
+.texto_verticalc1{
+    writing-mode: sideways-lr; /* Texto de arriba hacia abajo */
+    text-orientation :mixed; /* Mantiene las letras en posición normal */
+    display:flex;
+    position: absolute;
+    white-space: nowrap;
+    background-color: rgb(220, 116, 220, 0.9);
+    color: #FCF3FC;
+    padding: 10px;
+    padding-top: 110px;
+    padding-bottom: 116px;
+    padding-right: 9px;
+    left: -37px;
+    font-size: 14px;
+    font-weight: 400px;
+    font-style: normal;
+}
+
+.cuadroCard1{
+    display:flex;
+    position: absolute;
+    background-color: #FEFBDE;
+    color: black;
+    padding: 7%;
+    white-space: nowrap;
+    padding-top: 10px;
+    padding-right: 83px;
+    padding-bottom: 55px;
+    flex: 1%;
+    top: 164px;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*Card 2*/
+.card2{
+    background-image: url(./../imagenes/ponenciad.jpg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+    height: 170px;
+    width: 299px;
+    top: -360px;
+    left: 80px;
+    position: relative;
+}
+
+.texto_verticalc2{
+    writing-mode: sideways-lr; /* Texto de arriba hacia abajo */
+    text-orientation :mixed; /* Mantiene las letras en posición normal */
+    display:flex;
+    position: absolute;
+    white-space: nowrap;
+    background-color: rgb(220, 116, 220, 0.9);
+    color: #FCF3FC;
+    padding: 10px;
+    padding-top: 112px;
+    padding-bottom: 116px;
+    padding-right: 10px;
+    left: -37px;
+    font-size: 14px;
+    font-style: normal;
+}
+
+.cuadroCard2{
+    display:flex;
+    position: absolute;
+    background-color: #FEFBDE;
+    color: black;
+    white-space: nowrap;
+    padding: 7%;
+    padding-top: 10px;
+    padding-right: 48px;
+    padding-bottom: 55px;
+    top: 164px;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/*Card 3*/
+.card3{
+    background-image: url(./../imagenes/accesibilidad.jpg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+    height: 170px;
+    width: 300px;
+    top:-220px;
+    left: 150px;
+    position: relative;
+}
+
+.texto_verticalc3{
+    writing-mode: sideways-lr; /* Texto de arriba hacia abajo */
+    text-orientation :mixed; /* Mantiene las letras en posición normal */
+    display:flex;
+    position: absolute;
+    white-space: nowrap;
+    background-color: rgb(220, 116, 220, 0.9);
+    color: #FCF3FC;
+    padding: 10px;
+    padding-top: 98px;
+    padding-bottom: 95px;
+    padding-right: 10px;
+    left: -37px;
+    font-size: 14px;
+    font-weight: 400px;
+    font-style: normal;
+}
+
+.cuadroCard3{
+    display:flex;
+    position: absolute;
+    background-color: #FEFBDE;
+    color: black;
+    padding: 7%;
+    padding-top: 10px;
+    padding-right: 80px;
+    white-space: nowrap;
+    padding-bottom: 55px;
+    top: 164px;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+/*FIN CARD 1, 2 y 3*/
+
+/*INICIO CARD 4, 5 y 6*/
+/*Cards*/
+.columnac2{
+    display: flex;
+    justify-content: center;
+}
+
+/*INICIO CARD 4*/
+.card4{
+    background-image: url(./../imagenes/stickers.jpg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+    height: 170px;
+    width: 300px;
+    top: -10px;
+    left: 10px;
+    position: relative;
+}
+
+.texto_verticalc4{
+    writing-mode: sideways-lr; /* Texto de arriba hacia abajo */
+    text-orientation :mixed; /* Mantiene las letras en posición normal */
+    display:flex;
+    position: absolute;
+    white-space: nowrap;
+    background-color: rgb(220, 116, 220, 0.9);
+    color: #FCF3FC;
+    padding: 10px;
+    padding-top: 83px;
+    padding-bottom: 85px;
+    padding-right: 9px;
+    left: -37px;
+    font-size: 14px;
+    font-weight: 400px;
+    font-style: normal;
+}
+
+.cuadroCard4{
+    display:flex;
+    position: absolute;
+    background-color: #FEFBDE;
+    color: black;
+    white-space: nowrap;
+    padding: 7%;
+    padding-top: 10px;
+    padding-right: 98px;
+    padding-bottom: 55px;
+    flex: 1%;
+    top: 142px;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/*Card 5*/
+.card5{
+    background-image: url(./../imagenes/storytelling.jpg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+    height: 170px;
+    width: 299px;
+    left: 80px;
+    top:-150px;
+    position: relative;
+}
+
+.texto_verticalc5{
+    writing-mode: sideways-lr; /* Texto de arriba hacia abajo */
+    text-orientation :mixed; /* Mantiene las letras en posición normal */
+    display:flex;
+    position: absolute;
+    white-space: nowrap;
+    background-color: rgb(220, 116, 220, 0.9);
+    color: #FCF3FC;
+    padding: 10px;
+    padding-top: 132px;
+    padding-bottom: 134px;
+    padding-right: 10px;
+    left: -37px;
+    font-size: 14px;
+    font-weight: 400px;
+    font-style: normal;
+
+}
+
+.cuadroCard5{
+    display:flex;
+    position: absolute;
+    background-color: #FEFBDE;
+    color: black;
+    white-space: nowrap;
+    padding: 7%;
+    padding-top: 10px;
+    padding-right: 57px;
+    padding-bottom: 55px;
+    top: 164px;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/*Card 6*/
+.card6{
+    background-image: url(./../imagenes/maximalismo.jpg);
+    background-repeat: no-repeat;
+    background-size: 300px;
+    height: 170px;
+    width: 300px;
+    top:-10px;
+    left: 150px;
+    position: relative;
+}
+
+.texto_verticalc6{
+    writing-mode: sideways-lr; /* Texto de arriba hacia abajo */
+    text-orientation :mixed; /* Mantiene las letras en posición normal */
+    display:flex;
+    position: absolute;
+    white-space: nowrap;
+    background-color: rgb(220, 116, 220, 0.9);
+    color: #FCF3FC;
+    padding: 10px;
+    padding-top: 92px;
+    padding-bottom: 106px;
+    padding-right: 10px;
+    left: -37px;
+    font-size: 14px;
+    font-weight: 400px;
+    font-style: normal;
+}
+
+.cuadroCard6{
+    display:flex;
+    position: absolute;
+    background-color: #FEFBDE;
+    color: black;
+    padding: 7%;
+    padding-top: 10px;
+    padding-right: 52px;
+    white-space: nowrap;
+    padding-bottom: 55px;
+    top: 164px;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+
+
+/*Botón info*/
+.button {
+  cursor: pointer;
+  display:flex;
+  position: absolute;
+  padding: 5%;
+  padding-top: 1%;
+  padding-bottom: 1%;
+  margin: 0px;
+  margin-left: 20px;
+  left: 150px;
+  top: 110px;
+  background-color: #C60065;
+  color: #FAE8FA;
+  border: transparent;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-optical-sizing: auto;
+  font-size: 15px;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.320, 1);
+  overflow: hidden;
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 50px;
+  height: 50px;
+  border-radius: inherit;
+  scale: 0;
+  z-index: -1;
+  background-color: #FAE8FA;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.button:hover::before {
+  scale: 3;
+
+}
+.button:hover {
+  color: #C60065;
+  scale: 1.1;
+  box-shadow: 0 0px 20px rgb(244, 204, 224, 0.6);
+  transition: 0.3s;
+}
+
+.button:active{
+    color: #FAE8FA;
+    background-color: #DD66A3;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 2000px;
+}
+
+.button:active::before {
+  scale: 2;
+  color: #FAE8FA;
+  background-color: #DD66A3;
+}
+/*Fin info*/

@@ -1,0 +1,256 @@
+.button-size{
+    padding: 2%;
+    border: 3px solid transparent;
+    margin-left: 10%;
+}
+
+.botonnormal{
+    background-color: #272C2A;
+    border-color: #272C2A;
+    color: white;
+    border: 9px  solid #272C2A;
+    padding: 0% 3%;
+    opacity: 80%;
+    font-weight: bold;
+}
+
+.botonn:hover a {
+    color: #FB607F;
+    padding: 0% 3%;
+    opacity: 90%;
+    font-weight: bold;
+}
+
+.button:hover a {
+    background-color: #272C2A;
+    border-color: #272C2A;
+    color: white;
+    border: 11px  solid #272C2A;
+    padding: 1% 15%;
+    opacity: 80%;
+    font-weight: bold;
+}
+
+.col{
+    display: flex;
+    justify-content: center;
+    gap: 1%;
+    margin: 0%;
+}
+
+.col2{
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+    margin:-11%;
+}
+
+.col3{
+    display: flex;
+    justify-content: left;
+    gap: 1%;
+    margin: 0%;
+}
+
+.fondo{
+    background-color: #CEDC1F;
+    position:relative;
+    height: 100%;
+    width: 100%;
+}
+
+.fondoi{
+    background-color: #CEDC1F;
+    height: 606px;
+}
+
+.fondoarriba{
+    background-color: #CEDC1F;
+    height: 202px;
+}
+
+.fondis{
+    background-color: #CEDC1F;
+    height: 200px;
+}
+.fondo2{
+    background-color: #CEDC1F;
+    position:relative;
+    padding: 13%;
+}
+
+.boton{
+    background-color: transparent;
+    border-color: white;
+    width: 199px;
+}
+
+body{
+    margin: 0; 
+    padding: 0;     
+    font-family: 'Roboto', sans-serif;
+    background-color: transparent;
+    color: #000;
+    font-size: 16px;
+}
+
+a:active, a{
+    text-decoration: none !important;
+    color: inherit;
+}
+
+.roboto-serif{
+  font-family: "Roboto Serif", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.intro{
+    width: 50%;
+}
+
+.textocorrido{
+    font-size: 16px;
+    padding-left: 5%;
+}
+
+.textocorridomedio{
+    font-size: 16px;
+    padding-left: 5%;
+    text-align: center;
+}
+
+.textomenu{
+    font-size: 16px;
+}
+
+.text-nuevo{
+    color: white;
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: #FB607F;
+    text-align: center;
+    width: 70px;
+    position: relative;
+    left: 70%;
+    top: 5%;
+}
+
+.text-visita{
+    color: white;
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-size: 18px;
+    font-style: normal;
+    padding: 3%;
+    background-color: rgba(28, 29, 26, 0.6);
+    padding-left: 7%;
+    position: relative;
+    top: 66%;
+}
+
+.text-ponencia{
+    color: white;
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-size: 18px;
+    font-style: normal;
+    padding: 3%;
+    background-color: transparent;
+    padding-left: 7%;
+    position: relative;
+    top: 66%;
+}
+
+.texto-corrido{
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-size: 16px;
+    font-style: normal;
+    position: relative;
+    top: 80%;
+    left: 3%;
+}
+
+.texto-ponencia{
+    font-family:"Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-size: 16px;
+    font-style: normal;
+    position: relative;
+    top: 50%;
+    left: 3%;
+}
+
+.boton2{
+    background-color: #272C2A;
+    border-color: #272C2A;
+    width: 93px;
+    height: 27px;
+    position: relative;
+    top: 90%;
+    left: 57%;
+    color: white;
+}
+
+.textoregistro2{
+    font-size: 40px;
+    padding-top:2%;
+    padding-left: 5%;
+    text-align: center;
+}
+
+form {
+  border-radius: 5px;
+  background-color: transparent;
+  padding: 219px;
+  margin-top: -182px;
+}
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  background-color: #ccc;
+  font-size: 16px;
+}
+
+input[type=submit] {
+  width: 15%;
+  background-color: #272C2A;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  margin: 17px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+input[type=submit]:hover {
+  background-color: #CEDC1F;
+}
+

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Interdiseño 2026</title>
+        <link rel="stylesheet" href="./CSS/hoja-general.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!--Barra de menú-->
+        <header>
+            <div class="logo-uaa">
+                <img src="./Imagenes/uaa-logo.png" alt="logotipouaa">
+            </div>
+                <div class="columna">
+                    <div class="estilo hover">
+                    <a href="index-segundoproyecto.html">Inicio</a>
+                    </div>
+                    <div class="estilo hover">
+                    <a href="cursos.html">Cursos</a>
+                    </div>
+                    <div class="estilo hover">
+                    <a href="ponencias.html">Ponencias</a>
+                    </div>
+                    <div class="estilo hover">
+                    <a href="registro.html">Registro</a>
+                    </div>
+                </div>
+        </header>
+        <!--Fin de sección barra de menú-->
+        <div>
+            <p class="titular-formulario">
+                ¡Gallo! es momento de registrarte para<br> 
+                no perderte nada de este gran evento
+            </p>
+        <form>
+            <div class="columna-formulario">
+                <div class="preguntas">
+                    <label for="nombres">Nombre(s)</label>
+                    <input type="text" id="nombres" name="nombres" placeholder="Nombre(s)" size="35px">
+                </div>
+                <div>
+                    <label for="apellidos">Apellidos</label>
+                    <input type="text" id="apellidos" name="apellidos" placeholder="Apellidos" size="35px">
+                </div>
+            </div>
+            <div class="columna-formulario2">
+                <div>
+                    <label for="id">ID</label>
+                    <input type="text" id="id" name="id" placeholder="id">
+                </div>
+                <div>
+                    <label for="semestre">Semestre</label>
+                    <input type="text" id="semestre" name="semestre" placeholder="Semestre">
+                </div>
+                <div>
+                    <label for="carrera">Carrera</label>
+                    <input type="text" id="carrera" name="carrera" placeholder="Carrera" size="21px">
+                </div>
+            </div>
+            <div class="columna-formulario">
+                    <div class="preguntas">
+                        <label for="correo-institucional">Correo institucional</label>
+                        <input type="email" id="correo-institucional" name="correo-institucional" placeholder="Correo institucional" size="50px">
+                    </div>
+                    <div>
+                        <label for="celular">Celular</label>
+                        <input type="tel" id="celular" name="celular" placeholder="Celular">
+                    </div>
+            </div>
+            <div class="preguntas grupo-opciones">
+                <div>
+                    <p class="texto-de-preguntas">¿De cuál curso quieres ser parte?*</p>
+                    <div class="columnas-horizontal">
+                        <input type="radio" id="diseño-tipografico" name="curso" value="Diseño tipográfico" required>
+                        <label for="diseño-tipografico">Diseño tipográfico</label>
+
+                        <input type="radio" id="inovacion en materiales y reutilizacion" name="curso" value="Inovación y reutilización">
+                        <label for="inovación en materiales y reutilización"><span></span>Inovación en materiales</span><br>y reutilización</label>
+
+                        <input type="radio" id="diseño-de-moda-y-body-art" name="curso" value="Diseño de moda y body art">
+                        <label for="diseño-de-moda-y-body-art">Diseño de moda y body art</label>
+                    </div>
+                    <div class="columnas-horizontal">
+                        <input type="radio" id="diseño-de-ambientes-de-aprendizaje" name="curso" value="Diseño de ambientes de aprendizaje">
+                        <label for="diseño-de-ambientes-de-aprendizaje">Diseño de ambientes<br>de aprendizaje</label>
+
+                        <input type="radio" id="impresiones-en-3d" name="curso" value="Impresiones en 3D">
+                        <label for="impresiones-en-3d">Impresiones en 3D</label>
+
+                        <input type="radio" id="diseño-de-texturas-tactiles" name="curso" value="Diseño de texturas táctiles">
+                        <label for="diseño-de-texturas-tactiles">Diseño de texturas táctiles</label>
+                    </div>
+                </div>
+                <div>
+                    <p class="texto-de-preguntas">¿Qué ponencia quieres escuchar?*</p>
+                    <div class="columnas-horizontal">
+                        <input type="radio" id="diseño-inclusivo" name="ponencia" value="Diseño inclusivo" required>
+                        <label for="diseño-inclusivo">Diseño inclusivo</label>
+
+                        <input type="radio" id="cultura-del-meme-y-el-diseño-efimero" name="ponencia" value="Cultura del meme y el diseño efímero">
+                        <label for="cultura-del-meme-y-el-diseño-efímero">Cultura del meme y el<br>diseño efímero</label>
+
+                        <input type="radio" id="diseño-con-enfoque-de-genero" name="ponencia" value="Diseño con enfoque de género">
+                        <label for="diseño-con-enfoque-de-genero">Diseño con enfoque de género</label>
+                    </div>
+                    <div class="columnas-horizontal">
+                        <input type="radio" id="el-rol-del-diseñador-como-facilitador" name="ponencia" value="El rol del diseñador como facilitador">
+                        <label for="el-rol-del-diseñador-como-facilitador">El rol del diseñador<br>como facilitador</label>
+
+                        <input type="radio" id="diseño-y-habilidades-blandas" name="ponencia" value="Disñeo y habilidades blandas">
+                        <label for="diseño-y-habilidades-blandas">Diseño y habilidades<br>blandas</label>
+
+                        <input type="radio" id="diseño-calmo-salud-mental-en-interfaces" name="ponencia" value="Diseño calmo: salud mental en interfaces">
+                        <label for="diseño-calmo-salud-mental-en-interfaces">Diseño calmo: salud mental<br>en interfaces</label>
+                    </div>
+                </div>
+                <div>
+                    <input class="boton-enviar" type="submit" value="Enviar">
+                </div>
+                <div>
+                    <input class="boton-cancelar" type="reset" value="Cancelar">
+                </div>   
+            </div>     
+        </form>
+    </div>
+    </body>
+</html>

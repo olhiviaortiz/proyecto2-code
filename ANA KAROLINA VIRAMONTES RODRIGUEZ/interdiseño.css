@@ -1,0 +1,1129 @@
+ /* Menu*/
+
+.menuSuperior{
+    display: flex; /* Acá se hacen las 3 columnas */
+    justify-content: center; /* Acá se justifica al centro */
+    background-color: rgb(217 217 217);  /* Acá se le da colorcito chido */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+
+    position: relative; 
+    z-index: 10;
+   
+    /* Fuente chida solo para el Menú*/
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 24;
+    font-style: normal;
+    }
+
+    /* Acá a cada boton del menú le damos su espacio*/
+.opcionesMenu{
+    padding: 2%;
+    border: 3px  solid transparent;}
+
+body{
+    margin: 0%; /* Quitamos los bordes feos nadaqueverientos de toooodo el desarollo*/
+    padding: 0%;
+}
+
+a:active, a{
+    text-decoration: none !important;
+    color: #000;
+}
+.MenuHover a:hover{
+    color: rgb(15 30 175);
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+
+
+
+
+ /* Portada*/
+
+.ImagenPortada{
+    height: 620px;
+    background-image: url("img/Portada.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.TituloPortada{
+    text-align: center;    
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 130px;
+    color: #FAFAFAFA;
+    line-height: 0.9;
+    padding-top: 12%;
+
+    margin: 0%;
+}
+
+
+
+
+ /* Banner de Texto*/
+
+.tInformativo{
+    display: flex; /* Acá se hacen las 3 columnas */
+}
+
+.tInf1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 0.9;
+    color: #363636;
+    font-size: 80px;
+
+    padding-left: 12%;
+    padding-top: 10%;
+    padding-right: 9%;
+    padding-bottom: 5%;
+}
+
+.tInf2{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 16PX;
+    color: #363636;
+
+    padding-left: 2%;
+    padding-top: 10%;
+    padding-bottom: 5%;
+}
+
+
+
+
+
+ /* Cards De Eventos */
+
+.Eventos{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 35px;
+
+    color: #FD6420;
+
+    padding-top: 2%;
+    padding-left: 12%;
+    padding-right: 9%;
+    padding-bottom: 1%;
+}
+
+.BoxCardsEventos{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2%;
+}
+
+.CardIndividualEventos{
+    height: 510x;
+    width: 300PX;
+    border-radius: 20px;
+
+    margin-top: 1%;
+    margin-left: 1%;
+    margin-right: 1%;
+    margin-bottom: 5%;
+
+
+    padding-top: 0%;
+    padding-bottom: 2%;
+
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+.EventoConferencia{
+    background-image: url('img/meeting.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 200px;
+   border-radius: 20px 20px 0 0;
+}
+
+.EventoRunning{
+    background-image: url('img/Running.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 200px;
+   border-radius: 20px 20px 0 0;
+}
+
+.EventoOrquesta{
+    background-image: url('img/orquesta.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 200px;
+   border-radius: 20px 20px 0 0;
+}
+
+.FechaEvento1{
+    position: absolute;
+    text-align: center;
+    background-color: rgb(244, 244, 244);
+    border-radius: 15%;
+    height: 63px;
+    width: 60px;
+
+    margin-left: 220px;
+    margin-top: 20px;
+}
+
+.EventoDia{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 24PX;
+    color: #000000;
+    margin:  0PX 5PX 0PX;
+}
+.EventoMes{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 16PX;
+    color: #FD6420;
+    margin: 0PX;
+}
+
+.eventoTitulo{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 16px;
+
+    color: #000000;
+
+    padding-left: 8%;
+    padding-top: 3%;
+    padding-bottom: 0%;
+
+    margin-bottom: 0%;
+}
+
+.EventoCategoria{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 14px;
+
+    color: #939393;
+    padding-top: 0%;
+    padding-left: 8%;
+    padding-top: 0%;
+    padding-bottom: 0%;
+    margin: 0%;
+}
+
+.dislpayHoraYLugar{
+  display: flex;
+  align-items: center;
+  gap: 30px; /* Espacio entre los elementos flex*/
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.EventoHora{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+
+    color: #989898;
+    
+    padding-left: 8%;
+
+}
+.EventoLugar{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    padding-left: 25%;
+
+    color: #989898;
+    padding-right: 0%;
+    margin-right: 0%;
+    padding-left: 0;
+}
+
+.DescripcionEvento{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    padding-left: 8%;
+    padding-right: 5%;
+    color: #585858;
+    min-height: 80px;
+    padding-bottom: 0%;
+}
+
+.BotonConsultar{
+    display: inline-block;      
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 16px;
+    color: #0F1EAF;
+
+    border: 1px solid #0F1EAF;
+    text-align: center;
+    border-radius: 10px;
+    padding: 2%;
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-left: 50px;
+    margin-top: 10px;
+    text-decoration: none; /* Quita el subrayado del <a> */
+    transition: all 0.3s ease;
+}
+
+.BotonConsultar:hover {
+  background-color: #0F1EAF;         
+  color: #ffffff;                    
+}
+
+.IconTime1{
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    margin-left: 8%;
+    margin-top: 5.3%;
+}
+
+.IconUbi1{
+    position: absolute;
+    width: 8px;
+    height: 11px;
+    margin-left: 40%;
+    margin-top: -0.7%;
+}
+
+
+
+
+
+ /* Cards De Eventos */
+.VideoPromocional {
+  height: 500px;
+  overflow: hidden;
+}
+
+.VideoPromocional img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+ /* Cards De Eventos */
+.BottomInfo{
+    height: 200px;
+    background-color: #0F1EAF;
+}
+
+
+
+ /* COMIENZA PAG DE CURSOS */
+.MainContainerCursosCards{
+    display: flex; 
+    justify-content: center; 
+    margin-bottom: 0%;
+}
+
+.CursoIndividualCard{
+    height: 570px;
+    width: 350px;
+
+    background-color: #fcfcfc;
+    border-radius: 20px;
+
+    margin-top: 1%;
+    margin-left: 1%;
+    margin-right: 1%;
+    margin-bottom: 1%;
+
+    padding-top: 0%;
+    padding-bottom: 2%;
+
+    box-shadow: 1px 5px 10px  6px rgba(0, 0, 0, 0.08);
+    position: relative;
+
+}
+
+.PortadaCeramica{
+    background-image: url('img/cursos/Ceramica.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 230px;
+    border-radius: 15px;
+
+    margin: 5%;
+}
+
+.PortadaComposicion{
+    background-image: url('img/cursos/composicion.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 230px;
+    border-radius: 15px;
+
+    margin: 5%;
+}
+
+.PortadaTextiles{
+    background-image: url('img/cursos/Fabrics.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 230px;
+    border-radius: 15px;
+    margin: 5%;
+}
+
+.PortadaMaquetas{
+    background-image: url('img/cursos/Maquetas.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 230px;
+    border-radius: 15px;
+    margin: 5%;
+}
+.PortadaMotions{
+    background-image: url('img/cursos/Motion.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 230px;
+    border-radius: 15px;
+    margin: 5%;
+}
+
+.PortadaBlender{
+    background-image: url('img/cursos/Blender.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 230px;
+    border-radius: 15px;
+    margin: 5%;
+}
+
+.CusosIcons{
+    display: flex;
+
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 18PX;
+    color: #989898;
+
+    padding-left: 70%;
+    gap: 30px;
+}
+
+.TituloTaller{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 24px;
+
+    padding-left: 10%;
+    margin-bottom: 0%;
+}
+.Carrera{
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+
+    margin-top: 0%;
+    padding-left: 10%;
+}
+
+.DescripcionTaller{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 18px;
+    color: #585858;
+
+
+    padding-left: 10%;
+    margin-right: 10%;
+    padding-right: 0%;
+    padding-bottom: 5%;
+    
+    min-height: 100px;
+}
+
+.BotonCursosConsultar{
+font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+    border: 1px solid #000000;
+
+    text-align: center;
+    border-radius: 10px;
+
+    padding: 2%;
+    padding-left: 90px;
+    padding-right: 90px;
+    margin-left: 30px;
+    margin-top: 40px;
+    text-decoration: none;
+    transition: all 0.3s;
+    
+    text-decoration: none; 
+    transition: all 0.3s 
+}
+
+.BotonCursosConsultar:hover {
+  background-color: #000000; 
+  color: #ffffff; 
+}
+
+.TagPrincipiante{
+    background-color: #23C440;
+    height: 20px;
+    width: 100px;
+    border-radius: 10px;
+    text-align: center;
+
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 10px;
+    color: #f9f9f9;
+
+    position: absolute;
+    margin-left: 190px;
+    margin-top: 10px;
+    padding-top: 1%;
+}
+.TagAvanzados{
+    background-color: #FD6420;
+    height: 20px;
+    width: 100px;
+    border-radius: 10px;
+    text-align: center;
+
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 10px;
+    color: #f9f9f9;
+
+    position: absolute;
+    margin-left: 190px;
+    margin-top: 10px;
+    padding-top: 1%;
+}
+
+.TagIntermedio{
+    background-color: #FDBD28;
+    height: 20px;
+    width: 100px;
+    border-radius: 10px;
+    text-align: center;
+
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 10px;
+    color: #f9f9f9;
+
+    position: absolute;
+    margin-left: 190px;
+    margin-top: 10px;
+    padding-top: 1%;
+}
+
+
+.IconGroup{
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    margin-left: -6%;
+    margin-top: 1.10%;
+    z-index: 5;
+}
+
+.IconStats{
+    position: absolute;
+    width: 18px;
+    height: 17px;
+    margin-left: 8.4%;
+    margin-top: 0.5%;
+    z-index: 6;
+}
+
+.MainContainerMisCursos {
+  display: flex;
+  margin-bottom: 5%;
+  justify-content: center;
+}
+
+.IndividualMisCursosCard {
+    background-color: #FAFAFA;
+    width: 330px;
+    height: 460px;
+    border-radius: 20px;
+    box-shadow: 0 0 12px 2px rgba(0, 0, 0, 0.15);
+    position: relative;
+    margin: 1%;
+    padding: 2%;    
+}
+
+.MisCursosFotografiaPortada {
+   background-image: url('img/cursos/Fotografía.png');
+   background-repeat: no-repeat;
+   background-size: cover;
+
+  width: 330px;
+  height: 230px;
+  border-radius: 20px;
+}
+
+.MisCursosPrendasPortada{
+    background-image: url('img/cursos/Intervencion.png');
+   background-repeat: no-repeat;
+   background-size: cover;
+
+  width: 330px;
+  height: 230px;
+  border-radius: 20px;
+}
+
+.MisCursosFloresPortada{
+    background-image: url('img/cursos/Floral.png');
+   background-repeat: no-repeat;
+   background-size: cover;
+
+  width: 330px;
+  height: 230px;
+  border-radius: 20px;
+}
+
+
+
+.MisCursosTitulo {
+  font-family: "Poppins", sans-serif;
+  font-weight: 980;
+  font-size: 24px;
+  padding-left: 6%;
+  margin-bottom: 0;
+}
+
+.MisCursosCarrera {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-size: 20px;
+  color: #676767;
+  margin-top: 1%;
+  padding-left: 6%;
+}
+
+.BarraProgreso {
+    margin-left: 2%;
+    height: 5px;
+    padding-left: 0%;
+    width: 322px;
+}
+
+.MisCursosUnidades {
+    color: #989898;
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    padding-left: 3%;
+    margin-top: 1%;
+    margin-bottom: 8%;
+}
+
+.BotonContinuar {
+    color: #fff;
+    background-color: #0F1EAF;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 10px;
+    padding: 3%;
+    margin-top: 40%;
+    padding-left: 120px;
+    padding-right: 120px;
+    margin-left: 0%;
+    text-decoration: none;
+}
+
+.BotonContinuar:hover {
+  background-color: #fff;
+  color: #0F1EAF;
+  border: 1px solid #0F1EAF;
+}
+
+
+
+
+ /* COMIENZA PAG DE PONENCIAS */
+.PonenciasMainContainer {
+  display: flex;
+  margin-left: 10px;
+  margin-right: 10px;
+  justify-content: center;
+}
+
+
+.IndividualCardPonencias {
+    background-color: #FAFAFA;
+    height: 430px;
+    width: 400px;
+    border-radius: 20px;
+    padding: 3%;
+    padding-right: 6%;
+    box-shadow: 0 0 12px 2px rgba(0, 0, 0, 0.15);
+    position: relative;
+    margin: 1%;
+}
+
+
+.DivHeadPonencias {
+  display: flex;
+}
+
+
+.FechaPonencias {
+width: 75px;
+    position: absolute;
+    color: #FFFFFF;
+    background-color: #FD6420;
+    z-index: 10;
+    padding: 6px;
+    border-radius: 10px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    margin-top: 0%;
+    margin-left: 66%;
+}
+
+
+.PonenciasFoto {
+  height: 127px;
+  width: 115px;
+  border-radius: 20px;
+}
+
+
+.PonenteNombre {
+  color: #676767;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  padding-left: 4%;
+}
+
+.PonenteTitulo {
+  color: #676767;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-size: 11px;
+  margin-top: 2%;
+  margin-bottom: 1%;
+}
+
+.PonenteTags {
+  color: #FD6420;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 10px;
+  margin-top: 1%;
+}
+
+
+.ExposicionTitulo {
+  color: #0F1EAF;
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-size: 24px;
+  margin-top: 20px;
+  margin-bottom: 3%;
+}
+
+
+.DescripcionPonencias {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  min-height: 60px;
+  margin-top: 10px;
+}
+
+
+.PonenciaHoraYLugar {
+  display: flex;
+  margin-top: 7%;
+  gap: 100px;
+  padding-left: 40px;
+  margin-bottom: 10%;
+}
+
+
+.BotonPonenciasInscribir {
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  border: 1px solid #000000;
+  text-align: center;
+  border-radius: 10px;
+  padding: 3%;
+  padding-left: 165px;
+  padding-right: 165px;
+  margin-top: 40%;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.BotonPonenciasInscribir:hover {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+.PonenciasUbTime{
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.PonenciaHora{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    z-index: 16;
+    margin-top: .5%;
+    margin-left: -4%;
+}
+
+.PonenciaUbicacion{
+    position: absolute;
+    width: 11px;
+    height: 16px;
+    z-index: 16;
+    margin-left: 36%;
+    margin-top: 0.4%;
+}
+
+.PonenciasMainLastContainer{
+  display: flex;
+  margin-left: 10px;
+  margin-right: 10px;
+  justify-content: center;
+  margin-bottom: 7%;
+
+}
+
+
+
+ /* COMIENZA PAG DE REGISTRO */
+.WholePageForm{
+    background-color: #0F1EAF;
+}
+.FormDisplay {
+    display: flex;
+}
+
+.TituloRegistro{
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-size: 70px;
+    color: #FAFAFA;
+
+    margin-top: 4%;
+    margin-bottom: 0%;
+    text-align: center;
+}
+
+.RegistroIndicaciones{
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 2opx;
+    color: #FAFAFA;
+
+    margin-top: 0%;
+    text-align: center;
+}
+
+
+.MainContainerForm{
+margin: 4% 25% 0% 25%;
+}
+
+.InfoSolicitadaForm{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+
+    font-size: 20px;
+    color: #FAFAFA;
+}
+
+.NombreInputBox{
+    background-color: #0F1EAF;
+    border: 1px solid #FAFAFA;    
+    border-radius: 9999px;
+    height: 40px;
+    width: 700px;
+    justify-content: center;
+    margin-top: 1%;
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px; 
+    color: #ffffff; 
+
+   padding-left: 1%;
+   margin-bottom: 4%;
+  
+}
+.NombreInputBox::placeholder{
+    color: #fafafa3d;
+    padding-left: 2%;
+
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+
+    font-size: 18px;
+}
+
+.EmailInputBox{
+    background-color: #0F1EAF;
+    border: 1px solid #FAFAFA;
+    border-radius: 9999px;
+    height: 40px;
+    width: 700px;
+    justify-content: center;
+    margin-top: 1%;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    color: #ffffff;
+    padding-left: 1%;
+    margin-bottom: 4%;
+
+}
+
+.EmailInputBox::placeholder{
+    color: #fafafa3d;
+    padding-left: 2%;
+
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+
+    font-size: 18px;
+}
+
+.PhoneInputBox{
+    background-color: #0F1EAF;
+    border: 1px solid #FAFAFA;
+    border-radius: 9999px;
+    height: 40px;
+    width: 320px;
+    justify-content: center;
+    margin-top: 1%;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    color: #ffffff;
+    padding-left: 5%;
+    MARGIN-RIGHT: -4%;
+    MARGIN-LEFT: 0%;
+}
+
+.PhoneInputBox::placeholder{
+    color: #fafafa3d;
+    padding-left: 2%;
+
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+
+    font-size: 18px;
+    margin-bottom: 4%;
+}
+
+.IdInputBox{
+    background-color: #0F1EAF;
+    border: 1px solid #FAFAFA;
+    border-radius: 9999px;
+    height: 40px;
+    width: 310px;
+    justify-content: center;
+    margin-top: 1%;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    color: #ffffff;
+    padding-left: -5%;
+    margin-bottom: 4%;
+}
+
+.IdInputBox::placeholder{
+    color: #fafafa3d;
+    padding-left: 2%;
+
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+
+    font-size: 18px;
+    margin-bottom: 4%;
+}
+
+.SelectCarrera {
+    width: 450px;
+    padding: 10px 15px;
+    border: 2px solid #ffffff;
+    border-radius: 25px;
+    background-color: transparent;
+    color: #fafafa3d;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-top: 3%;
+    margin-left: -1%;
+}
+
+/* Cuando el usuario selecciona una opción válida */
+.SelectCarrera:valid {
+  color: #ffffff; 
+}
+
+/* Opciones internas (menú desplegable) */
+.SelectCarrera option {
+  background-color: #0F1EAF; 
+  color: #ffffff; 
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+}
+
+/* Placeholder (la opción deshabilitada) */
+.SelectCarrera option[disabled] {
+  color: #fafafa3d;
+}
+
+
+.SelectSemestre{
+  width: 381px;
+    padding: 10px 15px;
+    border: 2px solid #ffffff;
+    border-radius: 25px;
+    background-color: transparent;
+    color: #fafafa3d;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-top: 5%;
+    margin-left: -12%;
+    margin-right: 10px;
+}
+
+/* Cuando el usuario selecciona una opción válida */
+.SelectSemestre:valid {
+  color: #ffffff; 
+}
+
+/* Opciones internas (menú desplegable) */
+.SelectSemestre option {
+  background-color: #0F1EAF; 
+  color: #ffffff; 
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+}
+
+/* Placeholder (la opción deshabilitada) */
+.SelectSemestre option[disabled] {
+  color: #fafafa3d;
+}
+.AjusteInput{
+    margin-left: 5%;
+}
+
+.BotonCancelar{
+ display: inline-block;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 16px;
+    color: #f1f1f1;
+    border: 1px solid #e4e4e4;
+    text-align: center;
+    border-radius: 30px;
+    padding: 6%;
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-top: 70px;
+    text-decoration: none;
+    transition: all 0.3s  ease;
+}
+
+.BotonCancelar:hover {
+  background-color: #e3e3e3;         
+  color:#0F1EAF ;                    
+}
+
+
+
+.BotonRegistrar{
+ display: inline-block;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 16px;
+    color: #0F1EAF;
+    background-color: #e3e3e3;
+    border: 1px solid #e4e4e4;
+    text-align: center;
+    border-radius: 30px;
+    padding: 5%;
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-left: 50px;
+    margin-top: 70px;
+    text-decoration: none;
+    transition: all 0.3s  ease;
+}
+
+.BotonRegistrar:hover {
+  background-color: #0F1EAF;         
+  color:#e3e3e3 ;                    
+}

@@ -1,0 +1,185 @@
+body {
+    font-family: "Kumbh Sans", sans-serif;
+    background-color: #FDFFF5;
+    color: #1a1a1a;
+}
+
+/* --- CABECERA --- */
+header {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 40px;
+    width: 1200px;
+    margin-left: auto; 
+    margin-right: auto;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "YOPQ" 300;
+    border-bottom: 2px solid #D1D1D1;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    font-size: 17pt;
+    text-decoration: none;
+    color: #000000;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 45px;
+}
+
+header nav a {
+    color: #000000;
+    text-decoration: none;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "YOPQ" 300;
+    border: solid transparent 2pt;
+    border-radius: 20px;
+    padding: 25px 60px;
+}
+
+header nav a:hover {
+    color: #F9BC60;
+    text-decoration: none;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "YOPQ" 300;
+    border: #F9BC60 solid 2pt;
+    border-radius: 20px;
+    padding: 25px 60px;
+}
+
+.search {
+    background-color: #F9BC60;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+/* --- TÍTULO DE LA PÁGINA --- */
+.titulo-seccion {
+    display: flex;
+    align-items: center;
+    gap: 170px;
+    padding: 60px 40px;
+    width: 678px;
+    margin-left: 300px;
+    margin-bottom: 210px;
+    margin-top: 40px;
+}
+
+.circulo-grande {
+    margin-left: -350px;
+}
+
+.texto-titulo h3 {
+    color: #F0A09A;
+    margin-bottom: -15px;
+    font-size: 16pt;
+}
+
+.texto-titulo h2 {
+    font-size: 34pt;
+    margin-bottom: 10px;
+    font-family: "Lilita One", sans-serif;
+}
+
+/* --- LISTA DE CURSOS --- */
+.lista-cursos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    gap: 140px 35px;
+    padding: 0 40px 60px 40px;
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2%;
+}
+
+.curso-tarjeta {
+    background-color: #3C6A6A;
+    padding: 20px;
+    width: 324px; 
+    border-radius: 30px;
+    position: relative;
+    padding-top: 140px; 
+    padding-bottom: 60px;
+    min-height: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.curso-tarjeta:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.curso-imagen {
+    position: absolute;
+    top: -50px; 
+    left: 50%;
+    transform: translateX(-50%); 
+    height: 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.curso-tarjeta h3 {
+    color: #F0A09A;
+    margin-bottom: 5px;
+}
+
+.curso-tarjeta h4 {
+    font-size: 1.3em;
+    color: #FDFFF5;
+    font-size: 19pt;
+    margin-top: 0px;
+}
+
+.curso-tarjeta p {
+    margin-bottom: 26px;
+    color: #FDFFF5;
+    font-size: 14pt;
+    margin-top: -20px;
+}
+
+.boton-tarjeta {
+    display: block;
+    background-color: #FFD392;
+    color: #121212;
+    text-decoration: none;
+    text-align: center;
+    align-content: center;
+    border-radius: 50px;
+    border: #FDFFF5 solid 2pt;
+    width: 146px;
+    height: 50px;
+    margin-left: 90px;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.boton-tarjeta:hover {
+    transform: translateY(-2px); 
+    background-color: #f7d195;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
+}

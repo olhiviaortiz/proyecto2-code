@@ -1,0 +1,408 @@
+*{
+    font-family: "Urbanist", sans-serif;
+    scroll-behavior: smooth;
+}
+
+.icon{
+    font-size: 20px;
+}
+
+h1{
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 64px;
+    margin-top: 0%;
+    line-height: 65px;
+    color: #ffffff;
+}
+
+h2{
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 20px;
+    line-height: 22px;
+    margin-top: 0%;
+    margin-bottom: 10px;
+}
+
+h3{
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 16px;
+    line-height: 27px;
+    margin-top: 0%;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+h4{
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 10px;
+    line-height: 12px;
+    margin-top: 0%;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+p{
+    margin-top: 0%;
+    margin-bottom: 5px;
+    font-size: 15px;
+    color: #ffffff;
+}
+
+                    /* MENU */
+a{
+    text-decoration: none;
+    size: 20px;
+    color: #ffffff;
+}
+
+.logo-top{
+    width: 130px;
+    padding-right: 200px;
+    padding-left: 100px;
+}
+
+.estilo-barra{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    gap: 30px;
+    width: 100%;
+    height: 90px;
+}
+
+.menu{
+    position: fixed;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 200px;
+    z-index: 9999;
+}
+
+#divide{
+    height: 30px;
+    width: 2px;
+    background-color: #F2E6EE;
+}
+
+.elements{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu-element{
+    color: #F2E6EE;
+    font-weight: 900;
+}
+
+                    /* LANDING PAGE */
+
+.landing-page{
+    flex: 1;
+    gap: 18px;
+    display: flex;
+    padding-left: 110px; padding-right: 110px;
+    padding-top: 140px; padding-bottom: 50px;
+      background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), /* overlay negro semitransparente */
+    url("Images/interior-design-vs-interior-decorating-1976740-hero-07-cdbc06dded6a4174a2e0ff81966c678c.jpg"); /* imagen de fondo */
+  background-size: cover;
+  background-position: center;
+
+}
+
+.texto-inicio{
+    width: fit-content;
+}
+
+.presentación{
+    flex: 1; 
+    align-content: end;
+    padding: 30px;
+    padding-top: 243px;
+    width: 675px;
+    height: fit-content;
+    gap: 40px;
+    color: #ffffff;
+}
+.presentación{
+    flex: 1;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 30px;
+}
+
+.cards-lp{
+  flex: 1;
+  height: 525px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;  
+}
+
+.card-image1{
+  width: 100%;
+  height: 140px;
+  object-fit: cover;  
+  border-radius: 15px 15px 15px 15px;
+  margin-bottom: 1rem;
+
+}
+
+.cards-horizontal{
+    margin: 0;
+    flex: 1 1 35%;       
+    padding: 15px;
+    width: 261px;
+    height: auto;
+    color: #ffffff;
+    
+}
+.cards-horizontal{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 30px;
+    transition: all 0.4s ease;
+}
+
+.cards-horizontal1{
+    justify-content: baseline;
+    align-content: end;
+    margin: 0;
+    flex: 1 1 35%;       
+    padding: 15px;
+    width: 261px;
+    height: auto;
+    color: #ffffff;
+    transition: all 0.4s ease;
+}
+
+.cards-horizontal1{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 30px;
+}
+.cards-horizontal:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 20px 5px rgba(255, 255, 255, 16);
+}
+.cards-horizontal1:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 20px 5px rgba(255, 255, 255, 16);
+}
+
+                    /* CURSOS */
+
+.recordatorio{
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+    background-color: #EECE7B;
+}
+.recordatorio h3{
+        color: #CB6B2E;
+}
+.cursos{
+    padding-left: 300px; padding-right: 300px;
+    padding-top: 50px; padding-bottom: 50px;
+      background: 
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), 
+    url("Images/uaa.jpg"); 
+  background-size: cover;
+  background-position: center;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+.cabeza{
+    justify-items: center;
+    padding-bottom: 20px;
+}
+ 
+.cabeza h1{
+    line-height: 0%;
+}
+
+
+.sección-cards{
+    align-items: center;
+    flex: 1;
+    gap: 18px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cards-cd{
+  flex: 1;
+  height: 525px;
+  gap: 18px;  
+}
+
+.cards-cursos{
+    margin: 0;
+    flex: 1 1 25%;       
+    padding: 15px;
+    width: 261px;
+    height: 250px;
+    color: #ffffff;
+}
+.cards-cursos{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 30px 30px 0 30px;
+    transition: all 0.4s ease;
+}
+
+.cards-cursos:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 20px 5px rgba(255, 255, 255, 16);
+
+}
+
+.tipos{
+    display: flex;
+    gap: 3px;
+}
+
+.tipos p{
+    font-size: 12px;
+    font-weight: 700;
+    background-color: #414141;
+    width: fit-content;
+    border-radius: 5px;
+    padding-top: 3px; padding-bottom: 3px;
+    padding-left: 5px; padding-right: 5px;
+}
+
+
+                    /* PONENCIAS */
+
+.ponencias{
+    padding-left: 300px; padding-right: 300px;
+    padding-top: 50px; padding-bottom: 50px;
+      background: 
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), 
+    url("Images/ponencia.jpg"); 
+  background-size: cover;
+  background-position: center;
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+.tipos{
+    display: flex;
+    gap: 3px;
+}
+
+.tipos p{
+    font-size: 12px;
+    font-weight: 700;
+    background-color: #414141;
+    width: fit-content;
+    border-radius: 5px;
+    padding-top: 3px; padding-bottom: 3px;
+    padding-left: 5px; padding-right: 5px;
+}
+
+.tipos p[type="dg"] {
+  background-color: #C8D182;
+  color: #5A1132;
+}
+.tipos p[type="di"] {
+  background-color: #6578B4;
+  color: #ABC0ED;
+}
+.tipos p[type="dm"] {
+  background-color: #D16F86;
+  color: #FFCD97;
+}
+
+.tipos p[type="crdc"] {
+  background-color: #000000;
+  color: #ffffff;
+}
+.tipos p[type="crdp"] {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+                    /* REGISTRO */
+
+.registro{
+    padding-left: 300px; padding-right: 300px;
+    padding-top: 50px; padding-bottom: 50px;
+    background-color: #414141;
+    background-size: cover;
+    background-position: center;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+}
+
+.elemento-registro{
+    display: grid;
+}
+
+
+label{
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 16px;
+    line-height: 17px;
+    margin-top: 0%;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+input{
+    height: 35px;
+    width: 488px;
+    padding-left: 10px; padding-right: 10px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 10px;
+}
+
+.btn-glow{
+    height: 40px;
+    width: 288px;
+    background: linear-gradient(135deg, rgb(158, 158, 158), rgb(123, 123, 123));
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 30px;
+    transition: all 0.4s ease;
+    
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 16px;
+    line-height: 17px;
+    margin-top: 0%;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.btn-glow:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 20px 5px rgba(255, 255, 255, 16);
+}

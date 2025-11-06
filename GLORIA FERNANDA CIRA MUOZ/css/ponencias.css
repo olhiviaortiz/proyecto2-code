@@ -1,0 +1,263 @@
+.col{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+a:active, a{
+    text-decoration: none;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 13pt;
+}
+
+.estilo-barra{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #DE0962;
+    height: 68px;
+}
+
+.estilo-barra > div:first-child {
+    position: absolute;
+    left: 40px;
+    font-size: 40px;
+    color: white;
+    font-weight: 700;
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    left: 40px;
+    gap: 10px;
+}
+
+.logo-interdiseño {
+    background-image: url(../imagenes/logo-interdiseño.png);
+    width: 40px;
+    height: 50px;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.button-size{
+    padding: 8px 35px;
+    background-color: #B9D440;
+    border-radius: 0px;
+    margin: 0 6px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-hover:hover{
+    border: 1px solid;
+    border-color: white;
+}
+
+.sombras{
+    box-shadow: 7px 7px 7px #797575;
+}
+
+.titulos{
+    font-family: "Judson", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 53px;
+    color: white;
+}
+
+.background-image{
+    background-image: url(../imagenes/imagen-ponencias-portada.jpg);
+    background-repeat: no-repeat;
+    background-size: 2231px;
+    height: 573px;
+    position: relative;
+    margin-bottom: 55px;
+}
+
+.cards{
+    background-color: #f5efef;
+    border-radius: 8px;
+    width: 280px;
+    height: 380px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+    margin: 20px;
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+.cards:hover {
+    transform: scale(1.08);
+}
+
+.categoria{
+    background-color: #B9D440;
+    width: 252px;
+    height: 31px;
+    padding-left: 10%;
+    padding-top: 3%;
+    top: 176px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 20px;
+    color: white;
+    position: absolute;
+}
+
+.nuevo{
+    background-color: yellow;
+    width: 70px;
+    height: 25px;
+    border-radius: 26px;
+    text-align: center;
+    left: 198px;
+    top: 10px;
+    padding-top: 7px;
+    position: relative;
+}
+
+.text-cards{ 
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 13px;
+    color: #000000;
+    position: relative;
+    top: 65px;
+    left: 38px;
+    text-align: center;
+    width: 204px;
+    height: 79px;
+}
+
+.more{
+    padding: 1%;
+    background-color: #DE0962;
+    height: 25px;
+    width: 112px;
+    text-align: center;
+    position: relative;
+    bottom: -48px;
+    left: 81px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    color: white;
+    padding-top: 2%;
+    border-radius: 14px;
+}
+
+.more:hover {
+    opacity: 0.85;
+}
+
+.subtitulos{
+    color: rgb(0, 0, 0);
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 20pt;
+    margin-left: 330px;
+    margin-bottom: 30px;
+}
+
+.cards-img-metaverso{
+    background-image: url(../imagenes/imagen-ponencia-metaverso.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 190px;
+    width: 280px;
+    position: relative;
+    border-radius: 9px;
+}
+
+.cards-img-robot{
+    background-image: url(../imagenes/imagen-ponencia-robots.jpg);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    height: 190px;
+    width: 280px;
+    position: relative;
+    border-radius: 9px;
+}
+
+.cards-img-storyboard{
+    background-image: url(../imagenes/imagen-ponencia-storyboard.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 190px;
+    width: 280px;
+    position: relative;
+    border-radius: 9px;
+}
+
+.cards-img-manos{
+    background-image: url(../imagenes/imagen-ponencia-manos.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 190px;
+    width: 280px;
+    position: relative;
+    border-radius: 9px;
+}
+
+.cards-img-publicidad{
+    background-image: url(../imagenes/imagen-ponencia-publicidad.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 190px;
+    width: 280px;
+    position: relative;
+    border-radius: 9px;
+}
+
+.cards-img-identidad{
+    background-image: url(../imagenes/imagen-ponencia-identidad.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 190px;
+    width: 280px;
+    position: relative;
+    border-radius: 9px;
+}
+
+.cards-img-historia{
+    background-image: url(../imagenes/imagen-ponencia-historia.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 190px;
+    width: 280px;
+    position: relative;
+    border-radius: 9px;
+}
+
+.cards-img-ia{
+    background-image: url(../imagenes/imagen-ponencia-ia.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 190px;
+    width: 280px;
+    position: relative;
+    border-radius: 9px;
+}

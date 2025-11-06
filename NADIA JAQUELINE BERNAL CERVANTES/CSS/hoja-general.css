@@ -1,0 +1,640 @@
+body{
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  margin: 0%;
+  padding: 0%;
+}
+
+.columna{
+    display: flex;
+    justify-content: right;
+}
+
+.columna-cards{
+    display: flex;
+    justify-content: center;
+}
+
+a :active, a{
+    text-decoration: none !important;
+    color: #FFAD65;
+    padding: 8px;
+}
+
+.hover:hover{
+    background-color: #EAF2F8;
+}
+
+.estilo{
+    padding: 10px;
+    border: 3px solid transparent;
+}
+
+header{
+    display: flex;
+    background-color: #118678 ;
+    justify-content: space-between;
+    height: 60px;
+    padding: 10px;
+    padding-right: 120px;
+    padding-left: 120px;
+    align-items: center;
+}
+
+.logo-uaa img{
+    height: 50px;
+}
+
+.imagen-1{
+    display: flex;
+    position: relative;
+    height: 400px;
+    padding-top: 90px;
+    padding-left: 120px;
+}
+
+.titulo{
+    font-size: 55px;
+    color: #FF9A41;
+    display: flex;
+    position: absolute;
+    left: 674px;
+    top: 33px;
+}
+
+.textocorrido-principal{
+    font-size: 18px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 260px;
+    left: 675px;
+    right: 120px
+}
+
+.subtitulo{
+    font-size: 45px;
+    color: #FF9A41;
+    margin-left: 120px;
+}
+
+.imagen-tipografia{
+    background-image: url(./../Imagenes/tipografia.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+.fondo-card1{
+    background-color: #EAF2F8;
+    display: flex;
+    position: absolute;
+    height: 410px;
+    width: 350px;
+    left: 122px;
+    transition: all 400ms ease;
+}
+
+.fondo-card1:hover{
+    box-shadow: 5px 5px 10px rgb(128, 128, 128);
+}
+
+.titulo-card1{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    left: 24px;
+    top: 198px;
+}
+
+.texto-card1{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 215px;
+}
+
+.boton-vermas{
+    border: 1px solid;
+    color: #FF9A41;
+    display: flex;
+    position: absolute;
+    font-size: 16px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 20px;
+    padding-right: 20px;
+    top: 326px;
+    left: 199px;
+    transition: all 400ms ease;
+}
+
+.boton-vermas:hover{
+    color: #118678;
+}
+
+.imagen-3d{
+    background-image: url(./../Imagenes/impresion-3d.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+.fondo-card2{
+    background-color: #EAF2F8;
+    display: flex;
+    position: absolute;
+    height: 410px;
+    width: 350px;
+    transition: all 400ms ease;
+}
+
+.fondo-card2:hover{
+    box-shadow: 5px 5px 10px rgb(128, 128, 128);
+}
+
+.titulo-card2{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    left: 24px;
+    top: 198px;
+}
+
+.texto-card2{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 215px;
+}
+
+.imagen-braille{
+    background-image: url(./../Imagenes/braille.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+.fondo-card3{
+    background-color: #EAF2F8;
+    display: flex;
+    position: absolute;
+    height: 410px;
+    width: 350px;
+    right: 121px;
+    transition: all 400ms ease;
+}
+
+.fondo-card3:hover{
+    box-shadow: 5px 5px 10px rgb(128, 128, 128);
+}
+
+.titulo-card3{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    left: 24px;
+    top: 198px;
+}
+
+.texto-card3{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 212px;
+}
+
+/*Final de index*/
+
+/*Inicio de cards de cursos y ponencias*/
+
+.imagen-de-inicio-cursos{
+    background-image: url(./../Imagenes/inicio-cursos.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 200px;
+}
+
+.subtitulo-2{
+    font-size: 45px;
+    color: #FF9A41;
+    margin-left: 120px;
+    margin-top: 0px;
+    display: flex;
+    position: absolute;
+    top: 199px;
+}
+
+.fondo-card1c{
+    background-color: #EAF2F8;
+    display: flex;
+    position: absolute;
+    height: 410px;
+    width: 350px;
+    left: 122px;
+    top: 320px;
+    transition: all 400ms ease;
+}
+
+.fondo-card1c:hover{
+    box-shadow: 5px 5px 10px rgb(128, 128, 128);
+}
+
+.titulo-card1c{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    left: 24px;
+    top: 198px;
+}
+
+.texto-card1c{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 215px;
+}
+
+.imagen-materiales{
+    background-image: url(./../Imagenes/papel-reciclado.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;  
+}
+
+.fondo-card2c{
+    background-color: #EAF2F8;
+    display: flex;
+    position: absolute;
+    height: 410px;
+    width: 350px;
+    top: 320px;
+    transition: all 400ms ease;
+}
+
+.fondo-card2c:hover{
+    box-shadow: 5px 5px 10px rgb(128, 128, 128);
+}
+
+.titulo-card2c{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    left: 24px;
+    top: 198px;
+}
+
+.texto-card2c{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 215px;
+}
+
+.imagen-body-art{
+    background-image: url(./../Imagenes/body-art.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px; 
+}
+
+.fondo-card3c{
+    background-color: #EAF2F8;
+    display: flex;
+    position: absolute;
+    height: 410px;
+    width: 350px;
+    right: 121px;
+    top: 320px;
+    transition: all 400ms ease;
+}
+
+.fondo-card3c:hover{
+    box-shadow: 5px 5px 10px rgb(128, 128, 128);
+}
+
+.titulo-card3c{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    left: 24px;
+    top: 198px;
+}
+
+.texto-card3c{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 212px;
+}
+
+.imagen-interior-uni{
+    background-image: url(./../Imagenes/interior-universidad.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+.fondo-card4{
+    background-color: #EAF2F8;
+    display: flex;
+    position: absolute;
+    height: 410px;
+    width: 350px;
+    left: 122px;
+    top: 760px;
+    transition: all 400ms ease;
+}
+
+.fondo-card4:hover{
+    box-shadow: 5px 5px 10px rgb(128, 128, 128);
+}
+
+.titulo-card4{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    left: 24px;
+    top: 198px;
+}
+
+.texto-card4{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 215px;
+}
+
+.imagen-tejidos-en-tela{
+    background-image: url(./../Imagenes/tejidos-tela.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+.fondo-card5{
+    background-color: #EAF2F8;
+    display: flex;
+    position: absolute;
+    height: 410px;
+    width: 350px;
+    top: 760px;
+    transition: all 400ms ease;
+}
+
+.fondo-card5:hover{
+    box-shadow: 5px 5px 10px rgb(128, 128, 128);
+}
+
+.titulo-card5{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    left: 24px;
+    top: 198px;
+}
+
+.texto-card5{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 215px;
+}
+
+.fondo-card6{
+    background-color: #EAF2F8;
+    display: flex;
+    position: absolute;
+    height: 410px;
+    width: 350px;
+    right: 121px;
+    top: 760px;
+    transition: all 400ms ease;
+}
+
+.fondo-card6:hover{
+    box-shadow: 5px 5px 10px rgb(128, 128, 128);
+}
+
+.titulo-card6{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    left: 24px;
+    top: 198px;
+}
+
+.texto-card6{
+    font-size: 16px;
+    color: #118678;
+    display: flex;
+    position: absolute;
+    top: 212px;
+}
+
+/*Imagenes de inicio y de las cards de las ponencias*/
+
+.imagen-de-inicio-ponencias{
+    background-image: url(./../Imagenes/inicio-ponencias.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 200px;
+}
+
+.imagen-cultura-de-memes{
+    background-image: url(./../Imagenes/redes-sociales.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+.imagen-estereotipo-de-genero{
+    background-image: url(./../Imagenes/estereotipos-degenero.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+.imagen-personas-en-equipo{
+    background-image: url(./../Imagenes/personas-trabajando-en-equipo.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+.imagen-habilidades-blandas{
+    background-image: url(./../Imagenes/habilidades-blandas.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+.imagen-salud-mental{
+    background-image: url(./../Imagenes/salud-mental.jpg);
+    background-repeat: no-repeat;
+    height: 164px;
+    width: 300px;
+    position: absolute;
+    top: 26px;
+    left: 24px;
+}
+
+/*Estilos para el formulario*/
+
+.titular-formulario{
+    font-size: 30px;
+    color: #FF9A41;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.columna-formulario{
+    display: flex;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.texto-de-preguntas{
+    color: #FF9A41;
+}
+
+label{
+    display: flex;
+    position: relative;
+    top: 1px;
+    color: #FF9A41;
+}
+
+.grupo-opciones label{
+    display: flex;
+    position: relative;
+    color: #118678;
+    margin-bottom: 20px;
+    top: 18px;
+    margin-right: 9px;
+}
+
+.grupo-opciones input{
+    display: flex;
+    position: relative;
+    margin: 0px;
+}
+
+.columnas-horizontal{
+    display: flex;
+    gap: 5px;
+}
+
+.columna-formulario2{
+    display: flex;
+    position: relative;
+    margin-bottom: 20px;
+    gap: 15px;
+    padding-left: 405px;
+}
+
+input{
+    margin-right: 10px;
+    border: none;
+    outline: none;
+    background-color: #EAF2F8;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.preguntas{
+    padding-left: 406px;
+}
+
+.boton-enviar{
+    display: flex;
+    position: relative;
+    background-color: #FFCCA0;
+    padding: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+    color: #118678;
+    font-size: 16px;
+    left: 480px;
+    top: 80px;
+    transition: all 400ms ease;
+}
+
+.boton-enviar:hover{
+    color: #FF9A41;
+    background-color: #118678;
+}
+
+.boton-cancelar{
+    display: flex;
+    position: absolute;
+    border: 1px solid;
+    color: #118678;
+    font-size: 16px;
+    padding: 9px;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: transparent;
+    top: 43px;
+    left: 312px;
+    transition: all 400ms ease;
+}
+
+.boton-cancelar:hover{
+    color: #FF9A41;
+}
+

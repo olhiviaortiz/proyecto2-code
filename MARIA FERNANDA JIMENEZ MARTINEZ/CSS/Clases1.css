@@ -1,0 +1,248 @@
+.col-menu{
+    display: flex;
+    justify-content: left;
+    
+}
+
+.button-size{
+    padding: 2%;
+    border: 3px solid transparent;
+}
+
+/*body, div, a, p, img{
+    border: 1px solid;
+}*/
+
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+a:active,a{
+    text-decoration:none !important;
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+
+}
+
+.button-hover:hover{
+    border: 3px solid;
+    color: #fff3ef;;
+    
+}
+.Destacados{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 24px;
+    color: #1f448a;
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top:2%;
+}
+.slogan-barra{
+    text-decoration:none !important;
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    margin-top: .8%;
+    margin-left: 8%;
+    margin-right: 5%;
+    
+}
+
+.Titulos{
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 64px;
+    margin-top: .8%;
+    margin-left: 38%;
+    margin-right: 38%;
+    margin-bottom: -1%;
+}
+.Subtitulos{
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 36px;
+    margin-left: 47%;
+    margin-right: 47%; 
+    margin-top: .1%; 
+    margin-bottom: 1.2%;
+}
+.Corrido{
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px; 
+    margin-left: 37%;
+    margin-right: 37%; 
+    margin-top: -.7% !important; 
+    text-align: center;
+}
+
+/* BOTONES */
+
+.estilo-boton{
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 2rem;
+  border-radius: 30px;
+  background-color: #1f448a;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-left: 46%;
+  margin-right: 46%; 
+  
+}
+.estilo-boton:hover {
+  background-color: #979FAE;
+  transform: scale(1.05);
+}
+
+.estilo-boton:active {
+  background-color: #B4BDCE;
+  transform: scale(0.98);
+}
+
+/*CONTENEDOR DE LAS CARDS  */
+.contenedor-cards {
+  display: flex; 
+  justify-content: center; 
+  gap: 30px;
+  margin-top: 60px;
+
+}
+
+/* CADA CARD */
+.card {
+  background-color: lightgray;
+  width: 250px;
+  height: 300px;
+  border-radius: 20px;
+  position: relative; 
+  background-size: cover; 
+  background-position: center;
+  background-image: url("../IMAGENES\ /primeras-cards.jpeg"); 
+  background-size: cover;   
+  background-position: center; 
+  
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+ 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);}
+
+  
+/* ==== TEXTO DENTRO DE LA CARD ==== */
+.texto-card {
+  position: absolute; 
+  bottom: 20px;
+  left: 20px; 
+  border-color: #1f448a;
+}
+
+.texto-card {
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px; 
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+/* ==== BOTÓN DE CADA CARD ==== */
+.texto-card button {
+  background-color:#fff3e7 ;
+  border: 1px solid #fff3e7;
+  padding: 5px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #1f448a;
+}
+
+.texto-card button:hover {
+  background-color: #C1D82E;
+  color: white;
+}
+
+
+.fondo-registro{
+  background-image:url("../IMAGENES\ /Fondos.png"); 
+  background-size: cover; 
+  background-position: center; 
+  height: 110vh;
+}
+.REGISTRO{
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 40px;
+  color: #1f448a;
+  margin-left: 40%;
+  margin-right: 40%;
+  margin-top: .5%;
+  text-align: center;
+}
+
+.form{
+    color: #EDE0D8;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px; 
+    margin-left: 37%;
+    margin-right: 37%; 
+    margin-top: 6%; 
+    text-align: center;
+  
+}
+/*  BOTÓN ENVIAR */
+.enviar {
+  background-color: #1f448a;
+  color: #EDE0D8;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/*  BOTÓN CANCELAR */
+.cancelar {
+  background-color: transparent;
+  border: 1px solid #1f448a;
+  border-radius: 18px;
+  padding: 8px 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  margin-top: 6%;
+  color: #1f448a;
+}
+
+/* ==== EFECTOS AL PASAR EL MOUSE ==== */
+.enviar:hover {
+  background-color:#979FAE;
+  transform: scale(1.05);
+}
+
+.cancelar:hover {
+  background-color:#1f448a;
+  color: #979FAE;
+  transform: scale(1.05);
+}

@@ -1,0 +1,266 @@
+.principal_1{
+    position: relative;
+    z-index: 30;
+    height: 135px;
+    width: 100%;
+    background-color: #28361B;
+    padding-top: 0%;
+    margin: 0%;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5)
+}
+body{
+    margin: 0%;}
+
+.l-color{
+    color: #EF7CAA;}
+a{
+    text-decoration: none;}
+.p1{
+    font-family: poppins;
+    font-size: 12pt;
+    color: #28361B;}
+.p-cards{
+    color: #FFF7E4;
+    font-family: poppins;
+    font-size: 13pt;
+    font-weight: 600;
+    margin: 0%;}
+.p-cards2{
+    color: #FFF7E4;
+    font-family: poppins;
+    font-size: 9pt;
+    font-weight: 300;
+    margin: 0%;}
+
+H1{
+    color: #86BC28;
+    text-align: center;
+    margin: 0%;
+    font-family: "Lexend Mega", sans-serif;
+    font-size: 60pt;
+    font-optical-sizing: auto;
+    font-weight:400;
+    font-style: normal;
+    padding-top: 18px;}
+h3{
+    font-family: "Lexend Mega", sans-serif;
+    font-size: 30pt;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    color: #28361B;
+    text-align: left;
+    margin: 0%;}
+.h3-mini-banner{
+    font-family: "Lexend Mega", sans-serif;
+    font-size: 30pt;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    color: #EF7CAA;
+    text-align:center;
+    margin: 0%;}
+
+.inter-d{
+    font-family: "Lexend Mega", sans-serif;
+    font-size: 20pt;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal; 
+    color: #FFF7E4;
+    width: 270px;
+    position: relative;
+    top: 30px;
+    cursor: pointer;
+}
+
+/*BOTONES DE MENÚ*/
+
+.menu_1{
+     height: 70px;
+    width: 100%;
+    background-color: #28361B transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;}
+
+.button_menu{
+    height:33px;
+    width: 165px;
+    border:2px solid #86BC28;
+    background-color: #86BC28;
+    font-family: poppins;
+    font-size: 16pt;
+    color: #28361B;
+    border-radius: 10px;
+    text-align: center;
+    margin-inline: 10px;
+    margin-top: 7px;
+    transition: all 0.3s ease-in-out;}
+
+.button_2{
+    height:33px;
+    width: 230px;
+    border:2px solid #28361B;
+    font-family: poppins;
+    font-size: 16pt;
+    color: #28361B;
+    border-radius: 10px;
+    text-align: center;
+    margin-inline: 10px;
+    margin-top: 7px;
+    transition: all 0.3s ease-in-out;}
+
+.button_menu:hover{
+    height:33px;
+    width: 165px;
+    background-color: #FFF7E4;
+    border:2px solid #FFF7E4;
+    font-family: poppins;
+    font-size: 16pt;
+    color: #28361B;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 7px;
+    transform: scale(1.05)
+     }
+.button_2:hover{
+    height:33px;
+    width: 230px;
+    border:2px solid #86BC28;
+    background-color: #86BC28;
+    font-family: poppins;
+    font-size: 16pt;
+    color: #28361B;
+    border-radius: 10px;
+    text-align: center;
+    margin-inline: 10px;
+    margin-top: 7px;
+    transform: scale(1.05);}
+
+.banner1{
+    background-image: url(./../imagenes/Principal/banner-2.jpeg);
+    height: 219px;
+    width: 100%;
+background-position-y: 80%;}
+
+.banner2{
+    display: flex;
+    position:relative;
+    background-color: #FFF7E4;
+    height: 250px;
+    width: 100%;
+    font-family: poppins;
+    font-size: medium;
+    text-align: left;
+    padding-top: 38px;
+    padding-left: 60px;
+    padding-right: 60px;
+    box-sizing: border-box;}
+
+.banner2-1{
+    height: 225px;
+    width: 55%;}
+
+.mini-banner{
+    background-color: #FFF7E4;
+    height: 65px;
+    width:100%;
+    box-sizing: border-box;
+    justify-content: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;}
+
+.banner3{
+    position: relative;
+    display: flex;
+    background-color: #FFF7E4;
+    height: 310px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;}
+
+.banner3-1{
+    position: relative;
+    background-color: #19a9ca;
+    height: 357px;
+    width: 39%;
+    align-items: center;
+    justify-content: center;
+    margin-inline: 12px;
+    box-sizing: border-box;}
+
+.body-card1{
+    position: relative;
+    border-radius: 25px;
+    border: 2px #28361B solid;
+    height: 313px;
+    width: 250px;
+    margin-inline: 12px;
+    box-sizing: border-box;
+    transition: transform 0.1s ease-in; }
+
+.body-card1:hover{
+    transform: scale(1.05);
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);}
+
+.card-serigrafia{
+    background-image: url(./../imagenes/cursos/serigrafia_1.jpg);
+    height: 64%;
+    width: 100%;
+    border-radius: 25px;
+background-size: cover;}
+
+.card-ceramica{
+    background-image: url(./../imagenes/cursos/ceramica_2.jpg);
+    height: 100%;
+    width: 100%;
+    border-radius: 25px;
+    background-size: cover;
+    background-position-y: 410%;}
+
+.card-figurines{
+    background-image: url(./../imagenes/cursos/figurines_1.jpg);
+    height: 100%;
+    width: 100%;
+    border-radius: 25px;
+    background-size: cover;}
+
+.info-card{
+    background-color: #28361B;
+    text-align: left;
+    height: 150px;
+    width: 100%;
+    position: absolute;
+    top: 52%;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    box-sizing: border-box;
+    padding: 15px;
+}
+
+.body-card-larga{
+     background-color: #86BC28;
+    border-radius: 25px;
+    border: 2px #28361B solid;
+    height: 145px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.nota-rosa{
+    position: absolute;
+    background-color: #EF7CAA;
+    border-radius: 25px;
+    width: 80px;
+    height: 25px;
+    color:#28361B;
+    font-family: poppins;
+    font-size: 12pt;
+    font-weight: 700;
+    text-align: center;
+    top: 125px;
+    left: 8px;
+
+}
+

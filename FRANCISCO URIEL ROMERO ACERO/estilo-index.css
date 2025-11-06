@@ -1,0 +1,269 @@
+body {
+    font-family: "Kumbh Sans", sans-serif;
+    background-color: #FDFFF5;
+    color: #1a1a1a;
+}
+
+/* --- MENU --- */
+header {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 40px;
+    width: 1200px;
+    margin-left: auto; 
+    margin-right: auto;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "YOPQ" 300;
+    border-bottom: 2px solid #D1D1D1;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    font-size: 17pt;
+
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 45px;
+}
+
+header nav a {
+    color: #000000;
+    text-decoration: none;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "YOPQ" 300;
+    border: solid transparent 2pt;
+    border-radius: 20px;
+    padding: 25px 60px;
+
+    transition: opacity 0.3s;
+}
+
+header nav a:hover {
+    color: #F9BC60;
+    text-decoration: none;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "YOPQ" 300;
+    border: #F9BC60 solid 2pt;
+    border-radius: 20px;
+    padding: 25px 60px;
+}
+
+.search {
+    background-color: #F9BC60;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+
+/* --- INTER DISEÑO 2026 --- */
+.tabladecorte {
+    background-color: #004643;
+    padding: 50px 69px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative; 
+    width: 1200px;
+    margin-left: 3%;
+    margin-right: auto;
+    height: 450px; 
+    border-radius: 52px;
+    margin-top: 50px;
+    background-image: 
+        linear-gradient(0deg, transparent 24%, rgba(255, 255, 255, 0.346) 25%, rgba(55, 255, 255, 0.346) 26%, transparent 27%, transparent 74%, rgba(55, 255, 255, 0.346) 75%, rgba(55, 255, 255, 0.346) 76%, transparent 77%, transparent), 
+        linear-gradient(90deg, transparent 24%, rgba(55, 255, 255, 0.346) 25%, rgba(55, 255, 255, 0.346) 26%, transparent 27%, transparent 74%, rgba(55, 255, 255, 0.346) 75%, rgba(55, 255, 255, 0.346) 76%, transparent 77%, transparent);
+    background-size: 20px 20px;
+}
+
+.tabladecorte-texto {
+    width: 40%;
+    position: relative;
+    z-index: 2; 
+    color: #FDFFF5;
+    margin-bottom: 50px;
+    right: -88px;
+
+}
+
+.tabladecorte-texto h1 {
+    font-size: 3.5em;
+    margin-bottom: 5px;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 45pt;
+}
+
+.resalt-oi {
+    font-family: "Oi", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 45pt;
+    margin-top: -40px;
+    margin-bottom: -35px;
+}
+
+.fecha {
+    font-weight: 700;
+    color: #F0A09A;
+    font-size: 16pt;
+    margin-bottom: 35px;
+}
+
+.tabladecorte-imagen {
+    position: absolute; 
+    right: -58px;
+    top: -31px;
+    bottom: 0;
+    width: 835px;
+}
+
+.tabladecorte-imagen img {
+    width: 100%;
+}
+
+/* --- BIENVENIDA --- */
+.bienvenida {
+    display: flex;
+    align-items: center;
+    gap: 160px;
+    padding: 60px 40px;
+    width: 1200px;
+    margin-left: 11%;
+    margin-right: auto;
+    margin-top: 175px;
+    margin-bottom: 145px;
+    margin-right: -44px;
+}
+
+.circulo {
+    margin-left: -210px;
+}
+
+.texto-bienvenida-h2 {
+    font-size: 24pt;
+}
+
+.texto-bienvenida {
+    font-size: 19pt;
+    width: 48%;
+}
+
+/* --- TARJETAS DE CURSOS --- */
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 0 40px 60px 40px;
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2%;
+}
+
+.tarjeta {
+    background-color: #3C6A6A;
+    padding: 20px;
+    width: 324px; 
+    border-radius: 30px;
+    position: relative;
+    padding-top: 140px; 
+    padding-bottom: 60px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.sticker {
+    position: absolute;
+    top: -50px; 
+    left: 50%;
+    transform: translateX(-50%); 
+    height: 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjeta h3 {
+    color: #F0A09A;
+}
+
+.tarjeta h4 {
+    font-size: 1.3em;
+    color: #FDFFF5;
+    font-size: 19pt;
+    margin-top: -16px;
+}
+
+.tarjeta p {
+    margin-bottom: 26px;
+    color: #FDFFF5;
+    font-size: 14pt;
+    margin-top: -20px;
+}
+
+.boton-tarjeta {
+    display: block;
+    background-color: #FFD392;
+    color: #121212;
+    text-decoration: none;
+    text-align: center;
+    align-content: center;
+    border-radius: 50px;
+    border: #FDFFF5 solid 2pt;
+    width: 146px;
+    height: 50px;
+    margin-left: 90px;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.boton-tarjeta:hover {
+    transform: translateY(-2px); 
+    background-color: #f7d195;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
+}
+
+.boton-mas {
+    display: block;
+    padding: 16px 4px;
+    background-color:#F9BC60;
+    color: #121212;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 50px;
+    width: 35%;
+    margin-top: 50px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.boton-mas:hover {
+    background-color: #f7d195;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}

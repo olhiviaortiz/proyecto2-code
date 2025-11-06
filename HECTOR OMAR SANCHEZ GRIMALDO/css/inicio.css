@@ -1,0 +1,1623 @@
+
+body {
+    font-family: "Cabin", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: black;
+
+    margin: 0%;
+    margin-right: 0px;
+    padding: 0%;
+}
+
+/* MENU*/
+
+.barra-menu {
+    background-color: rgba(0, 0, 0, 0.9);
+    box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.5);
+    
+}
+
+.col {
+    display: flex;
+    justify-content: center;
+}
+
+.colpadding {
+padding: 2%;    
+border: 3px solid transparent;
+}
+
+a:active, a {
+    text-decoration: none !important ;
+    color: rgb(255, 255, 255);
+}
+
+.boton-menu-hover:hover {
+    background-color: #4d6390;
+    color: white;
+    scale: 1.1;
+    transition: 0.5s ease-in;
+
+}
+
+.logo-uaa {
+    background-image: url(./imagenes/UAA-LOGO.png);
+    background-repeat: no-repeat;
+    background-size: 105px;
+
+    height: 50px;
+    width: 105px;
+
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+/* Fondo*/
+
+
+.fondo-inicio {
+    background-image: url(./imagenes/fondo-inicio.jpg);
+    background-repeat: no-repeat;
+    background-size: 1480px;
+    height: 955px;
+    width: 1480px;
+    margin-right: -10px;
+    
+    position: relative;
+}
+
+.fondo-transp {
+    background-color: rgba(0, 0, 0, 0.6);
+    background-repeat: no-repeat;
+    background-size: 1480px;
+    height: 1000px;
+    width: 1480px;
+    margin-right: -10px;
+    margin-top: 80px;
+    display: flex;
+    position: absolute;
+}
+
+.transparencia-fondo {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+    .text-interdiseño-titulo1 {
+
+        font-family: "Cabin", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 700;
+        font-style: normal;
+        padding-left: 40px;
+        padding-top: 20px;
+        font-size: 75px;
+        color: #fff;
+
+
+      position: absolute;
+      display: flex;
+      top: 300px;
+      right: 440px;
+      left: 150px;
+        
+    }
+
+    .text-interdiseño-titulo2 {
+
+        font-family: "Cabin", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 700;
+        font-style: normal;
+        padding-left: 40px;
+        padding-top: 20px;
+        font-size: 110px;
+        color: #fff;
+
+
+      position: absolute;
+      display: flex;
+      top: 320px;
+      right: 440px;
+      left: 150px;
+        
+    }
+
+    .text-interdiseño-info {
+        padding-left: 40px;
+        padding-top: 20px;
+        font-size: 18px;
+        color: #fff;
+
+      position: absolute;
+      display: flex;
+      top: 550px;
+      right: 440px;
+      left: 150px;
+        
+    }
+
+.fondo-negro{
+background-color: black;
+    background-repeat: no-repeat;
+    background-size: 1480px;
+    height: 1000px;
+    width: 1480px;
+    margin-right: -10px;
+
+    display: flex;
+    position: absolute;
+}
+
+/* ____________________________________________________*/
+
+/* CARDS*/
+/* CARD BMC*/
+.col-cards {
+    display: flex;
+    justify-content: center;
+}
+
+    .card-image-bmc {
+        background-image: url(./imagenes/bmc.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 350px; 
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+
+    .tittle-japan {
+        font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 190px;
+        padding-left: 20px;
+    }
+
+    .rect-gris {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+    }
+
+    .text-rect-gris {
+        padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás {
+
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+
+
+    }
+
+
+
+    /* CARD CALIGRAFITTI */
+.col-cards {
+    display: flex;
+    justify-content: center;
+}
+
+    .card-image-italy {
+    background-image: url(./imagenes/Caligrafitti.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 320px;
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+    .cuadro-italy {
+        background-color: rgba(10, 10, 10, 0.7); 
+        display: flex;
+        position: absolute;
+
+        border-radius: 15px;
+        height: 250px;
+        width: 320px;
+
+        bottom: 0px;
+        right: 60px;
+        left: 0px;
+            
+    }
+
+    .tittle-italy {
+        font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 190px;
+        padding-left: 20px;
+    }
+
+    .rect-gris2 {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+    }
+
+    .text-rect-gris2 {
+ padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás2 {
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+    }
+
+        /* CARD FRANCIA */
+.col-cards {
+    display: flex;
+    justify-content: center;
+}
+
+    .card-image-france {
+        background-image: url(./imagenes/Serigrafia.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 320px;
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+
+    .tittle-france {
+font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 175px;
+        padding-left: 20px;
+    }
+
+    .rect-gris3 {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+        
+
+    }
+
+    .text-rect-gris3 {
+        padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás3 {
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+    }
+
+    /* CARD FRANCIA */
+
+
+ /* Elementos Extra cards*/
+    .codigo {
+        font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: black;
+        font-size: 16px;
+        
+        display: flex;
+        position: absolute;
+
+        left: 180px;
+        color: white;
+        padding-right: 10px;
+        padding-left: 10px;
+        padding-top: 0px ;
+        padding-bottom: 3px;
+    }
+
+    
+
+
+ /* Animación Cards*/
+           .contenedor-card {
+            opacity: 0.5;
+            transition: opacity 0.3s ease-in;
+            
+        }
+
+        .contenedor-card3 {
+            opacity: 0.5;
+            transition: opacity 0.3s ease-in;
+            padding-left: 30px;
+
+        }
+
+        .contenedor-card:hover {
+            opacity: 1;
+            scale: 1.1;
+        }
+
+        .contenedor-card3:hover {
+            opacity: 1;
+            scale: 1.1;
+        }
+        
+ 
+
+
+        .cursos-princ{
+      font-family: Arial, sans-serif;
+      font-size: 30px;
+      font-weight: bold;
+      text-align: center;
+      color: #fff;
+      background-color: rgba(0, 0, 0, 0.8);
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+
+    }
+
+
+ /* Contador*/
+    /* LINK CONTADOR:  https://codepen.io/PotenSEO/pen/WNYMzNz*/
+
+      .tiempo-rest {
+      font-family: Arial, sans-serif;
+      font-size: 30px;
+      font-weight: bold;
+      text-align: center;
+      color: #fff;
+      background-color: rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+
+     position: absolute;
+      display: flex;
+      top: 800px;
+      right: 550px; 
+    }
+
+    #countdown {
+      font-family: Arial, sans-serif;
+      font-size: 30px;
+      font-weight: bold;
+      text-align: center;
+      color: #fff;
+      background-color: rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+
+      position: absolute;
+      display: flex;
+      top: 800px;
+      right: 300px; 
+    }
+
+    #countdown span {
+      display: inline-block;
+      margin: 0 10px;
+    }
+
+    #countdown span:first-child {
+      margin-left: 0;
+    }
+
+    #countdown span:last-child {
+      margin-right: 0;
+    }
+
+    #countdown span:before,
+    #countdown span:after {
+      content: ":";
+      color: #fff;
+    }
+
+    #countdown span:last-child:before,
+    #countdown span:last-child:after {
+      content: "";
+    }
+
+    #countdown span:before {
+      margin-right: -5px;
+    }
+
+    #countdown span:after {
+      margin-left: -5px;
+    }
+
+    /* Fin Contador*/
+  
+
+
+
+
+    /* FIN PÁGINA 1 
+    __________________________________________________________________________________________*/
+
+
+
+    /*FORMULARIO*/
+
+    .fondo-registro {
+    background-image: url(./imagenes/fondo2.jpg);
+    background-repeat: no-repeat;
+    background-size: 1480px;
+    height: 1050px;
+    width: 1480px;
+    margin-right: -10px;
+    
+    position: relative;
+}
+
+    .fondo-formulario {
+    background-color: rgba(26, 54, 112, 0.6);
+    background-repeat: no-repeat;
+    width: 485px;
+    height: 600px;
+    border-radius: 15px;
+
+    position: relative;
+
+    top: 50px;
+    left: 750px;
+
+    }
+
+    .logo-uaa-form {
+    background-image: url(./imagenes/UAA-LOGO.png);
+    background-repeat: no-repeat;
+    background-size: 169px;
+
+    height: 80px;
+    width: 169px;
+
+    position: absolute;
+    top: 30px;
+    left: 160px;
+
+}
+
+  /*FORMULARIO*/
+
+.position-formulario1 {
+    color: white;
+    position: relative;
+    
+    left: 85px;
+    top: 150px;
+}
+
+.position-formulario2 {
+    color: white;
+    position: relative;
+    
+    left: 85px;
+    top: 90px;
+}
+
+.position-formulario3 {
+    color: white;
+    position: absolute;
+    
+    left: 85px;
+}
+
+.position-formulario4 {
+    color: white;
+    position: absolute;
+    top: -130px;
+    left: 250px;
+}
+
+.position-formulario5 {
+    color: white;
+    position: absolute;
+    top: -195px;
+    left: 85px;
+}
+
+.position-formulario6 {
+    color: white;
+    position: absolute;
+    top: -325px;
+    left: 250px;
+}
+
+.position-formulario7 {
+    color: white;
+    position: absolute;
+    top: -390px;
+    left: 85px;
+}
+
+    .botton-princ {
+        font-family: "Cabin", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+
+        color: white;
+        border-color: #4D6390;
+        border-radius: 26px;
+        background-color: #4D6390;
+
+        padding: 10px;
+        padding-left: 35px;
+        padding-right: 35px;
+
+        display: flex;
+        position: absolute;
+            top: 510px;
+            left: 105px;
+    }
+
+       .botton-sec {
+        font-family: "Cabin", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 10px;
+        padding-left: 35px;
+        padding-right: 35px;
+
+        display: flex;
+        position: absolute;
+            top: 510px;
+            left: 245px;
+    }
+
+    .boton-princ-hover:hover {
+        color: #001F60;
+        border-color: #4D6390;
+        border-radius: 26px;
+        background-color: white;
+
+        transition: 0.5s ease-in;
+    }
+
+    .boton-sec-hover:hover {
+        color: #E24D73;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: white;
+
+        transition: 0.5s ease-in;
+    }
+
+
+/* From Uiverse.io by Maximinodotpy 
+    https://uiverse.io/Spacious74/selfish-dragon-64*/ 
+
+
+ /*FORMULARIO CORTO*/
+
+.inputGroup-short {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 5px 0 100px 0;
+  max-width: 130px;
+  position: relative;
+}
+
+.inputGroup-short input {
+  font-size: 100%;
+  padding: 5px;
+  outline: none;
+
+  background-color: white;
+  border-radius: 7px;
+  width: 100%;
+}
+
+.inputGroup-short label {
+  font-size: 100%;
+  position: absolute;
+  top: 2px;
+  left: 5px;
+  padding-top: -150px;
+  margin-left: 0.5em;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  color: rgb(100, 100, 100);
+}
+
+.inputGroup-short :is(input:focus, input:valid)~label {
+  transform: translateY(-100%) translateX(-30px) scale(.9);
+  color: white;
+  margin: 0em;
+  margin-left: 1.3em;
+  padding: 0.4em;
+  background-color: transparent;
+}
+
+.inputGroup-short :is(input:focus, input:valid) {
+  border-color: rgb(150, 150, 200);
+}
+   
+   
+
+ /*FORMULARIO LARGO*/
+
+.inputGroup-large {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 5px 0 100px 0;
+  max-width: 300px;
+  position: relative;
+}
+
+.inputGroup-large input {
+  font-size: 100%;
+  padding: 5px;
+  outline: none;
+
+  background-color: white;
+  border-radius: 7px;
+  width: 100%;
+}
+
+.inputGroup-large label {
+  font-size: 100%;
+  position: absolute;
+  top: 2px;
+  left: 0;
+  padding-top: -150px;
+  margin-left: 0.5em;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  color: rgb(100, 100, 100);
+}
+
+.inputGroup-large :is(input:focus, input:valid)~label {
+  transform: translateY(-100%) translateX(-30px) scale(.9);
+  color: white;
+  margin: 0em;
+  margin-left: 1.3em;
+  padding: 0.4em;
+  background-color: transparent;
+}
+
+.inputGroup-large :is(input:focus, input:valid) {
+  border-color: rgb(150, 150, 200);
+}
+
+
+
+
+
+
+/* FIN PÁGINA 2 
+    __________________________________________________________________________________________*/
+
+
+
+
+
+
+
+    .fondo-cursos {
+    background-image: url(./imagenes/fondo3.jpeg);
+    background-repeat: no-repeat;
+    background-size: 1480px;
+    height: 1050px;
+    width: 1480px;
+    margin-right: -10px;
+    
+    position: relative;
+}    
+
+
+/* CARD PROMPT*/
+.col-cards2 {
+    display: flex;
+    justify-content: center;
+
+    position: relative;
+    top: 180px;
+}
+
+    .card-image-prom {
+        background-image: url(../css/imagenes/prompts.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 350px; 
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+        
+    }
+
+    .cuadro-prom {
+        background-color: rgba(10, 10, 10, 0.4); 
+        display: flex;
+        position: absolute;
+
+        border-radius: 15px;
+        height: 250px;
+        width: 320px;
+
+        bottom: 0px;
+        right: 60px;
+        left: 0px;
+            
+    }
+
+
+
+    .tittle-prom {
+        font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 190px;
+        padding-left: 20px;
+    }
+
+    .rect-gris {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+    }
+
+    .text-rect-gris {
+        padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás {
+
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+
+
+    }
+
+
+
+    /* CARD CALIGRAFITTI */
+.col-cards {
+    display: flex;
+    justify-content: center;
+}
+
+    .card-image-stsl {
+    background-image: url(./imagenes/Stickerstencil.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 320px;
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+    .cuadro-stsl {
+        background-color: rgba(10, 10, 10, 0.3); 
+        display: flex;
+        position: absolute;
+
+        border-radius: 15px;
+        height: 250px;
+        width: 320px;
+
+        bottom: 0px;
+        right: 60px;
+        left: 0px;
+            
+    }
+
+    .tittle-stsl {
+        font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 190px;
+        padding-left: 20px;
+    }
+
+    .rect-gris2 {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+    }
+
+    .text-rect-gris2 {
+ padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás2 {
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+    }
+
+        /* CARD PLUMON */
+.col-cards {
+    display: flex;
+    justify-content: center;
+}
+
+    .card-image-plumon {
+        background-image: url(./imagenes/plumón.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 320px;
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+
+    .tittle-plumon {
+font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 175px;
+        padding-left: 20px;
+    }
+
+    .rect-gris3 {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+        
+
+    }
+
+    .text-rect-gris3 {
+        padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás3 {
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+    }
+
+
+
+
+    /* FIN PÁGINA 3
+    __________________________________________________________________________________________*/
+
+
+.fondo-ponencias {
+    background-image: url(./imagenes/fondo4.jpg);
+    background-repeat: no-repeat;
+    background-size: 1480px;
+    height: 1050px;
+    width: 1480px;
+    margin-right: -10px;
+    
+    position: relative;
+}    
+
+
+
+
+/* CARDS PONENCIAS */
+
+/* CARD Arturo Negrete*/
+.col-cards {
+    display: flex;
+    justify-content: center;
+}
+
+    .card-image-artneg {
+        background-image: url(./imagenes/ponencia1.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 350px; 
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+    .cuadro-artneg {
+        background-color: rgba(10, 10, 10, 0.4); 
+        display: flex;
+        position: absolute;
+
+        border-radius: 15px;
+        height: 250px;
+        width: 330px;
+
+        bottom: 0px;
+        right: 60px;
+        left: 0px;
+            
+    }
+
+
+    .tittle-artneg {
+        font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 180px;
+        padding-left: 20px;
+    }
+
+    .rect-gris {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+    }
+
+    .text-rect-gris {
+        padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás {
+
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+
+
+    }
+
+
+
+    /* CARD  PABELLON VINO */
+.col-cards {
+    display: flex;
+    justify-content: center;
+}
+
+    .card-image-pabvino {
+    background-image: url(./imagenes/ponencia2.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 320px;
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+    .cuadro-pabvino  {
+        background-color: rgba(10, 10, 10, 0.3); 
+        display: flex;
+        position: absolute;
+
+        border-radius: 15px;
+        height: 250px;
+        width: 320px;
+
+        bottom: 0px;
+        right: 60px;
+        left: 0px;
+            
+    }
+
+    .tittle-pabvino  {
+        font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 190px;
+        padding-left: 20px;
+    }
+
+    .rect-gris2 {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+    }
+
+    .text-rect-gris2 {
+ padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás2 {
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+    }
+
+    /* CARD Atencion Emergencias */
+        .col-cards {
+            display: flex;
+            justify-content: center;
+        }
+
+    .card-image-emerg {
+        background-image: url(./imagenes/ponencia3.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 320px;
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+
+    .tittle-emerg {
+font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 175px;
+        padding-left: 20px;
+    }
+
+    .cuadro-emerg  {
+        background-color: rgba(10, 10, 10, 0.4); 
+        display: flex;
+        position: absolute;
+
+        border-radius: 15px;
+        height: 250px;
+        width: 320px;
+
+        bottom: 0px;
+        right: 60px;
+        left: 0px;
+            
+    }
+
+    .rect-gris3 {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+        
+
+    }
+
+    .text-rect-gris3 {
+        padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás3 {
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+    }
+
+
+
+
+    /* CARD IA UBANISMO*/
+.col-cards2 {
+    display: flex;
+    justify-content: center;
+
+    position: relative;
+    top: 180px;
+}
+
+    .card-image-iaurb {
+        background-image: url(./imagenes/ponencia4.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 350px; 
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+        
+    }
+
+    .cuadro-iaurb {
+        background-color: rgba(10, 10, 10, 0.4); 
+        display: flex;
+        position: absolute;
+
+        border-radius: 15px;
+        height: 250px;
+        width: 320px;
+
+        bottom: 0px;
+        right: 60px;
+        left: 0px;
+            
+    }
+
+
+
+    .tittle-iaurb {
+        font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 190px;
+        padding-left: 20px;
+    }
+
+    .rect-gris {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+    }
+
+    .text-rect-gris {
+        padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás {
+
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+
+
+    }
+
+
+
+    /* CARD Construccion de Marca */
+.col-cards {
+    display: flex;
+    justify-content: center;
+}
+
+    .card-image-consmarca {
+    background-image: url(./imagenes/ponencia5.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 320px;
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+    .cuadro-consmarca {
+        background-color: rgba(10, 10, 10, 0.4); 
+        display: flex;
+        position: absolute;
+
+        border-radius: 15px;
+        height: 250px;
+        width: 320px;
+
+        bottom: 0px;
+        right: 60px;
+        left: 0px;
+            
+    }
+
+    .tittle-consmarca {
+        font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 190px;
+        padding-left: 20px;
+    }
+
+    .rect-gris2 {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+    }
+
+    .text-rect-gris2 {
+ padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás2 {
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+    }
+
+        /* CARD PARADIGMAS ARQUITECTURAN */
+.col-cards {
+    display: flex;
+    justify-content: center;
+}
+
+    .card-image-prdarq {
+        background-image: url(./imagenes/ponencia6.png);
+        background-repeat: no-repeat;
+        height: 250px;
+        width: 320px;
+        border-radius: 15px;
+
+        display: flex;
+        position: relative;
+    }
+
+    
+    .cuadro-prdarq {
+        background-color: rgba(10, 10, 10, 0.4); 
+        display: flex;
+        position: absolute;
+
+        border-radius: 15px;
+        height: 250px;
+        width: 320px;
+
+        bottom: 0px;
+        right: 60px;
+        left: 0px;
+            
+    }
+
+    .tittle-prdarq {
+font-family: "Manjari", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+        color: white;
+        padding-top: 175px;
+        padding-left: 20px;
+    }
+
+    .rect-gris3 {
+        display: flex;
+        position: absolute;
+        background-color:rgba(26, 54, 112, 0.6);
+        border-radius: 15px;
+        
+        height: 150px;
+        width: 325px; 
+
+        
+
+    }
+
+    .text-rect-gris3 {
+        padding-left: 30px;
+        padding-top: 20px;
+
+        font-family: "Manjari", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        color: white;
+        
+    }
+
+    .botton-vermás3 {
+        color: white;
+        border-color: #E24D73;
+        border-radius: 26px;
+        background-color: #E24D73;
+
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+
+        display: flex;
+        position: absolute;
+        left: 230px;
+        top: 110px;
+    }
+
+
+
+    .imagen-contador1 {
+    background-image: url(./imagenes/img-cont2.png);
+    background-repeat: no-repeat;
+    background-size: 1024px;
+    height: 714px;
+    width: 1024px;
+    margin-right: -10px;
+    
+    position: relative;
+    top: 350px;
+    }
+    
+    .imagen-contador2 {
+    background-image: url(./imagenes/img-cont1.png);
+    background-repeat: no-repeat;
+    background-size: 1024px;
+    height: 714px;
+    width: 1024px;
+    margin-right: -10px;
+    
+    position: relative;
+    top: 350px;
+    }
+
+
+    .fondo-transp-cont1 {
+    background-color: rgba(0, 0, 0, 0.6);
+    background-repeat: no-repeat;
+    background-size: 1360px;
+    height: 1000px;
+    width: 1480px;
+    margin-right: -10px;
+
+    margin-top: 80px;
+
+}
+
+
+/* FIN DE PÁGINA 4 
+
+Y FIN DE PROYECTO 
+
+______________________________________________________________
+
+/* 
+
+
+
+
+
+
+
+
+
+
+/* EXTRAS */
+

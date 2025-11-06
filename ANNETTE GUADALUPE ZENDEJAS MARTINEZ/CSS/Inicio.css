@@ -1,0 +1,161 @@
+body{
+    background-color: #F1E9DA;
+}
+a:link{
+    text-decoration: none;
+    display: inline-block;
+}
+.franja{
+    background-color: #541388;
+    opacity: 50%;
+    height: 50px;
+}
+.menu{
+    display: flex;
+    background-color: #D90368;
+    padding: 5px 20px 5px 20px;
+    margin: 2% 54% 5% 2%;
+    border-radius: 15px;
+    position: absolute;
+    top: 5px;
+    left: 30px;
+    align-items: center;
+    height: 50px;
+    width: 500px;
+}
+.menudiv{
+    padding-right: 25px;
+    padding-left: 25px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    
+    a{
+        color: white;
+    }
+}
+.menudiv:hover {
+    background-color: white;
+    color: #D90368;
+    border-radius: 15px;
+    padding-right: 25px;
+    padding-left: 25px;
+
+    a{
+        color: #D90368;
+    }
+}
+.popdudas{
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #D90368;
+    color: white;
+    position: absolute;
+    top: 5px;
+    right: 3px;  
+    position: absolute;
+    margin-top: 2%;
+    right: 0px;
+    padding: 5px 20px 5px 20px;
+    border-radius: 15px 0px 0px 15px;
+}
+.popdudas:hover{
+    background-color: white;
+    color: #D90368;
+    border-radius: 15px 0px 0px 15px;
+}
+/*HASTA AQUI LLEGA EL MENU*/
+.boton-registro{
+    position: absolute;
+    background-color: #D90368;
+    color: white;
+    font-family: "Sansation", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 45px;
+    bottom: 102px;
+    right: 0px;
+    padding: 3px 60px 3px 60px;
+    margin: 1px;
+    border-radius: 30px 30px 0px 0px;
+
+    a{
+        color: white;
+    }
+}
+.imagen-portada{
+    background-image: url(./../Imagenes/Portada.jpg);
+    background-size: cover;   /* Ajusta toda la imagen sin cortarla */
+    background-repeat: no-repeat; /* Evita que se repita */
+    background-position: center 35%;  /* Centra la imagen */
+    height: 500px;
+    width: 100%;
+}
+.columnacard{
+    display: flex;
+    margin: 10px 30px 10px 30px;
+    position: absolute;
+    
+    align-items: center;
+    padding: auto;
+}
+.minicard{
+    background-color: #A988C3;
+    height: 320px;
+    width: 223px;
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 15px;
+    font-size: 20px;
+
+    img{
+        height: 217px;
+        width: 243px;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+        position: relative;
+        top: -10px;
+        left: -10px;
+    }
+}
+.minicard:hover{
+    display: block;
+    filter: drop-shadow(0px 0px 10px #FFD400);
+}
+.boton3{
+    background-color: #EB80B3;
+    height: 20px;
+    width: 108px;
+    text-align: center;
+    border-radius: 15px;
+    border: 0px solid;
+    font-size: 16px;
+    color: white;
+}
+.boton3:hover{
+    background-color: #D90368;
+}
+.caja-color{
+    background-color: #83BEC4;
+    height: 320px;
+    width: 223px;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 100px;
+    border-radius: 15px;
+}
+.caja-texto{
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+    font-size: 14px;
+}

@@ -1,0 +1,632 @@
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+.col{
+    display:flex;
+    justify-content: center;
+}
+
+.logo_1{
+    background-image: url(./logo_1.png);
+    background-repeat: no-repeat;
+    padding-left: 15%;
+}
+
+.logo_2{
+    background-image: url(./logo_2.png);
+    background-repeat: no-repeat;
+    padding-right: 15%;
+    margin-left: 7%;
+}
+
+/*a:active, a{
+    text-decoration: none;
+    color: #ffffff;
+}*/
+
+.boton_espacio{
+    padding: 2%;
+    border: 3px solid transparent;
+}
+
+.boton{
+    border-radius: 0px 0px 8px 8px;
+    background-color: #ADB8B8;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    text-align: center;
+    padding-top: 1%;
+    height: 5px;
+    width: 100px;
+    transition: all 0.3s ease-out;
+    a{
+        text-decoration: none;
+    color: #ffffff;
+    }
+}
+
+.boton:hover{
+    border-radius: 0px 0px 8px 8px;
+    background-color: #5B7172;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 18px;
+    text-align: center;
+    padding-top: 1%;
+    height: 5px;
+    width: 100px;
+    box-shadow: 2px 2px 5px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: #ffffff;
+    }
+}
+
+.boton_actual{
+    border-radius: 0px 0px 8px 8px;
+    background-color: #5B7172;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 18px;
+    text-align: center;
+    padding-top: 1%;
+    height: 5px;
+    width: 100px;
+    box-shadow: 2px 2px 5px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: #FFCC00;
+    }
+}
+
+.inter{
+    margin-top: 25%;
+    margin-left: -65%;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 90px;
+}
+
+.diseno{
+    margin-top: -37%;
+    margin-left: -65%;
+    font-family: "Caveat Brush", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 100px;
+    color: #FFCC00;
+}
+
+.dosvseis{
+    margin-top: 8%;
+    margin-left: -39%;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 201px;
+    color: #5B7172;
+}
+
+.intro{
+   font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    margin-left: 12%;
+    margin-top: -12%;
+    margin-right: 25%;
+}
+
+.boton_primario{
+    border-radius: 12px;
+    background-color: #FFCC00;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    padding-top: .4%;
+    height: 34px;
+    width: 150px;
+    transition: all 0.2s ease-out;
+    box-shadow: 1px 1px 2px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: #5B7172;
+    }
+}
+
+.boton_primario:hover{
+    border-radius: 12px;
+    background-color: #FFCC00;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    padding-top: .4%;
+    height: 34px;
+    width: 150px;
+    box-shadow: 2px 2px 5px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: black;
+    }
+}
+
+.texto15{
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.cont_uno{
+    margin-left: -66%;
+    margin-top: 3%;
+    position: relative;
+}
+
+.abs_uno{
+    top: -8%;
+    position: absolute;
+    left: 53.5%;
+}
+
+.otro_boton_primario{
+    font-family: "Caveat Brush", cursive;
+    font-weight: 400;
+    font-size: 30px;
+    color: #FFCC00;
+    border-radius: 12px;
+    background-color: #ffffff;
+    text-align: center;
+    a{
+        text-decoration: none;
+    color: #FFCC00;
+    }
+}
+
+.pos_lme{
+    margin-left: 12%;
+    margin-top: 6%;
+    font-size: 19px;
+}
+
+.contenedor_papa{
+    height: 255px;
+    width: 280px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    margin-top: 4%;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 50px;
+    position: relative;
+    box-shadow: 2px 2px 5px #b7b7b7;
+    transition: all 0.3s ease-out;
+}
+
+.contenedor_papa:hover{
+    height: 255px;
+    width: 280px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    margin-top: 4%;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 50px;
+    position: relative;
+    box-shadow: 5px 5px 10px #b7b7b7;
+    
+}
+
+
+.col_cards{
+    display:flex;
+    justify-content: center;
+    margin-left: -13%;
+    margin-top: -3%;
+}
+
+
+.bolsa{
+    background-image: url(./img_bolsa.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+
+.fanzine{
+    background-image: url(./img_fanzine.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.ceramica{
+    background-image: url(./img_ceramica.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.maqueta{
+    background-image: url(./img_maqueta.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.ilustración{
+    background-image: url(./img_ilustracion.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.render{
+    background-image: url(./img_render.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.ia{
+    background-image: url(./img_ia.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.investigacion{
+    background-image: url(./img_investigacion.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.ponencia_arq{
+    background-image: url(./img_ponencia_arquitectura.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.diseno_cmo_medio{
+    background-image: url(./img_diseno_cmo_medio.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.moda{
+    background-image: url(./img_moda.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px; 
+}
+
+.interiorismo{
+    background-image: url(./img_interiorismo.png);
+    background-repeat: no-repeat;
+    height: 200px;
+    position: relative;
+    border-radius: 12px 12px 0px 0px;
+}
+
+.texto_card{
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 15px;
+    padding-left: 7%;
+    padding-top: 3%;
+}
+
+.boton_vermas{
+    background-color: #FFCC00;
+    border-radius: 20px;
+    position: absolute;
+    top: 86%;
+    left: 66%;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    text-align: center;
+    padding-top: 4px;
+    height: 22px;
+    width: 80px;
+    transition: all 0.2s ease-out;
+    box-shadow: 1px 1px 2px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: #5B7172;
+    }
+}
+
+.boton_vermas:hover{
+    background-color: #FFCC00;
+    border-radius: 20px;
+    position: absolute;
+    top: 86%;
+    left: 66%;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    text-align: center;
+    padding-top: 4px;
+    height: 22px;
+    width: 80px;
+    box-shadow: 2px 2px 5px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: #000000;
+    }
+}
+
+.barra_abajo{
+    background-color: #FFCC00;
+    height: 160px;
+    margin-top: 10%;
+}
+
+.pos_barra_iz{
+    padding-top: 4%;
+    margin-left: -50%;
+    margin-top: 8%;
+}
+
+.uaa{
+    a{
+        text-decoration: none;
+    color: #000000;
+    }
+}
+
+.uaa:hover{
+    a{
+        text-decoration: none;
+    color: #ffffff;
+    }
+}
+
+.pos_barra_der{
+    padding-top: 9%;
+    margin-top: 8%;
+    margin-right: -70%;
+    text-align: right;
+}
+
+.col_registro{
+    display:flex;
+    justify-content: center;
+    margin-left: 3%;
+    margin-top: 7%;
+}
+
+.titulo{
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 55px;
+    margin-left: -30%;
+}
+
+.label {
+    width: 100%;
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    margin-top: 5%;
+}
+
+.input{
+    border-radius: 8px;
+    border: 0px;
+    background-color: #F1F1F1;
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 14px;
+    padding-left: 15px;
+    margin-top: 10px;
+    width: 300px;
+    height: 30px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:hover {
+  background-color: #e0e0e0;
+  border-color: #555;
+}
+
+input::placeholder {
+  color: #cacaca;
+  opacity: 1;
+}
+
+.espaciado{
+    padding-left: 4%;
+    margin-top: 2%;
+    position: relative;
+}
+
+select {
+  width: 315px;          
+  height: 33px;  
+  margin-top: 18px;        
+  background-color: #f0f0f0; 
+  color: #000;
+  border-radius: 8px; 
+  border: none;  
+  padding: 5px 10px;     
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 14px;       
+  appearance: none;      
+  cursor: pointer;       
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+select:hover {
+  background-color: #e0e0e0;
+  border-color: #555;
+}
+
+.select-ejemplo option {
+  color: #000000; 
+}
+
+
+option:checked{
+    color: #D5D2D2;
+}
+
+.boton_enviar{
+    border-radius: 12px;
+    background-color: #FFCC00;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 2.2%;
+    height: 34px;
+    width: 118px;
+    margin-left: 6%;
+    transition: all 0.2s ease-out;
+    box-shadow: 1px 1px 2px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: #5B7172;
+    }
+}
+
+.boton_enviar:hover{
+    border-radius: 12px;
+    background-color: #FFCC00;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 2.2%;
+    height: 34px;
+    width: 118px;
+    margin-left: 6%;
+    box-shadow: 2px 2px 5px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: #000000;
+    }
+}
+
+.boton_cancelar{
+    border-radius: 12px;
+    background-color: #ADB8B8;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 2.2%;
+    height: 34px;
+    width: 122px;
+    margin-left: 6%;
+    transition: all 0.2s ease-out;
+    box-shadow: 1px 1px 2px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: #ffffff;
+    }
+}
+
+.boton_cancelar:hover{
+    border-radius: 12px;
+    background-color: #ADB8B8;
+    font-family: "Chivo Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 2.2%;
+    height: 34px;
+    width: 122px;
+    margin-left: 6%;
+    box-shadow: 2px 2px 5px #b7b7b7;
+    a{
+        text-decoration: none;
+    color: #5B7172;
+    }
+}
+
+.pos_bot1_registro{
+    position: absolute;
+    top: 92%;
+    left: 61%;
+}
+
+.pos_bot1_cancel{
+    position: absolute;
+    top: 92%;
+    left: 20%;
+}
+
+.col_cursos{
+    display:flex;
+    justify-content: center;
+    margin-left: -56%;
+    margin-top: 7%;
+    margin-bottom: 3%;
+}
+
+.col_ponencias{
+    display:flex;
+    justify-content: center;
+    margin-left: -45%;
+    margin-top: 7%;
+    margin-bottom: 3%;
+}

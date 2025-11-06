@@ -1,0 +1,349 @@
+.banner-principal{
+    display: flex;
+    position: relative;
+    z-index: 30;
+    height: 135px;
+    width: 100%;
+    background-color: #28361B;
+    padding-top: 0%;
+    margin: 0%;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+}
+.banner-p2{
+    height: 100%;
+    width: 75%;
+}
+.h1-ponencias{
+     color: #86BC28;
+    text-align: left;
+    margin: 0%;
+    font-family: "Lexend Mega", sans-serif;
+    font-size: 50pt;
+    font-optical-sizing: auto;
+    font-weight:400;
+    font-style: normal;
+    padding-top: 18px;
+    padding-left: 30px;
+}
+
+.div-ponencias{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #86BC28;
+    background-color: #FFF7E4;
+    font-family: "Lexend Mega", sans-serif;
+    font-size: 16pt;
+    font-weight: 300;
+    font-style: normal; 
+    text-align: center;
+    height: 85px;
+}
+.div-ponencias2{
+    margin-inline: 40px;
+}
+.div-menu{
+    height: 20%;
+    width: 50%;
+    position: relative;
+    top: 39%;
+}
+.button-ponencia{
+    height:33px;
+    width: 170px;
+    border:2px solid #FFF7E4;
+    font-family: "Lexend Mega", sans-serif;
+    font-size: 13pt;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal; 
+    color: #FFF7E4;
+    border-radius: 6px;
+    padding: 4px;
+    text-align: center;
+    margin-inline: 6px;
+    margin-top: 7px;
+
+
+}
+
+.button-ponencia:hover{
+    height:33px;
+    width: 170px;
+    background-color: #86BC28;
+    border:2px solid #86BC28;
+    font-family: "Lexend Mega", sans-serif;
+    font-size: 13pt;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;  
+    color: #28361B;
+    border-radius: 6px;
+    padding: 4px;
+    text-align: center;
+     margin-top: 7px;
+}
+
+.banner3-ponencias{
+    height: 315px;
+    width: 100%;
+    background-color: #FFF7E4;
+    display: flex;
+    justify-content: center;
+    
+}
+.card-mediana{
+    height: 180px;
+    width: 368px;
+    border: #28361B solid 2px;
+    border-radius: 25px;
+    margin: 6px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    transition: transform 0.1s ease-in; 
+}   
+.card-mediana:hover{
+    transform: scale(1.05);
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card-mediana-img{
+    background-image: url(./imagenes/fondo_x.jpg);
+    height: 100%;
+    width: 100%;
+    border-radius: 25px;
+}
+
+.card-mediana-info{
+    background-color: #28361B;
+    position: relative;
+    text-align: left;
+    height: 181px;
+    width: 185px;
+    border-bottom-left-radius: 23px;
+    border-top-left-radius: 23px;
+    box-sizing: border-box;
+    padding: 15px;
+}
+.mini-top{
+    position: relative;
+    background-color: #EF7CAA;
+    border-radius: 25px;
+    width: 80px;
+    height: 25px;
+    color:#28361B;
+    font-family: poppins;
+    font-size: 12pt;
+    font-weight: 700;
+    text-align: center;
+    top: 190px;
+    left: 8px;
+}
+.nuevo-curso{
+    position: relative;
+    background-color: #86BC28;
+    border-radius: 25px;
+    width: 80px;
+    height: 25px;
+    color:#28361B;
+    font-family: poppins;
+    font-size: 12pt;
+    font-weight: 700;
+    text-align: center;
+    top: 222px;
+    left:-8px;
+}
+/* C A R D S   I N T E R A C T I V A S  */
+.card-1{
+  width: 250px;
+  height: 310px;
+  background-image:linear-gradient(to bottom, #fff7e4 0%, rgba(255,255,255,0) 110%), url(./../imagenes/ponencias/diseño-ux.jpg);
+  border-radius: 15px;
+  background-size: cover;
+  padding: 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+transition: transform 0.1s ease-in;
+box-sizing: border-box;
+text-align: left;
+margin-inline: 30px
+}
+
+.card-2 {
+  width: 250px;
+  height: 310px;
+  background-image:linear-gradient(to bottom, #fff7e4 0%, rgba(255,255,255,0) 110%), url(./../imagenes/ponencias/diseño-estampado-nat.jpg);
+  border-radius: 15px;
+  background-size: cover;
+  padding: 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+transition: transform 0.1s ease-in;
+box-sizing: border-box;
+text-align: left;
+margin-inline: 30px
+}
+.card-3 {
+  width: 250px;
+  height: 310px;
+  background-image:linear-gradient(to bottom, #fff7e4 0%, rgba(255,255,255,0) 110%), url(./../imagenes/ponencias/bio-materiales.jpg);
+  border-radius: 15px;
+  background-size: cover;
+  padding: 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+transition: transform 0.1s ease-in;
+box-sizing: border-box;
+text-align: left;
+margin-inline: 30px
+}
+.card-4 {
+  width: 250px;
+  height: 310px;
+  background-image:linear-gradient(to bottom, #fff7e4 0%, rgba(255,255,255,0) 110%), url(./../imagenes/ponencias/contar-historias.jpg);
+  border-radius: 15px;
+  background-size: cover;
+  padding: 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+transition: transform 0.1s ease-in;
+box-sizing: border-box;
+text-align: left;
+margin-inline: 30px
+}
+.card-5{
+  width: 250px;
+  height: 310px;
+  background-image:linear-gradient(to bottom, #fff7e4 0%, rgba(255,255,255,0) 110%), url(./../imagenes/ponencias/vestir-conciente.jpg);
+  border-radius: 15px;
+  background-size: cover;
+  padding: 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+transition: transform 0.1s ease-in;
+box-sizing: border-box;
+text-align: left; 
+margin-inline: 30px
+}
+.card-6 {
+  width: 250px;
+  height: 310px;
+  background-image:linear-gradient(to bottom, #fff7e4 0%, rgba(255,255,255,0) 110%), url(./../imagenes/ponencias/diseñar-sentir.jpg);
+  border-radius: 15px;
+  background-size: cover;
+  padding: 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+transition: transform 0.1s ease-in;
+box-sizing: border-box;
+text-align: left;
+margin-inline: 30px
+}
+
+
+/* La info está oculta al inicio */
+.card-1 .info, .card-2 .info, .card-3 .info, .card-4 .info, .card-5 .info, .card-6 .info{
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+}
+
+/* Al pasar el mouse: cambia color + muestra info */
+.card-1:hover, .card-2:hover, .card-3:hover, .card-4:hover, .card-5:hover, .card-6:hover{
+  background-color: #28361B; /* cambia el color */
+  cursor: pointer;
+  background-image:none;
+    transform: scale(1.05);
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card-1:hover .info, .card-2:hover .info, .card-3:hover .info, .card-4:hover .info, .card-5:hover .info, .card-6:hover .info{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* E S T I L O   D E  T E X T O */
+
+.h3-card-p{
+    font-family: "Lexend Mega", sans-serif;
+    font-size: 10pt;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    color: #28361B;
+    text-align: center;
+
+}
+.box-text{
+    position: absolute;
+    top: 40%;
+    left: 0px;
+    margin: 10px;
+}
+.p-cards7{
+    color: #FFF7E4;
+    font-family: poppins;
+    font-size: 9pt;
+    font-weight: 300;
+    margin: 0%;
+    text-align: center;}
+.Top-rosa{
+    position: absolute;
+    background-color: #EF7CAA;
+    border-radius: 25px;
+    width: 80px;
+    height: 25px;
+    color:#28361B;
+    font-family: poppins;
+    font-size: 12pt;
+    font-weight: 700;
+    text-align: center;
+    top: 275px;
+    left: 8px;
+
+}
+.boton-rosa:hover{
+  width: 100px;  
+  height: 20px;       
+  border: 2px solid #86BC28;
+  background-color: #86BC28;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color:#28361B;
+  text-align: center;
+  margin-inline: 105px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  display: block;
+top: -25px;
+  position: relative;
+  transform: scale(1.05) }
+  
+
+  .boton-rosa {
+  width: 100px;  
+  height: 20px;       
+  border: 2px solid #e83e8c;
+  background-color: #e83e8c;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color:#FFF7E4;
+  text-align: center;
+  margin-inline: 105px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  display: block; 
+  top: -25px;
+  position: relative;
+   transition: all 0.3s ease-in-out
+}

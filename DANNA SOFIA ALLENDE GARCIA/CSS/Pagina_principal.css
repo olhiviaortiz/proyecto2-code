@@ -1,0 +1,202 @@
+.interdiseño{
+    background-color: #003374;
+    width: 940px;
+    height: 570px;
+    border-radius: 0px 20px 20px 0px;
+
+    margin-top: 160px;
+    padding: 0px 140px 0px 140px;
+}
+.img-menu{
+    background-image: url(../IMG/Inicio.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+
+    width: 520px;
+    height: 570px;
+    margin-top: 160px;
+    border-radius: 20px;
+}
+.titulo-principal{
+    margin: 120px 0px 20px 0px;    
+}
+.slider-container {
+    width: 1640px;
+    height: 380px;
+    margin: 60px auto;
+    overflow: hidden;
+    position: relative;
+    border-radius: 30px;
+}
+.slider-track {
+    display: flex;
+    width: calc(1640px * 10);
+    animation: sliderAnimation 30s linear infinite;
+}
+.noticias-c {
+    flex: 0 0 1640px;
+    height: 380px;
+    display: flex;
+
+    padding-left: 140px;
+    padding: 120px 540px 0px 140px;
+    box-sizing: border-box;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+@keyframes scroll {
+0% {
+    transform: translateX(0);
+}
+100% {
+    transform: translateX(-50%);
+}
+}
+@keyframes sliderAnimation {
+    0%   { transform: translateX(0%); }
+    16%  { transform: translateX(0%); }
+
+    20%  { transform: translateX(-10%); }
+    36%  { transform: translateX(-10%); }
+
+    40%  { transform: translateX(-20%); }
+    56%  { transform: translateX(-20%); }
+
+    60%  { transform: translateX(-30%); }
+    76%  { transform: translateX(-30%); }
+
+    80%  { transform: translateX(-40%); }
+    96%  { transform: translateX(-40%); }
+
+    100% { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slider-track { animation: none; }
+}
+.noticias-1{
+    background-image: url(../IMG/Noticias1.jpg);
+}
+.noticias-2{
+    background-image: url(../IMG/Noticias2.jpg);
+}
+.noticias-3{
+    background-image: url(../IMG/Noticias3.jpg);
+}
+.noticias-4{
+    background-image: url(../IMG/Noticias4.jpg);
+}
+.noticias-5{
+    background-image: url(../IMG/Noticias5.jpg);
+}
+.botones-noticias{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.b-noticias{
+    background-color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+}
+.b-n-activo{
+    background-color: #868686;
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+}
+.txt-noticias{
+    width: 940px;
+}
+.noticias-1{
+    background-image: url(../IMG/Noticias1.jpg);
+}
+.slider-frame{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 1360px;
+    height: 380px;
+    border-radius: 30px;
+    padding: 0px 140px 0px 140px;
+}
+.c-grid-inicio{
+    display: grid;
+    grid-template-columns: 1fr 3fr; /* Columna 1 (links) y columna 2 (cards) */
+    gap: 60px;
+    align-items: stretch;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+.links-columna {
+    padding: 50px 0px 50px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    height: 80%;
+}
+.links-columna a{
+    text-decoration: none;
+    color: #000000;
+    transition: color 0.3s;
+}
+.links-columna a:hover {
+    color: #FFBD70;
+}
+.grid-inicio{
+    display: grid;
+    gap: 40px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 240px;
+    justify-items: center;
+}
+.card-inicio{
+    width: 180px;
+    height: 180px;
+    border-radius: 20px;
+    padding: 20px;
+    color: white;
+    text-decoration: none;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card-inicio:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+}
+.card-arq{
+    background-image: url(../IMG/Cards_arq.jpg);
+}
+.card-ing{
+    background-image: url(../IMG/Cards_ing.jpg);
+}
+.card-int{
+    background-image: url(../IMG/Cards_int.jpg);
+}
+.card-mod{
+    background-image: url(../IMG/Cards_mod.jpg);
+}
+.card-dg{
+    background-image: url(../IMG/Cards_dg.jpg);
+}
+.card-ind{
+    background-image: url(../IMG/Cards_ind.jpg);
+}
+.card-urb{
+    background-image: url(../IMG/Cards_urb.jpg);
+}
+.card-otros{
+    background-image: url(../IMG/Cards_o.jpg);
+}

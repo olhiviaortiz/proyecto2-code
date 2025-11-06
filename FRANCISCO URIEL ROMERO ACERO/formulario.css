@@ -1,0 +1,204 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FDFFF5; 
+    color: #121212; 
+}
+
+/* --- CABECERA --- */
+header {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 40px;
+    width: 1200px;
+    margin-left: auto; 
+    margin-right: auto;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "YOPQ" 300;
+    border-bottom: 2px solid #D1D1D1;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    font-size: 17pt;
+    text-decoration: none;
+    color: #000000;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 45px;
+}
+
+header nav a {
+    color: #000000;
+    text-decoration: none;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "YOPQ" 300;
+    border: solid transparent 2pt;
+    border-radius: 20px;
+    padding: 25px 60px;
+}
+
+header nav a:hover {
+    color: #F9BC60;
+    text-decoration: none;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+    "YOPQ" 300;
+    border: #F9BC60 solid 2pt;
+    border-radius: 20px;
+    padding: 25px 60px;
+}
+
+.search {
+    background-color: #F9BC60;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+/* --- SECCIÓN PRINCIPAL DEL FORMULARIO --- */
+.contenedor-registro {
+    width: 900px;
+    margin: 50px auto;
+    background-color: #004643; 
+    border-radius: 43px;
+    position: relative;
+    padding: 100px 80px 50px 80px;
+    
+    background-image: 
+        linear-gradient(0deg, transparent 24%, rgba(255, 255, 255, 0.346) 25%, rgba(55, 255, 255, 0.346) 26%, transparent 27%, transparent 74%, rgba(55, 255, 255, 0.346) 75%, rgba(55, 255, 255, 0.346) 76%, transparent 77%, transparent), 
+        linear-gradient(90deg, transparent 24%, rgba(55, 255, 255, 0.346) 25%, rgba(55, 255, 255, 0.346) 26%, transparent 27%, transparent 74%, rgba(55, 255, 255, 0.346) 75%, rgba(55, 255, 255, 0.346) 76%, transparent 77%, transparent);
+    background-size: 20px 20px;
+    margin-top: 110px;
+}
+
+.titulo-registro {
+    position: absolute;
+    top: -86px; 
+    left: 50%;
+    transform: translateX(-50%);
+    
+    font-size: 3em;
+    color: #FFFFFF; 
+    text-shadow: 2px 2px 0 #1E3737, 
+                 -2px -2px 0 #1E3737, 
+                 2px -2px 0 #1E3737, 
+                 -2px 2px 0 #1E3737;
+    font-family: "Oi", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 45pt;
+}
+
+/* --- ILUSTRACIONES DE MANOS --- */
+.mano-izquierda, .mano-derecha {
+    position: absolute;
+    bottom: 230px; 
+    z-index: 10;
+    margin: -40px;
+}
+
+.mano-izquierda {
+    left: -150px;
+}
+
+.mano-derecha {
+    right: -150px;
+}
+
+.mano-izquierda img, .mano-derecha img {
+    width: 100%;
+}
+
+/* --- ESTILOS DEL FORMULARIO --- */
+.formulario {
+    width: 60%; 
+    margin: 0 auto; 
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    position: relative;
+    z-index: 20; 
+}
+
+.formulario label {
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-bottom: -5px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario select {
+    background-color: #FFFFFF;
+    border: 3px solid #1E3737; 
+    border-radius: 20px;
+    padding: 10px 15px;
+    font-size: 1em;
+    color: #121212;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.formulario input[type="text"]:hover,
+.formulario input[type="email"]:hover,
+.formulario select:hover,
+.formulario input[type="text"]:focus,
+.formulario input[type="email"]:focus,
+.formulario select:focus {
+    transform: scale(1.01); 
+    box-shadow: 0 0 5px #F0A09A;
+}
+
+.campos-fila {
+    display: flex;
+    gap: 20px;
+}
+
+.campos-fila .campo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.boton-enviar {
+    background-color: #F4C47C; 
+    color: #121212;
+    border: 3px solid #1E3737;
+    border-radius: 50px;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    width: 200px; 
+    margin: 20px auto 0 auto; 
+
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.boton-enviar:hover {
+    background-color: #f7d195;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}

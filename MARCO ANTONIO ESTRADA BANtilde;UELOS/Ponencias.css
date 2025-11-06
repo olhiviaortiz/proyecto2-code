@@ -1,0 +1,180 @@
+/* ====== BARRA SUPERIOR ====== */
+.col {
+  display: flex;
+  justify-content: center;
+  padding-left: 55%;
+}
+
+.logo-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  left: 60px;
+  top: 15px;
+}
+
+.estilo-barra {
+  background-color: rgb(44, 52, 56, 1);
+  box-shadow: 5px 5px 10px;
+  color: #2C3638;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; 
+  padding: 0 60px;
+}
+
+/* ====== BOTONES DEL MENÚ ====== */
+.button-size {
+  padding: 2%;
+  border: 1px solid transparent;
+}
+
+a:active,
+a {
+  text-decoration: none !important;
+  color: white;
+}
+
+.boton-hover:hover {
+  border: 1px solid;
+  border-color: white;
+}
+
+.solo-borde-derecho {
+  border: none;
+  border-right: 2px solid rgb(25, 25, 25);
+  padding: 5px 3%;
+  background: none;
+  color: rgb(25, 25, 25);
+  outline: none;
+}
+
+/* ====== FUENTE GLOBAL ====== */
+body {
+  font-family: 'Outfit', sans-serif;
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  font-size: 15px;
+  margin: 0;
+  background-color: #fff;
+}
+
+.solo-borde-derecho {
+  border: none;               
+  border-right: 2px solid rgb(25, 25, 25); 
+  padding: 5px;              
+  outline: none;             
+  background-color: none;     
+  color: rgb(25, 25, 25);  
+  padding-right: 10%;  
+  padding-left: 10%;
+}
+
+/* ====== TÍTULO ====== */
+.TituloCursos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.TituloCursos h1 {
+  color: #AB886B;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 60px;
+}
+
+/* ====== CONTENEDOR DE CARDS ====== */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;          /* permite las 2 filas de 3 */
+  gap: 30px;                /* espacio entre columnas */
+  row-gap: 40px;            /* espacio vertical entre filas */
+  padding: 40px;
+  box-sizing: border-box;
+  max-width: 1200px;        /* centra y evita desbordamiento */
+  margin: 0 auto;           /* centrado del contenedor */
+}
+
+/* ====== CARD ====== */
+.card {
+  width: 300px;
+  background-color: #959A9B;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* ====== CONTENIDO DE LAS CARDS ====== */
+.card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.card-content h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #ffffff;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 700;
+}
+
+.card-content p {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 300;
+  font-size: 11px;
+  color: #FFF;
+  margin-bottom: 20px;
+}
+
+.card-content .fecha {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 600;
+  font-size: 10px;
+  color: #2C3638;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.card-content .fecha span {
+  font-weight: 200;
+  color: #2C3638;
+}
+
+/* ====== BOTÓN ====== */
+.card-content button {
+  background-color: #AB886B;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Montserrat Alternates', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.card-content button:hover {
+  background-color: #8b6e56;
+}

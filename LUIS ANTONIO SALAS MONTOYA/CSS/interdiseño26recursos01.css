@@ -1,0 +1,1062 @@
+
+
+body{
+margin-top: 2%;
+background-color: #FFF4ED;
+size: 100%;
+margin-bottom: 23%;
+}
+
+a:active,a{
+    text-decoration: none !important;
+    color:white;
+}
+
+.cuadroblancologonaranja{
+position:static;
+background-color: white;
+width: 13%;
+height: 100%;
+left: 02%;
+margin-left:05%;
+margin-right: 05%;
+background-image:url(../imagenes/logonaranjainterdiseño2026ver021.png);
+font-size: 0px;
+height: 70%;
+background-repeat: no-repeat;
+cursor: pointer;
+align-content: center;
+
+        }
+
+
+.cuadronaranjalogoblanco{
+position:static;
+background-color: #EE6E17;
+width: 13%;
+height: 100%;
+left: 02%;
+margin-left:05%;
+margin-right: 05%;
+background-image:url(../imagenes/logoblancointerdiseño2026ver021.png);
+font-size: 0px;
+background-repeat: no-repeat;
+cursor: pointer;
+
+        }
+
+
+
+.montserratbarra{
+  font-family: montserrat;
+  font-size: 20 px;
+  font-weight:bolder;
+  margin-left: 09%;
+  margin-right: 09%;
+  margin-top: 02.8%;
+  color: white;
+    }
+
+
+ .botonesbarraanim:hover{
+    transform: scale(1.5); 
+    transition: all 0.4s ease-in-out;
+  cursor: pointer;}
+
+    .montserratbarrablanca {
+      transform: scale(1.0); 
+       transition: all 0.4s ease-in-out;
+  position: relative;
+  margin-left: 09%;
+  margin-right: 09%;
+  height: 100%;
+  align-content: center;
+   color:#EE6E17;
+    }
+
+    .textoblancobarra {
+       transform: scale(1.0);
+  background-color: white;
+  font-family: montserrat;
+  font-size: 20 px;
+  font-weight:bolder;
+  height: 100%;
+  padding-left: 02%;
+  padding-right: 03%;
+  margin-left: 05.8%;
+  margin-right: 05.8%;
+  transition: all 0.4s ease-in-out;
+  a{color:#EE6E17;}
+  
+    }
+
+
+    .textoblancobarra02 {
+       transform: scale(1.0);
+       
+  background-color: white;
+  font-family: montserrat;
+  font-size: 20 px;
+  font-weight: 400;
+  height: 100%;
+  padding-left: 02%;
+  padding-right: 03%;
+  margin-left: 05.8%;
+  margin-right: 05.8%;
+  align-content: center;
+  transition: all 0.4s ease-in-out;
+  a{color:#EE6E17;}
+  
+  
+    }
+
+ 
+  .lineanaranja{
+        display: flex;
+        position: absolute;
+        background-color:#EE6E17;
+        width: 100%;
+        height: 100px;
+        z-index: 1000;
+    }
+
+  .cuadrocafecito01{
+    display: flex;
+    position:absolute;
+ justify-content: center;
+background-color: #E9D0BF;
+margin-top: 05%;
+margin-left: 07%;
+border-radius: 25px;
+height: 330px;
+width: 590px;
+top: 20%;
+
+        }
+
+.cuadrocafecito02{
+    display: flex;
+    position:absolute;
+ justify-content: center;
+background-color: #E9D0BF;
+border-radius: 25px;
+left: 765px;
+height: 330px;
+width: 630px;
+top: 42%;
+
+        }
+
+
+  .imagen01fondo{
+
+  background-image: url(../imagenes/cursosyponencias01.jpg);
+  position: relative;
+  height: 220px;
+  width: 590px;
+  background-repeat: no-repeat;
+  border-radius: 25px;
+  bottom: 80%;
+  margin-top: 36%;
+
+  }
+
+    .imagen02fondo{
+
+  background-image: url(../imagenes/cursosyponencias04.jpg.png);
+  position: relative;
+  height: 220px;
+  width: 630px;
+  background-repeat: no-repeat;
+  border-radius: 25px;
+  bottom: 80%;
+  margin-top: 36%;
+  size: 100%;
+
+  }
+
+  /*
+   .cuadrocafecitoinferior{
+   position: relative;
+  justify-content: center;
+  background-color: #E9D0BF;
+  margin-top: 40%;
+  margin-left: 07%;
+  width: 500px;
+  right: 07%;
+  font-size: 10px;
+  line-height: 15px;
+} */
+
+.textocafe01{
+  position: relative;
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color: #461601;
+  margin-left: 06%;
+  margin-right: 06%;
+  margin-top: -06%;
+  font-size: 14px;
+  line-height: 140%;
+  top: 120%;
+  }
+
+  .registrateaquiboton{
+  position: absolute;
+  background-color:#EE6E17;
+  font-family: montserrat;
+  font-size: 20 px;
+  font-weight: 600;
+  text-align: center;
+  color: white;
+  padding-left: 0.5%;
+  padding-right: 0.5%;
+  border-radius: 20px;
+  padding-top: 01%;
+  padding-bottom: 01%;
+  margin-left: 04%;;
+  width: 190px;
+  left: 0.5%;
+  top: -035px;
+  border: .5px;
+  border-color:#EE6E17;
+   transform: scale(1.0);
+   z-index: 2000 px;
+    transition: all 0.4s ease-in-out;
+  
+  }
+
+  .registrateaquiboton:hover{
+    scale: 1.3;
+    padding-left:02%;
+    padding-right: 02%;
+    color:#EE6E17;
+    border-color:white;
+    border-width: 3px;
+    cursor: pointer;
+     transition: all 0.4s ease-in-out;
+     
+  }
+
+
+/*Cuadros grandes derecha, Página 01*/
+.ordentextosderechas{
+  display: flex;
+  position: static;
+}
+
+.subtitulocafe01{
+   position: static;
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color: #461601;
+  margin-left: 06%;
+  margin-right: 06%;
+  padding-left: 44%;
+  padding-top: 06.5%;
+  margin-top: 00%;
+  font-size: 21px;
+}
+
+.subtitulocafe02{
+   position: static;
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color: #461601;
+  margin-left: 06%;
+  margin-right: 06%;
+  padding-left: 44%;
+  margin-top: 00%;
+  font-size: 32px;
+}
+
+.INTERTXTGRANDE
+{ position: static;
+  font-family: montserrat;
+  font-weight: bold;
+  text-align: left;
+  color:#EE6E17;
+  margin-left: 06%;
+  margin-right: 06%;
+  padding-left: 44%;
+  margin-top: -06%;
+  font-size: 100px;
+  line-height: 90%;
+}
+
+.INDICACIONGRANDE
+{ position: relative;
+  font-family: montserrat;
+  font-weight: 700;
+  text-align: left;
+  color:#EE6E17;
+  font-size: 92px;
+  padding-top: 08%;
+  padding-left: 07%;
+  padding-bottom:02%;
+}
+
+.DISEÑOTXTGRANDE
+{ position: static;
+  font-family: montserrat;
+  font-weight: bold;
+  text-align: left;
+  color:#EE6E17;
+  margin-left: 06%;
+  margin-right: 06%;
+  padding-left: 44%;
+  margin-top: -06%;
+  font-size: 95px;
+  line-height: 90%;
+  margin-bottom: 02%;
+}
+
+.txt202601{
+  position: static;
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color:#EE6E17;
+  margin-left: 04%;
+  margin-right: 06%;
+  padding-left:75%;
+  margin-top: -20.5%;
+  font-size: 120px;
+  line-height: 80%;
+}
+
+.subtitulocafe03{
+   position: static;
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: right;
+  color: #461601;
+  margin-left: 06%;
+  margin-right: 12%;
+  padding-left: 44%;
+  font-size: 19px;
+  margin-top: -05%;
+
+}
+
+.subtitulocafe04{
+   position: absolute;
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color: #461601;
+ left: 780px;
+  font-size: 17px;
+  width: 600px;
+  top: 150px;
+  line-height: 155%;
+
+
+}
+
+.subtitulocafe041{
+   position: absolute;
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color: #461601;
+ left: 610px;
+  font-size: 17px;
+  width: 680px;
+  top: 150px;
+  line-height: 155%;
+
+
+}
+
+.subtitulocafe05{
+   position: absolute;
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color: #461601;
+  font-size: 20px;
+  width: 600px;
+  right: 660px;
+  top: 350px;
+
+
+}
+
+.subtitulocafe06{
+   position: absolute;
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color: #461601;
+  font-size: 20px;
+  width: 600px;
+  right: 0px;
+  top: 350px;
+
+
+}
+
+.subtitulocafe04ponenciasycursos{
+position: static;
+  font-family: montserrat;
+  font-weight: 700;
+  text-align: left;
+  color: #461601;
+  font-size: 30px;
+  margin-left: 07%;
+  margin-top: 04.5%;
+
+}
+
+.cuadritosbase{
+  display: flex;
+  justify-content: center;
+  font-size: 15px;
+  height: 380px;
+  width: 1400px;
+  margin-right: 02%;
+  margin-left: 02%;
+  margin-bottom: 08%;
+  gap: 02%;
+
+}
+
+.cuadritosbase02{
+  display: flex;
+  justify-content: center;
+  font-size: 15px;
+  height: 380px;
+  width: 1400px;
+  margin-right: 02%;
+  margin-left: 02%;
+  margin-bottom: 08%;
+  gap: 02%;
+
+}
+
+
+.titulotallerponenciacuadro{
+  position: absolute;
+  background-color: #6C0835;
+  font-family: montserrat;
+  font-weight: 500;
+  text-align: left;
+  color: white;
+  padding-left: 02%;
+  padding-right: 02%;
+  border-radius: 20px;
+  border-color:#6C0835;
+  width: 150px;
+  left: -03%;
+  top: -10%;
+
+  }
+
+  .titulotallerponenciacuadro02{
+  position: absolute;
+  background-color: #6C0835;
+  font-family: montserrat;
+  text-align: left;
+  color: white;
+  padding-left: 04%;
+  padding-right: 10%;
+  border-radius: 20px;
+  border-color:#6C0835;
+  width: 150px;
+  left: -03%;
+  top: -10%;
+
+  }
+
+  .fechatallerponenciacuadro{
+  position: absolute;
+  background-color: #6C615D;
+  font-family: montserrat;
+  font-size: 25 px;
+  font-weight: 600;
+  text-align: left;
+  color: white;
+ padding-left: 03%;
+  border-radius: 20px;
+  border-color:#6C615D;
+  padding-bottom: 0.2%;
+  padding-top: 0.2%;
+  width: 90px;
+  left: 74%;
+  top: 04%;
+
+  }
+
+   .fechatallerponenciacuadro02{
+  position: absolute;
+  background-color: #6C615D;
+  font-family: montserrat;
+  font-size: 25 px;
+  font-weight: 600;
+  text-align: left;
+  color: white;
+ padding-left: 03%;
+  border-radius: 20px;
+  border-color:#6C615D;
+  padding-bottom: 0.2%;
+  padding-top: 0.2%;
+  width: 90px;
+  left: 70%;
+  top: 04%;
+
+  }
+
+    .cuadrosclaritostamaño{
+position: relative;
+border-radius: 20px;
+background-color: #E9D0BF;
+height: 370px;
+width: 410px;
+margin-top: 03%;
+
+ }
+
+.cuadrosclaritostamaño02{
+position: relative;
+border-radius: 20px;
+background-color: #E9D0BF;
+height: 500px;
+width: 390px;
+margin-top: 03%;
+margin-bottom: 02%;
+ }
+
+ .interludio{
+position: relative;
+border-radius: 20px;
+background-color: #FFF4ED;
+height: 03px;
+margin-top: 13%;
+
+ }
+
+
+    .ponencia01{
+background-image: url(../imagenes/tallercomic.png);
+background-repeat: no-repeat;
+height: 205px;
+width: 390px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;
+ }
+
+
+ .ponencia03{
+background-image: url(../imagenes/cursosyponencias03.jpg);
+background-repeat: no-repeat;
+height: 205px;
+width: 410px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;
+ }
+
+
+ .ponencia02{
+background-image: url(../imagenes/cursosyponencias02.jpg);
+background-repeat: no-repeat;
+height: 205px;
+width: 410px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;
+ }
+
+
+   .curso01{
+background-image: url(../imagenes/Curso01.png);
+background-repeat: no-repeat;
+height: 205px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;
+ }
+
+
+
+ .curso02{
+background-image: url(../imagenes/curso02.jpg);
+background-repeat: no-repeat;
+height: 205px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;
+ }
+
+ .curso03{
+background-image: url(../imagenes/curso03.jpg);
+background-repeat: no-repeat;
+height: 205px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;
+ }
+
+
+
+   .ponencia01-1{
+background-image: url(../imagenes/tallercomic.png);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+
+.ponencia03-1{
+background-image: url(../imagenes/Cursosyponencias03.jpg);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+
+.ponencia02-1{
+background-image: url(../imagenes/cursosyponencias02.jpg);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+
+  .ponencia04-1{
+background-image: url(../imagenes/Cursosyponencias04.1.jpg);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+
+.ponencia05-1{
+background-image: url(../imagenes/Cursosyponencias05.1.jpg);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+
+.ponencia06-1{
+background-image: url(../imagenes/cursosyponencias06.1.jpg);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+
+ .cursos01-1{
+background-image: url(../imagenes/Curso01.1.png.jpg);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+
+.cursos04{
+background-image: url(../imagenes/Curso04.jpg);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+
+.cursos05{
+background-image: url(../imagenes/Curso05.jpg);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+
+.cursos06{
+background-image: url(../imagenes/Curso06.jpg);
+background-repeat: no-repeat;
+height: 310px;
+position: relative;
+border-radius: 20px;
+background-size: 100%;}
+ 
+
+ .textoponenciacuadrito
+{
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color: #461601;
+  font-size: 15px;
+  text-align: left;
+  align-content: center;
+  padding-left: 06%;
+  padding-right: 06%;
+  line-height: 130%;
+  padding-top:55%;
+}
+
+ .textoponenciacuadrito02
+{
+  font-family: montserrat;
+  font-weight: 600;
+  text-align: left;
+  color: #461601;
+  font-size: 14px;
+  text-align: left;
+  align-content: center;
+  padding-left: 9.5%;
+  padding-right: 9.5%;
+  line-height: 150%;
+ padding-top: 82%;
+
+}
+
+.masdetalles5renglonesboton{
+  position: absolute;
+  background-color:#EE6E17;
+  font-family: montserrat;
+  font-size: 20 px;
+  font-weight: 600;
+  text-align: center;
+  color: white;
+  border-radius: 25px;
+  padding-top: 02%;
+  padding-bottom: 02%;
+  margin-left: 50%;
+  margin-bottom: 15%;
+  width: 190px;
+  border-color:#EE6E17;
+  transform: scale(1.0); 
+    transition: all 0.4s ease-in-out;
+    z-index: 1000px;
+
+}
+
+.masdetallesboton5renglonesboton:hover{
+  transform: scale(1.5); 
+    transition: all 0.4s ease-in-out;
+    z-index: 1000px;
+}
+
+.lineabaseformulariorectangulo{
+  display: flex;
+  position: relative;
+  font-family: montserrat;
+  padding-left: 07%;
+  width: 300px;
+  transform: scale(1.0); 
+    transition: all 0.4s ease-in-out;
+}
+
+.lineabaseformulariorectangulo02{
+  display: flex;
+  position: relative;
+  font-family: montserrat;
+  padding-left: 05%;
+  width: 600px;
+  transform: scale(1.0); 
+    transition: all 0.4s ease-in-out;
+}
+
+.lineabaseformulariorectangulos:hover{
+  transform: scale(1.5); 
+    transition: all 0.4s ease-in-out;
+}
+
+.textosdatos
+{
+  font-size: 20px;
+  font-weight: 600;
+  color: #6C0835;
+  font-family: montserrat;
+  margin-left: 08.5%;
+  margin-bottom: -01.4%;
+
+
+}
+
+
+/*ICONOSFORMULARIO*/
+.iconosbase{
+ height: 05px;
+ pointer-events: none;
+}
+
+.icononombre{
+  position: relative;
+  background-color:#ffa16200;
+border-color:  #ffa16200;
+color: #6C0835;
+background-image: url(../imagenes/16pxiconosdiseñointegral-nombre.png);
+background-repeat: no-repeat;
+margin-left: 09%;
+top: 640%;
+
+}
+
+.iconocontraseña {
+  position: relative;
+  background-color:#ffa16200;
+border-color:  #ffa16200;
+color: #6C0835;
+background-image: url(../imagenes/16pxiconosdiseñointegral-contraseña.png);
+background-repeat: no-repeat;
+margin-left: 09%;
+top: 640%;
+}
+
+.iconolicenciatura{
+  position: relative;
+  background-color:#ffa16200;
+border-color:  #ffa16200;
+color: #6C0835;
+background-image: url(../imagenes/16pxiconosdiseñointegral-licenciatura.png);
+background-repeat: no-repeat;
+margin-left: 09%;
+top: 640%;
+}
+
+.iconosemestre{
+  position: relative;
+  background-color:#ffa16200;
+border-color:  #ffa16200;
+color: #6C0835;
+background-image: url(../imagenes/16pxiconosdiseñointegral-semestre.png);
+background-repeat: no-repeat;
+margin-left: 09%;
+top: 640%;
+}
+
+
+.xclase
+{
+background-color:#ffa16200;
+border-color:  #ffa16200;
+position:relative;
+font-weight: 300;
+color: #6C0835;
+background-image: url(../imagenes/16pxiconosinterdiseñodef.png);
+background-repeat: no-repeat;
+cursor: pointer;
+left: 35%;
+margin-left: -38%;
+}
+
+.linea{
+  color: #6C0835;
+  border-color: #6C0835;
+  
+}
+
+
+.casillasllenar
+{
+  font-size: 20px;
+  font-family: montserrat;
+  margin-left:05%;
+  padding-bottom:04%;
+  padding-top:02%;
+  border-radius: 40px;
+
+}
+
+
+
+.rectanguloparatxtbase
+{
+  position: relative;
+  width: 470px;
+  height: 30px;
+  background-color: #ffa16281;
+  border-radius:12px;
+  border: 03px solid;
+  border-color: #ff8e43;
+  margin-left: 07%;
+  margin-bottom: 02%;
+  font-size: 15px;
+   color: #6C0835;
+   padding-left: 03.5%;
+}
+
+.rectanguloparatxtbase02
+{
+  position: relative;
+  height: 30px;
+  background-color: #ffa16281;
+  border-radius:12px;
+  border: 03px solid;
+  border-color: #ff8e43;
+  margin-left: 07%;
+  margin-bottom: 02%;
+  font-size: 15px;
+   color: #6C0835;
+   padding-left: 03.5%;
+   }
+
+   .semestreidbase{
+    display: flex;
+    width: 300px;
+  
+   }
+
+
+
+  
+   .formulariopreview
+   {
+    position: absolute;
+  background-color:#EE6E17;
+  font-family: montserrat;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  color: white;
+  border-radius: 20px;
+  padding-bottom: 1%;
+  padding-top: 1%;
+  width: 530px;
+  margin-left: 07%;
+  padding-left: 01%;
+  padding-right: 01%;
+  margin-top: 02%;
+  margin-bottom: 02%;
+  right: 750px;
+  top: 390px;
+   }
+
+
+
+
+   .formulariodesplegado
+  {
+   
+    position: relative;
+  background-color:#EE6E17;
+  font-family: montserrat;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  color: white;
+  border-radius: 20px;
+  padding-bottom: 0.5%;
+  padding-top: 0.5%;
+  width: 530px;
+  margin-left: 07%;
+  padding-left: 02%;
+  padding-right: 02%;
+  margin-top: 02%;
+  border-color: #EE6E17;
+
+   }
+
+
+   .floatizq{
+    float: left;
+   }
+
+.espacioformulariogeneral{
+  display: flex;
+  width: 600px;
+
+}
+
+ .botonactivo{
+        background-color:#EE6E17;
+        border: 04px;
+        scale: 1.0;
+        transition: scale .5s ease-in-out;
+        align-content: center;
+      
+
+
+    }
+
+    .botonactivo:hover{
+        scale: 1.2;
+        background-color:white;
+        color: #EE6E17;
+        opacity: 01;
+        border-width: 03;
+        border-color: #EE6E17;
+        transition: scale .5s ease-in-out;
+         }
+
+          .botonactivo02{
+        background-color:#ee6d1700;
+        border: 04px;
+        scale: 1.0;
+        transition: scale .5s ease-in-out;
+        align-content: center;
+      
+
+
+    }
+
+    .botonactivo02:hover{
+        scale: 1.1;
+        background-color:rgba(255, 255, 255, 0);
+        color: #EE6E17;
+        opacity: 01;
+        border-width: 03;
+        transition: scale .5s ease-in-out;
+        border-color: #EE6E17;
+         }
+
+
+         .botonbarra01{
+          background-color:#ee6d1700;
+    
+        scale: 1.0;
+        transition: scale .5s ease-in-out;
+        align-content: center;
+        padding-bottom: 02%;
+         }
+
+         .botonbarra01:hover{
+        scale: 1.2;
+        background-color:rgba(255, 255, 255, 0);
+        border-width: 03;
+        transition: scale.5s ease-in-out;
+         }
+
+.botonbarrablanco01{
+          background-color:white
+          ;
+    
+        scale: 1.0;
+        transition: scale .5s ease-in-out;
+        align-content: center;
+        padding-top: 02%;
+        height: 70%;
+         }
+
+         .botonbarrablanco01:hover{
+        scale: 1.1;
+        background-color: white;
+        border-width: 03;
+        transition: scale.5s ease-in-out;
+         height: 70%;
+         padding-top: 02%;
+         }
+
+
+           .botonbarralogo01{
+          background-color:#ee6d1700;
+    
+        scale: 1.0;
+        transition: scale .5s ease-in-out;
+        align-content: center;
+        padding-bottom: 02%;
+         }
+
+         .botonbarralogo01:hover{
+        scale: 1.1;
+        background-color:rgba(255, 255, 255, 0);
+        border-width: 03;
+        transition: scale.5s ease-in-out;
+         }

@@ -1,0 +1,187 @@
+:root {
+    --color-primario: #1D3DA0; /* Tu azul */
+    --color-acento: #CAEB78;   /* Tu verde lima */
+    --color-texto: #333333;     /* Gris oscuro para texto */
+    --color-fondo: #FFFFFF;     /* Blanco */
+    --color-fondo-seccion: #F8F9FA; /* Gris muy claro */
+    --fuente-principal: 'Roboto', sans-serif;
+}
+
+* {
+    box-sizing: border-box; 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ======== ESTILOS DEL MENÚ (HEADER) ======== */
+/*
+  Copiamos y pegamos esto desde index.css.
+  Los estilos son idénticos para que el menú no cambie
+  entre páginas.
+*/
+header {
+    background-color: var(--color-primario);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+}
+
+.menu-principal ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex; 
+    justify-content: center;
+}
+
+.menu-principal a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 25px;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.menu-principal a:hover {
+    background-color: var(--color-acento);
+    color: var(--color-texto);
+}
+
+/* El HTML se encarga de cambiar qué enlace tiene la clase .active,
+   el CSS solo define cómo se ve ese enlace activo. */
+.menu-principal a.active {
+    background-color: white;
+    color: var(--color-primario);
+}
+
+/* ======== ESTILOS DE BOTONES REUTILIZABLES ======== */
+/*
+  También copiamos la clase de botón principal de index.css
+  para usarla en nuestro botón de "Confirmar Registro".
+*/
+.btn {
+    display: inline-block;
+    background-color: var(--color-primario);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    
+    /* ¡Importante! Añadimos esto para el botón del form */
+    border: none; /* Quitamos el borde feo de los botones */
+    cursor: pointer; /* Cambia el mouse a una manita */
+    font-size: 1em; /* Asegura que el texto sea legible */
+    
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--color-acento);
+    color: var(--color-texto);
+    transform: scale(1.05);
+}
+
+
+/* ======== ESTILOS NUEVOS: PÁGINA DE REGISTRO ======== */
+
+/* Título de la página (similar al Hero del index) */
+.hero-registro {
+    background-color: var(--color-fondo-seccion);
+    padding: 40px 0;
+    text-align: center;
+}
+
+.hero-registro h1 {
+    color: var(--color-primario);
+    margin-top: 0;
+}
+
+/* Esta es la sección que envuelve el formulario */
+.formulario-seccion {
+    padding: 40px 0;
+}
+
+/*
+  Este es el contenedor principal del formulario.
+  Le damos un ancho máximo más pequeño para que no
+  sea demasiado ancho en pantallas grandes.
+*/
+.formulario-registro {
+    max-width: 700px; /* Más angosto que el .container */
+    margin: 0 auto; /* Centrado */
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.formulario-registro h2 {
+    color: var(--color-primario);
+    border-bottom: 2px solid var(--color-fondo-seccion);
+    padding-bottom: 10px;
+}
+
+/*
+  Este es el estilo para el "grupo" (etiqueta + campo)
+*/
+.form-group {
+    margin-bottom: 20px; /* Espacio entre cada campo */
+}
+
+.form-group label {
+    display: block; /* Hace que la etiqueta esté arriba del campo */
+    font-weight: bold;
+    margin-bottom: 8px; /* Espacio entre etiqueta y campo */
+}
+
+/*
+  Estilo para TODOS los campos (input de texto, email, y select)
+  Esto nos da una apariencia uniforme.
+*/
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group select {
+    width: 100%; /* Ocupa todo el ancho disponible */
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em; /* Mismo tamaño de fuente que el resto */
+    font-family: var(--fuente-principal);
+}
+
+/* Estilo para el botón de "submit" 
+  (Le pusimos la clase .btn, pero podemos centrarlo)
+*/
+.form-group .btn {
+    width: 100%; /* Hacemos que el botón ocupe todo el ancho */
+}
+
+
+/* ======== PIE DE PÁGINA (FOOTER) ======== */
+/*
+  Copiamos y pegamos esto desde index.css.
+  Estilos idénticos para consistencia.
+*/
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+    background-color: var(--color-fondo-seccion);
+    color: #888;
+    font-size: 0.9em;
+}

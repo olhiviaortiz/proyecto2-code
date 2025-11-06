@@ -1,0 +1,77 @@
+.titulo_curso{
+    margin-left: 73%;
+    margin-top:-1%;
+}
+
+.diseño_sostenible2{
+    background-image: url(../img/ilumicion.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.agilidad{
+    background-image: url(../img/agilidad.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.proposito{
+    background-image: url(../img/Proposito.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.accesibilidad{
+    background-image: url(../img/Accesibilidad.jpg);
+    background-repeat: no-repeat;
+    background-size: 132%;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.experiencias{
+    background-image: url(../img/experiencias.jpg);
+    background-repeat: no-repeat;
+    background-size: 132%;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.tendencias{
+    background-image: url(../img/tendencias.jpg);
+    background-repeat: no-repeat;
+    background-size: 132%;
+    background-position: center;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}
+
+.etica{
+    background-image: url(../img/etica.jpg);
+    background-repeat: no-repeat;
+    background-size: 135%;
+    background-position: center;
+    height: 250px;
+    width: 29.7%;
+    position: relative;
+    border-top-left-radius: 33%;
+}

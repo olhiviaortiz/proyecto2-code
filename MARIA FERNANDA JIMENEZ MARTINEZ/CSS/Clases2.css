@@ -1,0 +1,214 @@
+.col-menu{
+    display: flex;
+    justify-content: left;
+    
+}
+
+.button-size{
+    padding: 2%;
+    border: 3px solid transparent;
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+a:active,a{
+    text-decoration:none !important;
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+
+}
+
+.button-hover:hover{
+    border: 3px solid;
+    color: #fff3ef;;
+    
+}
+.Destacados{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 24px;
+    color: #1f448a;
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top:2%;
+}
+.slogan-barra{
+    text-decoration:none !important;
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    margin-top: .8%;
+    margin-left: 8%;
+    margin-right: 5%;
+    
+}
+
+.Titulos{
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 64px;
+    margin-top: .8%;
+    margin-left: 38%;
+    margin-right: 38%;
+    margin-bottom: -1%;
+}
+.Subtitulos{
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 36px;
+    margin-left: 47%;
+    margin-right: 47%; 
+    margin-top: .1%; 
+    margin-bottom: .2%;
+}
+.Corrido{
+    color:#1f448a;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px; 
+    margin-left: 35%;
+    margin-right: 35%; 
+    margin-top: -1.5%; 
+    text-align: center;
+}
+
+/* ==== ESTILOS GENERALES ==== */
+body {
+  font-family: 'Poppins', sans-serif; /* Aplicamos la fuente */
+  margin: 0;
+  padding: 0;
+  background-color: white;
+  color: black;
+  text-align: center; /* Centra los textos */
+}
+
+/* ==== TÍTULO Y DESCRIPCIÓN ==== */
+.ponencias h2 {
+  margin-top: 40px;
+  font-size: 28px;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.ponencias p {
+  color: #333;
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  font-size: 16px;
+}
+
+/* ==== CONTENEDOR PRINCIPAL ==== */
+.contenedor-cards {
+  display: flex; 
+  flex-wrap: wrap; 
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  margin: 0 auto;
+  width: 80%;
+  height: auto;
+  gap: 20px; 
+}
+
+/* ==== ESTILOS DE LAS CARDS ==== */
+.card {
+  background-color: #d3d3d3;
+  width: 250px;
+  height: 180px;
+  border-radius: 25px;
+  padding: 20px;
+  position: relative; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  margin: 15px; 
+  animation: aparecer 0.8s ease forwards;
+  opacity: 0; 
+  background-image: url("../IMAGENES\ /cursos4-imagen.jpg"); /* ruta de la imagen */
+  background-size: cover;   /* para que la imagen ocupe todo el fondo */
+  background-position: center; /* centrada */
+}
+
+/* ==== ANIMACIÓN DE APARICIÓN ==== */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==== EFECTO AL PASAR EL MOUSE ==== */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ==== TÍTULOS DE CADA CARD ==== */
+.TITULO-PONENCIAS {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1f448a;
+}
+
+/* ==== DESCRIPCIÓN DE CADA CARD ==== */
+.CONTENIDO {
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 15px;
+  color: #1f448a;
+}
+
+/* ==== BOTÓN ==== */
+.card button {
+   background-color:#fff3e7 ;
+  border: 1px solid #fff3e7;
+  padding: 5px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #1f448a;
+}
+
+/* ==== EFECTO EN EL BOTÓN ==== */
+.card button:hover {
+    background-color: #C1D82E;
+    color: white;
+}
+
+.REGISTRO{
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 40px;
+  color: #1f448a;
+  margin-left: 33%;
+  margin-right: 35%;
+  margin-top: .5%;
+  text-align: center;
+}
+
+

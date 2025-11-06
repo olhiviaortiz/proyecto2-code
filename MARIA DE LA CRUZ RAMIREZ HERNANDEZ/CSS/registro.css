@@ -1,0 +1,221 @@
+/* FUENTE Y BODY */
+body {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    background-color: #fafafa;
+    color: #333;
+    background-image: url(./IMAGENES/conferencia.jpg);
+    background-size: cover;        /* ajusta la imagen a toda la pantalla */
+    background-position: center;   /* centra la imagen */
+    background-repeat: no-repeat;
+}
+
+/* ENLACES */
+a {
+    text-decoration: none;
+    color: darkred;
+}
+
+/* MENÚ SUPERIOR */
+.menu {
+    display: flex;
+    justify-content: flex-end;
+    background-color: white;
+    box-shadow: 0 4px 28px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    position: relative;
+    z-index: 10;
+}
+
+.button-menu {
+    padding: 10px 20px;
+    font-weight: bold;
+    color: darkred;
+    transition: all 0.3s ease;
+}
+
+.button-menu:hover {
+    background-color: darkred;
+}
+
+.button-menu:hover a {
+    color: white;
+}
+
+.button-menu.activo a {
+    color: white;
+}
+
+.button-menu.activo {
+    background-color: darkred;
+}
+
+/* LOGO */
+.logo {
+    background-repeat: no-repeat;
+    position: absolute;
+    z-index: 20;
+    height: 25px;
+    left: 2%;
+    top: 2%;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-principal {
+    display: flex;
+    height: 100vh;
+}
+
+/* LADO IZQUIERDO */
+.lado-izquierdo {
+    flex: 1;
+    background-image: url("https://images.unsplash.com/photo-1611162617213-7b8da062f9b1?auto=format&fit=crop&w=1400&q=80");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.lado-izquierdo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgb(91, 0, 0);
+}
+
+.texto-lateral {
+    position: relative;
+    z-index: 2;
+}
+
+.texto-lateral h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.texto-lateral p {
+    font-size: 1rem;
+}
+
+/* LADO DERECHO */
+.contenedor-derecha {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* FORMULARIO DE REGISTRO */
+.registro {
+    text-align: center;
+    width: 380px;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.icono img {
+    width: 50px;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    color: #7a7a7a;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+/* CAMPOS DEL FORMULARIO */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+}
+
+.campo label {
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.campo input,
+.campo select {
+    padding: 0.7rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    width: 100%;
+    transition: border 0.2s ease;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #470000;
+}
+
+/* BOTONES */
+.botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+button {
+    padding: 0.7rem 1.4rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.limpiar {
+    background-color: #eee;
+    color: #333;
+}
+
+.limpiar:hover {
+    background-color: #ddd;
+}
+
+.registrar {
+    background: linear-gradient(90deg, #bc0000, #310000);
+    color: white;
+}
+
+.registrar:hover {
+    opacity: 0.9;
+}
+
+/* CONTACTO */
+.contacto {
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+}
+
+.contacto a {
+    color: #380000;
+}
+
+.contacto a:hover {
+    text-decoration: underline;
+}
+
+.contenedor-principal {
+    display: flex;
+    height: calc(100vh - 30px); /* resta el alto del menú */
+    margin-top: 70px; /* ajusta según el tamaño de tu menú */
+}

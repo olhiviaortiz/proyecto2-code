@@ -1,0 +1,219 @@
+.titulo_ecoinovacion{
+    margin-left: 54%;
+    margin-top:-1%;
+}
+
+.titulo_comunicacion{
+    margin-left: 31%;
+    margin-top:-1%;
+}
+
+.titulo_accesibilidad{
+    margin-left: 53%;
+    margin-top:-1%;
+}
+
+.titulo_agilidad{
+    margin-left: 28%;
+    margin-top:-1%;
+}
+
+.titulo_empaque{
+    margin-left: 36%;
+    margin-top:-1%;
+}
+
+.titulo_critico{
+    margin-left: 51%;
+    margin-top:-1%;
+}
+
+.titulo_proposito{
+    margin-left: 29%;
+    margin-top:-1%;
+}
+
+.titulo_metodologia{
+    margin-left: 54%;
+    margin-top:-1%;
+}
+
+.titulo_impacto{
+    margin-left: 69%;
+    margin-top:-1%;
+}
+
+.titulo_experiencias{
+    margin-left: 23%;
+    margin-top:-1%;
+}
+
+.titulo_tendencias{
+    margin-left: 60%;
+    margin-top:-1%;
+}
+
+.titulo_etica{
+    margin-left: 40%;
+    margin-top:-1%;
+}
+
+.descripcion{
+    margin-left: 8%;
+    margin-right: 8%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    text-align: justify;
+}
+
+.img_div{
+    margin-top: -2%;
+    margin-right:8%;
+    margin-left: 8%;
+    margin-bottom: 0%;
+    padding-top: 0%;
+    padding-bottom: 0%;
+}
+
+.img_ecoinovacion{
+    background-image: url(../img/Ecoinovacion.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_comunicacion{
+    background-image: url(../img/comunicacion.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_empaque{
+    background-image: url(../img/empaques.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_critico{
+    background-image: url(../img/Critico.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_metodologia{
+    background-image: url(../img/Metodologia.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_impacto{
+    background-image: url(../img/Impacto.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_agilidad{
+    background-image: url(../img/agilidad.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_proposito{
+    background-image: url(../img/Proposito.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_accesibilidad{
+    background-image: url(../img/Accesibilidad.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_experiencias{
+    background-image: url(../img/experiencias.jpg);
+    background-repeat: no-repeat;
+    background-size: 104%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_tendencias{
+    background-image: url(../img/tendencias.jpg);
+    background-repeat: no-repeat;
+    background-size: 104%;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.img_etica{
+    background-image: url(../img/etica.jpg);
+    background-repeat: no-repeat;
+    background-size: 104%;
+    background-position: center;
+    height: 270px;
+    border-top-left-radius:9em ;
+}
+
+.registrarse{
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px; 
+    background-color: #ABD857;
+    padding: 1%;
+    text-align: center;
+    margin-top: 5%;
+    margin-left: 44%;
+    margin-right: 44%;
+    margin-bottom: 5%;
+        a{
+        color: white !important;
+    }
+    }
+
+.registrarse:hover{
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px; 
+    background-color: #90F5D2;
+    padding: 1%;
+    text-align: center;
+    margin-top: 5%;
+    margin-left: 44%;
+    margin-right: 44%;
+    margin-bottom: 5%;
+        a{
+        color: white !important;
+    }
+    }

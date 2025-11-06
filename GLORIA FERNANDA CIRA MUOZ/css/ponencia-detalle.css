@@ -1,0 +1,293 @@
+.col{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+a:active, a{
+    text-decoration: none;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 13pt;
+}
+
+.estilo-barra{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #DE0962;
+    height: 68px;
+}
+
+.estilo-barra > div:first-child {
+    position: absolute;
+    left: 40px;
+    font-size: 40px;
+    color: white;
+    font-weight: 700;
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    left: 40px;
+    gap: 10px; 
+}
+
+.logo-interdiseño {
+    background-image: url(../imagenes/logo-interdiseño.png);
+    width: 40px;
+    height: 50px;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.button-size{
+    padding: 8px 35px;
+    background-color: #B9D440;
+    border-radius: 0px;
+    margin: 0 6px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-hover:hover{
+    border: 1px solid;
+    border-color: white;
+}
+
+.sombras{
+    box-shadow: 7px 7px 7px #797575;
+}
+
+.titulos{
+    font-family: "Judson", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 53px;
+    color: white;
+}
+
+h3{
+    font-family: "Judson", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 53px;
+    color: black;
+    margin-top: -30px;
+    margin-bottom: 40px;
+}
+
+.destacado-contenedor{
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    width: 100%;
+}
+
+.imagen-detalle-metaverso{
+    background-image: url(../imagenes/imagen-ponencia-metaverso-detalle.jpg);
+    width: 500px;
+    height: 714px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 66px;
+    margin-left: 330px;
+    border-radius: 20px;
+    background-position-x: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.imagen-detalle-huella-humana{
+    background-image: url(../imagenes/imagen-ponencia-manos.jpg);
+    width: 500px;
+    height: 714px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 66px;
+    margin-left: 330px;
+    border-radius: 20px;
+    background-position: center; 
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.imagen-detalle-control-ia{
+    background-image: url(../imagenes/imagen-ponencia-robots.jpg);
+    width: 500px;
+    height: 714px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 66px;
+    margin-left: 330px;
+    border-radius: 20px;
+    background-position-x: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.imagen-detalle-storyboard{
+    background-image: url(../imagenes/imagen-ponencia-storyboard.jpg);
+    width: 500px;
+    height: 714px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 66px;
+    margin-left: 330px;
+    border-radius: 20px;
+    background-position-x: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.imagen-detalle-cultura{
+    background-image: url(../imagenes/imagen-ponencia-identidad.jpg);
+    width: 500px;
+    height: 714px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 66px;
+    margin-left: 330px;
+    border-radius: 20px;
+    background-position-x: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.imagen-detalle-ia{
+    background-image: url(../imagenes/imagen-ponencia-ia.jpg);
+    width: 500px;
+    height: 714px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 66px;
+    margin-left: 330px;
+    border-radius: 20px;
+    background-position-x: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.imagen-detalle-publicidad{
+    background-image: url(../imagenes/imagen-ponencia-publicidad.webp);
+    width: 500px;
+    height: 714px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 66px;
+    margin-left: 330px;
+    border-radius: 20px;
+    background-position-x: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.imagen-detalle-historia{
+    background-image: url(../imagenes/imagen-ponencia-historia.jpeg);
+    width: 500px;
+    height: 714px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 66px;
+    margin-left: 330px;
+    border-radius: 20px;
+    background-position-x: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.col-registro{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 625px;
+}
+
+h2{
+    color: rgb(0, 0, 0);
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 20pt;
+    text-align: center;
+    margin-top: 0px;
+}
+
+
+.description{
+    font-family: "Actor", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    color: black;
+    text-align: center;
+}
+
+p{
+    color: rgb(0, 0, 0);
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 13pt;
+    margin-left: 25px;
+    width: 275px;
+    margin-top: 20px;
+}
+
+.botones-finales {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    height: 27px;
+    width: 112px;
+    text-align: center;
+    position: relative;
+    bottom: -48px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    color: white;
+    padding-top: 8px;
+    border-radius: 14px;
+}
+
+.siguiente {
+    background-color: #DE0962;
+}
+
+.cancelar {
+    background-color: #B9D440;
+}
+
+.btn:hover {
+    opacity: 0.85;
+    transform: scale(1.08);
+}
+
+.col2{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 50px;
+}
+
+.estilo-barra2{
+    background-color: #F4DDE7;
+    width: 570px;
+    height: 150px;
+    margin-bottom: 40px;
+    text-align: left;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 60px;
+    padding-left: 53px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}

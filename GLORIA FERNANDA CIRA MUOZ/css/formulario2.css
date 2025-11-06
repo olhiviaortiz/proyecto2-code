@@ -1,0 +1,283 @@
+.col{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+a:active, a{
+    text-decoration: none;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 13pt;
+}
+
+.estilo-barra{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #DE0962;
+    height: 68px;
+}
+
+.estilo-barra > div:first-child {
+    position: absolute;
+    left: 40px;
+    font-size: 40px;
+    color: white;
+    font-weight: 700;
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    left: 40px;
+    gap: 10px;
+}
+
+.logo-interdiseño {
+    background-image: url(../imagenes/logo-interdiseño.png);
+    width: 40px;
+    height: 50px;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.button-size{
+    padding: 8px 35px;
+    background-color: #B9D440;
+    border-radius: 0px;
+    margin: 0 6px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-hover:hover{
+    border: 1px solid;
+    border-color: white;
+}
+
+.sombras{
+    box-shadow: 7px 7px 7px #797575;
+}
+
+.titulos{
+    font-family: "Judson", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 53px;
+    color: white;
+}
+
+.destacado-contenedor{
+    display: flex;
+    align-items: center;
+    gap: 351px;
+    width: 100%;
+}
+
+.col-registro{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    right: 15px;
+        margin-right: 333px;
+}
+
+.imagen-registro-ponencias{
+    background-image: url(../imagenes/registro-ponencias.jpg);
+    width: 720px;
+    height: 925px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    flex-shrink: 0;
+}
+
+h2{
+    color: rgb(0, 0, 0);
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 20pt;
+    text-align: center;
+}
+
+p{
+    color: rgb(0, 0, 0);
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20pt;
+}
+
+.texto{
+    color: rgb(0, 0, 0);
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15pt;
+}
+
+.botones-finales {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.btn {
+    padding: 12px 30px;
+    border-radius: 14px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 14pt;
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    height: 25px;
+    width: 112px;
+    padding: 1%;
+}
+
+.siguiente {
+    background-color: #DE0962;
+}
+
+.cancelar {
+    background-color: #B9D440;
+}
+
+.btn:hover {
+    opacity: 0.85;
+    transform: scale(1.08);
+}
+
+.registro-destacado-seleccion{
+    background-color: #B9D440;
+    height: 85px;
+    width: 150px;
+    border-bottom-right-radius: 40px;
+    border-top-right-radius: 40px;
+    display: flex;
+    justify-content: center;
+    color: white;
+    margin-left: 720px;
+    margin-top: 30px;
+}
+
+.registro-destacado2{
+    background-color: #C0D954;
+    height: 85px;
+    width: 90px;
+    border-bottom-right-radius: 40px;
+    border-top-right-radius: 40px;
+    display: flex;
+    justify-content: center;
+    color: white;
+    margin-left: 720px;
+    margin-top: 30px;
+}
+
+.registro-destacado3{
+    background-color: #CEE17A;
+    height: 85px;
+    width: 90px;
+    border-bottom-right-radius: 40px;
+    border-top-right-radius: 40px;
+    display: flex;
+    justify-content: center;
+    color: white;
+    margin-left: 720px;
+    margin-top: 30px;
+}
+
+.registro-destacado4{
+    background-color: #DBE99F;
+    height: 85px;
+    width: 90px;
+    border-bottom-right-radius: 40px;
+    border-top-right-radius: 40px;
+    display: flex;
+    justify-content: center;
+    color: white;
+    margin-left: 720px;
+    margin-top: 30px;
+}
+
+.registro-destacado-seleccion:hover {
+    width: 150px;
+    background-color: #E97FAB;
+    box-shadow: 7px 7px 7px #9F9484;
+}
+
+.registro-destacado2:hover {
+    width: 150px;
+    background-color: #E97FAB;
+    box-shadow: 7px 7px 7px #9F9484;
+}
+
+.registro-destacado3:hover {
+    width: 150px;
+    background-color: #E97FAB;
+    box-shadow: 7px 7px 7px #9F9484;
+}
+
+.registro-destacado4:hover {
+    width: 150px;
+    background-color: #E97FAB;
+    box-shadow: 7px 7px 7px #9F9484;
+}
+
+input[type="radio"] {
+    accent-color: #DE0962;
+}
+
+label[for="matutino"]{
+    margin-right: 230px;
+    font-size: 15pt;
+    font-family: "Inter", sans-serif;
+}
+
+input:focus {
+    outline: 2px solid #DE0962;
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 60px;
+}
+
+.checkbox-grid label {
+    font-size: 15pt;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    align-items: center;
+    gap:8px;
+}
+
+textarea {
+    background-color: #F4DDE7;
+    border: none;
+    padding: 10px;
+    width: 480px;
+    height: 145px; 
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 12pt;
+    font-family: "Inter", sans-serif;
+    resize: vertical;
+}
+
+textarea:focus {
+    outline: 2px solid #DE0962;
+}

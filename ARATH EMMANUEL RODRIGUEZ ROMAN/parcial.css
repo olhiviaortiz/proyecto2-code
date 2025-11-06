@@ -1,0 +1,617 @@
+body{
+    margin:0;
+    padding: 0;
+    background-color: #F0FFE7;
+}
+.flex{
+    display: flex;
+}
+a:link, a{
+    text-decoration: none ;
+    color: #000000;
+}
+.col{
+    display: flex;
+    justify-content: center;
+}
+.menu{
+    background-color:#69FF0C;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 1420px;
+    position: sticky;
+    z-index: 1;
+}
+.botonesmenu{
+    padding: 2%;
+    border: 3px solid transparent;
+    
+}
+.botonesmenuhover:hover{
+    background-color: #B3FF85;
+    columns: #000000;
+}
+.imageninterdiseno{
+    background-image: url(./imgs-parcial/imageninterdiseno.png);
+    background-size: 100%;
+    width: 830px;
+    height: 919px;
+    position:absolute
+}
+.textointerdiseno{
+    position: absolute;
+    left: 100px;
+    top: 97px;
+    color: #F0FFE7;
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:500;
+    font-style: normal;
+    margin-bottom:0;
+    width: 615px;
+}
+.texto160{
+    font-family: "Gajraj One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 160px;
+    line-height: 170px;
+    margin-top: 0;
+    margin-bottom: 0;
+    color: #96FF55;
+}
+.textoregularverde{
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:300;
+    font-size: 14px;
+    color: #F0FFE7;
+}
+.textoregularcafe{
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:500;
+    font-size: 14px;
+    color: #340404;
+}
+.decorative{
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 70px;
+    margin-top: 0;
+    text-align: right;
+    line-height: 20px;
+    padding-right: 0;
+    margin-bottom: 70px;
+}
+.decorativepixel{
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    position: absolute;
+    color: #69FF0C;
+    text-align: right;
+    left: 80px;
+    top: 146px;
+}
+.decorativepixelbigger{
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    position: absolute;
+    color: #69FF0C;
+    text-align: right;
+    left: 175px;
+    top: 260px;
+}
+.registrate{
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:500;
+    font-style: normal;
+    text-align: center;
+    padding: 0;
+    border-radius: 10px;
+    border: #F0FFE7 1px solid !important;
+    width: 190px;
+    height: 65px;
+    position: absolute;
+    line-height: 65px;
+    left: 445px;
+    background-color: #F0FFE7;
+    margin-top: 50px;
+}
+.registratehover:hover{
+    background-color: #69FF0C;
+    color: #340404;
+}
+.cards{
+    display: flex;
+    row-gap: 68px;
+    justify-content:right;
+    flex-direction: column;
+    margin-left: 940px;
+    margin-top: 97px;
+    width: 400px;
+}
+.cardsize{
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: #000000;
+    position: relative;
+    box-shadow: 0px 2px 7px #000000;
+}
+.cardsizebigger{
+    width: 1200px;
+    height: 600px;
+    border-radius: 10px;
+    background-color: #000000;
+    position: relative;
+    box-shadow: 0px 2px 7px #000000;
+    left: 100px;
+    top: 60px;
+    margin-bottom: 100px;
+}
+.rounded{
+    border-top-left-radius: 10px !important;
+    border-bottom-left-radius:10px !important ;
+}
+.Narrativas{
+    background-image: url(./imgs-parcial/Narrativas.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 190px;
+    height:200px;
+    position: relative;
+    display: flex;
+}
+.Narrativasbigger{
+    background-image: url(./imgs-parcial/Narrativas.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 570px;
+    height:600px;
+    position: relative;
+    display: flex;
+}
+.delBoceto{
+    background-image: url(./imgs-parcial/delBoceto.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 190px;
+    height:200px;
+    position: relative;
+}
+.delBocetobigger{
+    background-image: url(./imgs-parcial/delBoceto.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 570px;
+    height:600px;
+    position: relative;
+}
+.Diseñoeditorial{
+background-image: url(./imgs-parcial/Diseñoeditorial.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 190px;
+    height:200px;
+    position: relative;
+}
+.Diseñoeditorialbigger{
+background-image: url(./imgs-parcial/Diseñoeditorial.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 570px;
+    height:600px;
+    position: relative;
+}
+.Identidadvisual{
+background-image: url(./imgs-parcial/Identidadvisual.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 190px;
+    height:200px;
+    position: relative;
+}
+.Identidadvisualbigger{
+background-image: url(./imgs-parcial/Identidadvisual.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 570px;
+    height:600px;
+    position: relative;
+}
+.Diseñoempaque{
+background-image: url(./imgs-parcial/Diseñoempaque.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 190px;
+    height:200px;
+    position: relative;
+}
+.Diseñoempaquebigger{
+background-image: url(./imgs-parcial/Diseñoempaque.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 570px;
+    height:600px;
+    position: relative;
+}
+.Impresióntextil{
+background-image: url(./imgs-parcial/Impresióntextil.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 190px;
+    height:200px;
+    position: relative;
+}
+.Impresióntextilbigger{
+background-image: url(./imgs-parcial/Impresióntextil.jpg);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 570px;
+    height:600px;
+    position: relative;
+}
+.Estrategias{
+background-image: url(./imgs-parcial/Estrategias.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 190px;
+height:200px;
+position: relative;
+}
+.Estrategiasbigger{
+background-image: url(./imgs-parcial/Estrategias.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 570px;
+height:600px;
+position: relative;
+}
+.Entrar{
+background-image: url(./imgs-parcial/Entrar-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 190px;
+height:200px;
+position: relative;
+}
+.Entrarbigger{
+background-image: url(./imgs-parcial/Entrar-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 570px;
+height:600px;
+position: relative;
+}
+.Marca{
+background-image: url(./imgs-parcial/Marca-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 190px;
+height:200px;
+position: relative;
+}
+.Marcabigger{
+background-image: url(./imgs-parcial/Marca-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 570px;
+height:600px;
+position: relative;
+}
+.Trabajar{
+background-image: url(./imgs-parcial/Trabajar-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 190px;
+height:200px;
+position: relative;
+}
+.Trabajarbigger{
+background-image: url(./imgs-parcial/Trabajar-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 570px;
+height:600px;
+position: relative;
+}
+.Desarrolla{
+background-image: url(./imgs-parcial/Desarrolla-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 190px;
+height:200px;
+position: relative;
+}
+.Desarrollabigger{
+background-image: url(./imgs-parcial/Desarrolla-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 570px;
+height:600px;
+position: relative;
+}
+.Tuespecialidad{
+background-image: url(./imgs-parcial/Tuespecialidad-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 190px;
+height:200px;
+position: relative;
+}
+.Tuespecialidadbigger{
+background-image: url(./imgs-parcial/Tuespecialidad-01.jpg);
+background-size: 110%;
+background-repeat: no-repeat;
+background-position: center;
+width: 570px;
+height:600px;
+position: relative;
+}
+.titulocards{
+    position: absolute;
+    padding-left: 210px;
+    color: #96FF55;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    width: 170px;
+    line-height: 16px;
+}
+.titulocardsbigger{
+    position: absolute;
+    padding-left: 600px;
+    color: #96FF55;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    width: 530px;
+    line-height: 44px;
+}
+.titulocardsmaller{
+    position: absolute;
+    padding-left: 210px;
+    color: #96FF55;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    width: 170px;
+    line-height: 16px;
+}
+.descripcioncards{
+    position: absolute;
+    padding-left: 210px;
+    width: 170px;
+    margin-top: 88px;
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:300;
+    font-size: 10px;
+    color: #F0FFE7;
+}
+.descripcioncardsbigger{
+    position: absolute;
+    padding-left: 600px;
+    width: 500px;
+    margin-top: 240px;
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-size: 40px;
+    color: #F0FFE7;
+}
+.curso{
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    border-radius: 10px;
+    border: #F0FFE7 1px solid !important;
+    position: absolute;
+    background-color: #F0FFE7;
+    width: 76px;
+    height: 28px;
+    margin-left: 300px;
+    margin-top: 156px;
+    font-size: 12px;
+    line-height: 28px;
+}
+.cursobigger{
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    border-radius: 10px;
+    border: #F0FFE7 1px solid !important;
+    position: absolute;
+    background-color: #F0FFE7;
+    width: 140px;
+    height: 40px;
+    margin-left: 1000px;
+    margin-top: 520px;
+    font-size: 12px;
+    line-height: 40px
+}
+.cursohover:hover{
+    background-color: #69FF0C;
+}
+.enviar{
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    border-radius: 10px;
+    border: #340404 1px solid !important;
+    position: absolute;
+    background-color: #725050;
+    color: #ffffff;
+    width: 76px;
+    height: 28px;
+    margin-left: 0px;
+    margin-top: 100px;
+    font-size: 12px;
+    
+}
+.enviarhover:hover{
+    background-color: #69FF0C;
+    color: #000000;
+}
+.card-link{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 158px;
+}
+.imagencursos{
+    background-image: url(./imgs-parcial/imagencursos.jpg);
+    background-size: 100%;
+    width: 1420px;
+    height: 218px;
+    position:absolute
+}
+.imagenponencias{
+    background-image: url(./imgs-parcial/imagenponencias-02.jpg);
+    background-size: 100%;
+    width: 1420px;
+    height: 218px;
+    position:absolute
+}
+.textosubtitulo{
+        font-family: "Gajraj One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 80px;
+    line-height: 84px;
+    margin-top: 48px;
+    margin-bottom: 0;
+    color: #96FF55;
+    text-align: center;
+}
+.textosubtitulobrown{
+        font-family: "Gajraj One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 80px;
+    line-height: 84px;
+    margin-top: 48px;
+    margin-bottom: 0;
+    color: #340404;
+    text-align: center;
+}
+.uaapromo{
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    margin: 0;
+    text-align: center;
+    line-height: 1;
+    color: #F0FFE7;
+}
+.uaapromogreener{
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    margin: 0;
+    text-align: center;
+    line-height: 1;
+    color: #725050;
+}
+.cardsleft{
+    display: flex;
+    row-gap: 68px;
+    justify-content: right;
+    flex-direction: column;
+    width: 400px;
+    padding-bottom: 100px;
+    position: absolute;
+    top: 467px;
+    left: 100px;
+}
+.cardsmiddle{
+    display: flex;
+    row-gap: 68px;
+    justify-content: right;
+    flex-direction: column;
+    width: 400px;
+    padding-bottom: 100px;
+    position: absolute;
+    top: 0px;
+    left: 420px;
+}
+.cardsright{
+    display: flex;
+    row-gap: 68px;
+    justify-content: right;
+    flex-direction: column;
+    width: 400px;
+    padding-bottom: 100px;
+    position: absolute;
+    top: 0px;
+    left: 420px;
+}
+.meses{
+    position: absolute;
+    display: flex;
+    top: 380px;
+    left: 220px;
+    gap: 290px;
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    color: #340404;
+}
+.cuadroformulario{
+    background-color: #B3FF85;
+    border: transparent;
+    padding: 12px;
+    border-radius: 10px;
+    width: 410px;
+}
+.posicionformulario{
+    position: absolute;
+    left: 484px;
+    top: 300px;
+    padding-bottom: 200px;
+}

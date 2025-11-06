@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8"><!--Idioma del navegador-->
+        <link rel="stylesheet" href="./css/registro.css">
+        <!--FUENTES-->
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!--FUENTES-->
+    </head>
+    <body>
+        <!--MENU-->
+        <div class="col estilo">
+            <a class="imga lugar" href="./inicio.html"><img src="./recursosimg/logointer.svg" alt=""></a>
+            <div class="imga place"> <img src="./recursosimg/logouaa.svg" alt=""></div>
+            <div class="topb">
+                <a href="./cursos.html">Cursos</a>
+            </div>
+            <div class="lin"></div>
+            <div class="topb">
+                <a href="./ponencias.html">Ponencias</a>
+            </div>
+            <a href="./registro.html"><button class="botar">Registrarme</button></a>
+        </div>
+    <div class="col">
+        <div class="bk">
+           <div class="logo"></div>
+        </div>
+        <!--formato-->
+        <div class="espacio diii">
+        <form action="">
+            <h1>Registro</h1>
+            <div class="colf">
+                <div>
+                    <label for="fname">Nombre Completo:</label><br>
+                    <input class="pinksl" type="text" id="fname" name="fname" placeholder="Ana María Dueñas"><br>
+                </div>
+                <div class="wr">
+                    <label for="id">ID:</label><br>
+                    <input class="pinkp" type="tel" id="id" name="id" pattern="[0-9]{6}" placeholder="010203">
+                </div>
+            </div>
+        <!--primera fila-->
+            <div class="colf diii">
+                <div>
+                    <label for="carrera">Carrera:</label><br>
+                    <input class="pinksl" type="text" id="carrera" name="carrera" placeholder="Diseño de modas"><br>
+                </div>
+                <div class="wr">
+                    <label for="semestre">Semestre:</label><br>
+                    <input class="pinkp" type="tel" id="semestre" name="semestre" pattern="[0-9]{1}" placeholder="01">
+                </div>
+            </div>
+        <!--segunda fila-->
+            <div class="diii">
+                <label for="email">Correo Institucional:</label><br>
+                <input class="lpink" type="email" id="email" name="email" placeholder="al010203@edu.uaa.mx">
+            </div>
+        <!--tercera fila-->
+            <div class="diii">
+                <label for="telefono">Teléfono:</label><br>
+                <input class="lpink" type="tel" id="telefono" name="telefono" pattern="[0-9]{3}-[0-9]{3}-[0-9]{2}-[0-9]{2}" placeholder="449-000-00-00">
+            </div>
+        <!--cuarta fila-->
+            <div class="diii">
+                <label for="ponencias">Ponencias destacadas:</label>
+                <select class="lblue selector" id="ponencias" name="ponencias">
+                    <option value="" disabled selected>Selecciona una ponencia</option>
+                    <option value="futuro-diseno">El futuro del diseño interactivo</option>
+                    <option value="diseno-emocional">Diseño emocional: conectar con el usuario desde la empatía</option>
+                    <option value="tendencias-2025">Tendencias visuales 2025</option>
+                    <option value="narrativas-visuales">Narrativas visuales en el entorno digital</option>
+                    <option value="diseno-responsable">Diseño responsable: ética y sostenibilidad</option>
+                    <option value="creatividad-sin-limites">Creatividad sin límites: procesos para innovar</option>
+                </select>
+            </div>
+        <!--quinta fila-->
+            <div class="diii">
+                <label for="cursos">Cursos especializados:</label>
+                <select class="lblue selector" id="cursos" name="cursos">
+                    <option value="" disabled selected>Selecciona un curso</option>
+                    <option value="uxui">Diseño UX/UI desde cero</option>
+                    <option value="tipografia-branding">Tipografía aplicada al branding</option>
+                    <option value="ilustracion-digital">Ilustración digital avanzada</option>
+                    <option value="motion-graphics">Motion Graphics para redes sociales</option>
+                    <option value="gestion-creativa">Gestión creativa de proyectos de diseño</option>
+                    <option value="diseno-editorial">Diseño editorial contemporáneo</option>
+                </select>
+            </div>
+    <!--boton dentro del forms-->
+                    <input class="ver" type="reset" value="Reset">
+        </div>
+        </form>
+        <div class="reggg">
+                    <a href="./inicio.html"><button class="reg">Registrarme</button></a>
+        </div>
+    </div>
+
+
+
+
+
+
+    </body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html> 
+    <head> 
+        <meta charset="UTF-8"> <!--IDIOMA DEL CONTENIDO-->
+        <link rel="stylesheet" href="./css/formulario.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+        <link href="https://fonts.googleapis.com/css2?family=Judson:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body> 
+        <!--INICIA PLECA Y MENÚ -->
+        <div class="col estilo-barra titulos"> 
+            <div class="logo-titulo">
+                <div class="logo-interdiseño"></div>
+                <div>
+                    INTERDISEÑO
+                </div>
+            </div>
+            <div class="button-size boton-hover"> 
+                <a href="./segundo-parcial.html">INICIO</a>
+            </div>
+            <div class="button-size boton-hover">
+                <a href="./registro.html">REGISTRO</a>
+            </div>
+            <div class="button-size boton-hover">
+                <a href="./ponencias.html">PONENCIAS</a>
+            </div>
+            <div class="button-size boton-hover"> 
+                <a href="./cursos.html">CURSOS</a>
+            </div>
+        </div>
+        <!--TERMINA PLECA Y MENÚ -->
+
+        <!--INICIA FORMULARIO DE DATOS --> 
+        <div class="destacado-contenedor">
+            <div class="imagen-registro-datos">
+                <a href="./registro.html" class="registro-destacado-seleccion"></a>
+                <a href="./registro2.html" class="registro-destacado2"></a>
+                <a href="./registro3.html" class="registro-destacado3"></a>
+                <a href="./registro4.html" class="registro-destacado4"></a>
+            </div>
+
+            <div class="col-registro texto">
+                <h2> TUS DATOS</h2>
+                <div>
+                <p>1. Proporciónanos tu nombre completo</p>
+                    <form action="/action_page.php">
+                        <label for="fname"></label>
+                        <input type="text" id="fname" name="fname">
+                    </form>
+                </div>
+
+                <div>
+                <p>2. Es importante tener como contactarnos contigo, comparte con nosotros tu e-mail</p>
+                    <form action="/action_page.php">
+                        <label for="email"></label>
+                        <input type="email" id="email" name="email">
+                    </form>
+                </div>
+
+                <div>
+                <p>3. ¿Qué semestre cursas actualmente?</p>
+                    <form action="/action_page.php">
+                        <label for="quantity">Coloca el dato en número:</label>
+                        <input type="number" id="quantity" name="quantity" min="1" max="100">
+                    </form>
+                </div>
+
+                <div>
+                <p>4. ¿En qué turno te encuentras?</p>
+                    <form action="/action_page.php">
+                        <input type="radio" id="matutino" name="turno" value="matutino">
+                        <label for="matutino">Matutino</label>
+                        <input type="radio" id="vespertino" name="turno" value="vespertino">
+                        <label for="vespertino">Vespertino</label>
+                    </form>
+                </div>
+
+                <div>
+                <p>5. ¿Qué carrera estas estudiando?</p>
+                    <form action="/action_page.php">
+                        <label for="study"></label>
+                        <input type="study" id="study" name="study">
+                    </form>
+                </div>
+
+                <div class="botones-finales">
+                    <a href="./registro2.html" class="btn siguiente">Siguiente</a>
+                    <a href="./segundo-parcial.html" class="btn cancelar">Cancelar</a>
+                </div>
+            </div>
+
+        </div>
+        <!--TERMINA FORMULARIO DE DATOS -->
+    </body>
+
+    

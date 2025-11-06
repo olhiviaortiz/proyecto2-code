@@ -1,0 +1,551 @@
+.col{
+    display: flex;
+    justify-content: center;
+}
+
+body {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 300px; 
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  filter: brightness(0.8); 
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  position: relative;
+  z-index: 2; /* más alto que la imagen */
+  background-color: #22487A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  padding-top: 1.4%;
+  padding-bottom: 1.4%;
+  margin: 0;
+  padding: 10px 50px; /* ajusta según necesites */
+  top: 0;
+  width: 93%;
+  z-index: 1000;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.button-size{
+    padding: 2%;
+    border: 1px solid transparent;
+}
+
+.boton-hover:hover{
+    border: 1px solid;
+    border-color: white;
+}
+
+.solo-borde-derecho {
+  border: none;               
+  border-right: 2px solid white; 
+  padding: 8px;              
+  outline: none;             
+  background-color: none;     
+  color: white;          
+}
+
+.menu-item {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0 20px;          
+  display: flex;
+  align-items: center;       
+  height: 100%;              
+}
+
+/* Ajustes del logo */
+.logo img {
+  height: 50px;
+  width: auto;
+  display: block;
+  margin-right: 650px;
+}
+
+.titulo-principal {
+  color: #2b4c80;
+  font-size: 30px;
+  text-align: left;
+  letter-spacing: 2px;
+}
+
+.titulo-cursos{
+  color: #000;
+  font-size: 30px;
+  text-align: left;
+  letter-spacing: 2px;
+  font-family: "Jaro", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 55px;
+  margin-top: 0%;
+  margin-bottom: 0%;
+}
+
+.texto-light {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 300; /* Light */
+  color: #000;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Mantiene el menú fijo arriba */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: white; /* o el color que uses */
+  z-index: 1000;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+main {
+  margin-top: 15px; /* altura de navegador */
+  margin-bottom: 15px;
+}
+
+
+  <!-- Contenido principal ¡-->
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f2f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  width: 300px;
+  background-color: #9FB0C7;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.card-content h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #1B305B;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.card-content button {
+  background-color: #1B305B;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card-content button:hover {
+  background-color: #1B305B;
+}
+
+
+.texto-light {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 300; /* Light */
+  color: #FFFF;
+  font-size: 16px;
+  line-height: 1.6;
+  padding-top: 0px;
+}
+
+.card-content h3 {
+  margin: 0 0 0px;
+  font-size: 20px;
+  color: #1B305B;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 700; /* Bold */
+}
+
+.card-content p {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 300; /* Light */
+  font-size: 14px;
+  color: #FFF;
+  margin-bottom: 20px;
+}
+
+.card-content .fecha {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #1B305B;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.card-content .fecha span {
+  font-weight: 300; /* Light para el número */
+  color: #FFF;
+}
+
+.card-content button {
+  background-color: #2b4c80;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Montserrat Alternates', sans-serif; /* ← aquí */
+  letter-spacing: 0.5px; /* opcional, mejora la lectura */
+}
+
+.card-container {
+  display: flex;
+  justify-content: center; /* centra el grupo de cards */
+  align-items: flex-start;
+  gap: 30px; /* espacio entre cards */
+  padding: 40px;
+}
+
+.presentacion {
+    width: 100%;
+  padding: 0px 30px;   /* agrega espacio interior */
+  background-color: white;
+  color: #1a1a1a;
+  box-sizing: border-box;
+}
+
+.presentacion p {
+  width: 100%;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  text-align: justify;
+  font-weight: 300;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center; /* centra las cards */
+  gap: 30px;
+  flex-wrap: wrap; /* baja las cards si no caben */
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== BOTÓN "IR A REGISTRO" ===== */
+.registro-boton {
+  display: flex;
+  justify-content: center;
+  width: 100%;      
+  margin: 50px 0;
+
+}
+
+.btn-registro {
+  display: inline-block;
+  background-color: transparent;
+  color: #3F628F;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  border: 3px solid #000000;
+  float: none;
+  margin: 0; 
+}
+
+.btn-registro:hover {
+  background-color: #001f4a;
+  color: #fff;
+}
+
+/* --- Modal --- */
+.modal {
+  display: none; /* oculto al inicio */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* fondo oscuro */
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-contenido {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 30px 40px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  font-family: 'Montserrat Alternates', sans-serif;
+}
+
+.modal-contenido h2 {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 700;
+  color: #3F628F;
+  margin-bottom: 10px;
+}
+
+.modal-contenido p {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.modal-contenido button {
+  font-family: 'Montserrat Alternates', sans-serif;
+  background-color: #3F628F;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.modal-contenido button:hover {
+  background-color: #001f4a;
+}
+
+/* ===== Hoja de regsitro ===== */
+/* Anchos personalizados */
+
+.input-largo {
+  width: 70%; /* ideal para nombre o correo */
+}
+
+.input-mediano {
+  width: 50%; /* ideal para selects o campos intermedios */
+}
+
+.input-corto {
+  width: 10%; /* ideal para edad, código postal, etc. */
+} 
+
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin-top: 40px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+h1 span {
+  font-weight: 900;
+}
+
+form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+  align-items: flex-start;
+}
+
+label {
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-align: left;
+  display: block;
+  margin-bottom: 0.4rem;
+  margin-left: 15%;
+}
+
+input,
+select {
+  background-color: #9ba8bb;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  color: #000;
+  width: 70%;
+  outline: none;
+  margin-left: 15%;
+}
+
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg fill='black' viewBox='0 0 24 24' width='20' height='20'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 20px;
+}
+
+.checkbox {
+  display: flex;               /* pone la bolita y el texto en la misma línea */
+  align-items: center;         /* los alinea verticalmente al centro */
+  gap: 30px;                   /* deja espacio entre la bolita y el texto */
+  margin-left: 15%;            /* igual alineación que tus otros campos */
+  width: 10%;                  /* controla el ancho total */
+  text-align: left;            /* mantiene el texto alineado a la izquierda */
+}
+
+.checkbox input {
+  flex-shrink: 0;              /* evita que la bolita se deforme o mueva */
+  width: 18px;
+  height: 18px;
+}
+
+.checkbox label {
+  line-height: 0;            /* mejora la lectura si el texto salta de línea */
+  word-wrap: break-word;       /* permite que el texto se ajuste correctamente */
+}
+.checkbox {
+  white-space: nowrap;
+}
+
+/* ===== TEXTO ENCIMA DE LA FOTO ===== */
+
+.foto-inicio {
+  position: relative;
+  width: 100%;
+  height: 550px; /* puedes ajustar según la altura de tu imagen */
+  overflow: hidden;
+}
+
+.imagen-inicio {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.texto-encima {
+  position: absolute;
+  top: 50%; /* centra verticalmente */
+  left: 50%; /* centra horizontalmente */
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.texto-encima h1 {
+  font-family: "Jaro", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  margin-top: 20%;
+}
+
+.texto-encima p {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 22px;
+  margin-top: 12px;
+  font-weight: 300;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.4);
+}
+
+
+.cursos-container {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center;
+  gap: 30px; 
+  margin: 50px auto;
+  max-width: 1200px; 
+}
+
+.card {
+  flex: 1 1 300px;
+  max-width: 350px;
+  background-color: #9FB0C7;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}

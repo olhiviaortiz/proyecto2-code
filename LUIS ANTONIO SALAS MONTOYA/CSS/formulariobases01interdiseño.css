@@ -1,0 +1,60 @@
+
+.lineabaseformulariorectangulo{
+  display: flex;
+  position: absolute;
+  font-family: montserrat;
+  width: 190px;
+  padding-left: 07%;
+
+}
+
+
+.textosdatos
+{
+  font-size: 20px;
+  font-weight: 600;
+  color: #6C0835;
+  font-family: montserrat;
+  margin-left: 07%;
+  margin-top: -03%;
+  
+
+}
+
+.xclase
+{
+  position: relative;
+ font-weight: 300;
+  color: #6C0835;
+  font-family:monospace;
+font-size: 40px;
+background-color:#ffa16200;
+border-color:  #ffa16200;
+left: 90%;
+padding-top: -10%;
+}
+
+.casillasllenar
+{
+  font-size: 20px;
+  font-family: montserrat;
+  margin-left:05%;
+  padding-bottom:04%;
+  padding-top:02%;
+  border-radius: 40px;
+}
+
+
+
+.rectanguloparatxtbase
+{
+  width: 530px;
+  height: 40px;
+  background-color: #ffa16281;
+  border-radius:20px;
+  border: 05px solid;
+  border-color: #ff8e43;
+  
+  
+
+   }

@@ -1,0 +1,163 @@
+body{
+    background-color: #F1E9DA;
+}
+a:link{
+    text-decoration: none;
+    display: inline-block;
+}
+.franja{
+    background-color: #541388;
+    opacity: 50%;
+    height: 50px;
+}
+.menu{
+    display: flex;
+    background-color: #D90368;
+    padding: 5px 20px 5px 20px;
+    margin: 2% 54% 5% 2%;
+    border-radius: 15px;
+    position: absolute;
+    top: 5px;
+    left: 30px;
+    align-items: center;
+    height: 50px;
+    width: 500px;
+}
+.menudiv{
+    padding-right: 25px;
+    padding-left: 25px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    
+    a{
+        color: white;
+    }
+}
+.menudiv:hover {
+    background-color: white;
+    color: #D90368;
+    border-radius: 15px;
+    padding-right: 25px;
+    padding-left: 25px;
+
+    a{
+        color: #D90368;
+    }
+}
+.popdudas{
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #D90368;
+    color: white;
+    position: absolute;
+    top: 5px;
+    right: 3px;  
+    position: absolute;
+    margin-top: 2%;
+    right: 0px;
+    padding: 5px 20px 5px 20px;
+    border-radius: 15px 0px 0px 15px;
+}
+.popdudas:hover{
+    background-color: white;
+    color: #D90368;
+    border-radius: 15px 0px 0px 15px;
+}
+/*HASTA AQUI LLEGA EL MENU*/
+.division-encuesta{
+    display: flex;
+}
+.encuesta-separacion{
+    margin-top: 80px;
+    margin-left: 50px;
+}
+.seccion{
+    background-color: #541388;
+    color: white;
+    border-radius: 10px 10px 0px 0px;
+    height: 26px;
+    width: 200px;
+    padding: 10px 0px 0px 30px;
+    margin: 10px 30px 0px 0px;
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+
+}
+input{
+    background-color: #83BEC4;
+    border-radius: 0px 15px 15px 15px;
+    border: 0px;
+    height: 44px;
+    width: 444px;
+    padding: 5px;
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+}
+img{
+    object-fit: cover;
+    height: 828px;
+    width: 544px;
+}
+.button-division{
+    display: flex;
+    margin: 45px 10px 10px 10px;
+    padding: 5px;
+    text-align: center;
+    justify-content: center;
+}
+.botton1{
+    background-color: #E54F96;
+    border-radius: 15px;
+    border-color: #D90368;
+    border: 3px solid;
+    height: 50px;
+    width: 165px;
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    margin: 5px;
+    padding: 15px;
+}
+.botton2{
+    background-color: #53A5AE;
+    border-radius: 15px;
+    border-color: #087E8B;
+    border: 3px solid;
+    height: 50px;
+    width: 165px;
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    margin: 5px;
+    padding: 15px;
+
+}
+/*HOVER DE BOTONES*/
+.botton1:hover{
+    box-shadow: -2px -2px 0 2px black, 
+        inset 2px 2px 6px black;
+    translate: 2px 2px;
+}
+.botton2:hover{
+    box-shadow: -2px -2px 0 2px black, 
+        inset 2px 2px 6px black;
+    translate: 2px 2px;
+}
+/*HOVER DE BOTONES, USANDO EL SIGUIENTE EJEMPLO https://mx.pinterest.com/pin/1039768632734796898*/
+/*SACADO DE TUTORIAL*/
+input:invalid {
+  border: 2px solid #ff4d4d;
+  position: relative;
+}
+/*IDEA SACADA DEL SIGUIENTE ENLACE https://www.youtube.com/shorts/1Z5KChbgMDU*/

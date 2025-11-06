@@ -1,0 +1,445 @@
+/* CUERPO gral NO ME ACUERDO SI SE PONENLAS NOTAS ASÍ*/
+body{
+  margin: 0%;
+  padding: 0%;
+  background-color: #FFEAB8;
+}
+.col{
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.cole{
+  display: flex;
+  justify-content: center;
+  position: relative;
+  gap: 4%;
+  margin-bottom: 2%;
+}
+.estilo {
+  background-color: #FFD26B;
+}
+h1{font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+  color: #CA2916;
+}
+h2{font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+  color: #CA2916;
+}
+h3{font-family: "Space Mono", monospace;
+  font-style: normal;
+}
+p{font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: 200;
+  font-style: normal;
+  color: #6E160C;
+}
+.imga{
+  width: 140px;
+  height: 50px;
+}
+.lugar{
+  position: absolute;
+  left: 3%;
+  top: 10%;
+}
+.place{
+  position: absolute;
+  left: 15%;
+  top: 10%; 
+}
+.lin{
+  width: 10px;
+  height: 40px;
+  background-color: #CA2916;
+  position: absolute;
+  left: 49%;
+  right: 49%;
+  top: 20%; }
+/* CUERPO gral */
+/* botones */
+.topb{
+  color: #D60020;
+  padding: 2%;
+  border: 3px solid transparent;
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.topb:hover {
+  background-color: #FFD6DC;
+  color: #6E160C;
+}
+.topb:active {
+  background-color: #9cefff;
+  color: #6E160C;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+  transform: translateY(1px);
+}
+.topb.error {
+  background-color: #FFD26B;
+  color: #D60020;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+a:active, a{
+  text-decoration: none !important;
+  color: #CA2916;
+}
+a {
+  text-decoration: none !important;
+  color: #CA2916; 
+  transition: color 0.3s ease; 
+}
+a:hover {
+  color: #4B2E05; 
+}
+a:active {
+  color: #9C2E00; 
+}
+.botar{
+  width: 106px;
+  height: 32px;
+  background-color: #D60020;
+  color: #FFD26B;
+  border: none;
+  border-radius: 33px;
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  position: absolute;
+  top: 24px;
+  left: 85%;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+  transition: all 0.2s ease;
+}
+.botar:hover {
+  background-color: #FFD6DC;
+  color: #6E160C;
+}
+.botar:active {
+  background-color: #9cefff;
+  color: #6E160C;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+  transform: translateY(1px);
+}
+.botar.error {
+  background-color: #FFD26B;
+  color: #D60020;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+} 
+/* botones menu*/
+.ver{
+  width: 106px;
+  height: 32px;
+  background-color: #D60020;
+  color: #FFD26B;
+  border: none;
+  border-radius: 33px;
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  position: absolute;
+  top: 88%;
+  left: 26%;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+  transition: all 0.2s ease;
+}
+.ver:hover {
+  background-color: #F39F96;
+  color: #6E160C;
+}
+.ver:active {
+  background-color: #6dcadd;
+  color: #6E160C;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+  transform: translateY(1px);
+}
+.ver.error {
+  background-color: #FFD26B;
+  color: #D60020;
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+/* botones */
+/* cards */
+.scardblue{
+  width: 280px;
+  background-color: #BFE8F0;
+  border-radius: 20px;
+  height: 330px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.scardyellow{
+  width: 280px;
+  background-color: #FFD26B;
+  border-radius: 20px;
+  height: 330px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.scardpink{
+  width: 280px;
+  background-color: #FFD1D8;
+  border-radius: 20px;
+  height: 330px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.pripa{
+  background-image: url(../recursosimg/pon_a.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  height: 80%;
+  width: 100%;
+  position: relative;
+  transition: background-position 0.6s ease, filter 0.4s ease;
+}
+.pripb{
+  background-image: url(../recursosimg/pon_b.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  height: 80%;
+  width: 100%;
+  position: relative;
+  transition: background-position 0.6s ease, filter 0.4s ease;
+}
+.pripc{
+  background-image: url(../recursosimg/pon_c.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  height: 80%;
+  width: 100%;
+  position: relative;
+  transition: background-position 0.6s ease, filter 0.4s ease;
+}
+.pripd{
+  background-image: url(../recursosimg/pon_d.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  height: 80%;
+  width: 100%;
+  position: relative;
+  transition: background-position 0.6s ease, filter 0.4s ease;
+}
+.pripe{
+  background-image: url(../recursosimg/pon_f.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  height: 80%;
+  width: 100%;
+  position: relative;
+  transition: background-position 0.6s ease, filter 0.4s ease;
+}
+.pripf{
+  background-image: url(../recursosimg/pon_g.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  height: 80%;
+  width: 100%;
+  position: relative;
+  transition: background-position 0.6s ease, filter 0.4s ease;
+}
+.clase{
+  background-color: gold;
+  border-radius: 20px;
+  width: 90px;
+  font-family: "Space Mono", monospace;
+  font-weight: 200;
+  text-align: center;
+  padding-top: 5px;
+  position: absolute;
+  left: 63%;
+  top: 5%;
+  transition: all 0.4s ease;
+}
+.textocards{
+  position: absolute;
+  width: 190px;
+  top: 50%;
+  left: 13%;
+  text-align: justify;
+  color: #6E160C;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+}
+.titc{
+  background-color: rgba(255, 200, 0, 0.6);
+  color: #D60020;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: all 0.4s ease;
+}
+.tcard{
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  text-align: center;
+}
+/*animación creo*/
+.scardblue:hover .pripa {
+  height: 50%;
+  width: 100%;
+  background-size: cover;
+  filter: brightness(0.9);
+}
+.scardpink:hover .pripb {
+  height: 50%;
+  width: 100%;
+  background-size: cover;
+  filter: brightness(0.9);
+}
+.scardyellow:hover .pripc {
+  height: 50%;
+  width: 100%;
+  background-size: cover;
+  filter: brightness(0.9);
+}
+.scardyellow:hover .pripd {
+  height: 50%;
+  width: 100%;
+  background-size: cover;
+  filter: brightness(0.9);
+}
+.scardpink:hover .pripe {
+  height: 50%;
+  width: 100%;
+  background-size: cover;
+  filter: brightness(0.9);
+}
+.scardblue:hover .pripf {
+  height: 50%;
+  width: 100%;
+  background-size: cover;
+  filter: brightness(0.9);
+}
+.scardblue:hover .prip {
+  height: 50%;
+  width: 100%;
+  background-size: cover;
+  filter: brightness(0.9);
+}
+.scardblue:hover .textocards {
+  opacity: 1;
+  transform: translateY(0);
+}
+.scardblue:hover .titc,
+.scardblue:hover .clase {
+  opacity: 1;
+  transform: translateY(0);
+}
+.scardpink:hover .textocards {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scardpink:hover .titc,
+.scardpink:hover .clase {
+  opacity: 1;
+  transform: translateY(0);
+}
+.scardyellow:hover .textocards {
+  opacity: 1;
+  transform: translateY(0);
+}
+.scardyellow:hover .titc,
+.scardyellow:hover .clase {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* cards */
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.space-mono-bold {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+.space-mono-regular-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+.space-mono-bold-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+.plus-jakarta-sans-uniquifier{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: 200;
+  font-style: normal;
+}
+/* div raro de costado */
+.ad{
+    height: 330px;
+    width: 197px;
+    background-color: #F0B3B3;
+    position: relative;
+    text-align: center;
+}
+.spa{
+  margin-top: 2%;
+}
+.vert{
+    writing-mode: sideways-lr;
+    display: inline;
+    color: #6E160C;
+    word-spacing: 2px;
+    letter-spacing: 1.2px;
+    padding-top: 32%;
+}
+.ttitu{
+    width: 525px;
+    height: 73px;
+    background-color: #FFD26B;
+    color: #4B2E05;
+    text-align: center;
+    border-radius: 0px 102px 102px 0px;
+    margin-bottom: 2%;
+}
+.hsec{
+    padding-top: 3%;
+}
+.vertr{
+    writing-mode: sideways-lr;
+    display: inline;
+    color: #6E160C;
+    word-spacing: 2px;
+    letter-spacing: 1.2px;
+    padding-top: 51%;
+}
+.adr{
+    height: 330px;
+    width: 197px;
+    background-color: #FF7777;
+    position: relative;
+    text-align: center;
+}

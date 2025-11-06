@@ -1,0 +1,813 @@
+.menu{
+    display: flex;
+    margin-right: 100px;
+    margin-left: 100px;
+    border-radius: 20px;
+}
+.boton-menu{
+    font-family: "Assistant", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 14pt;
+    padding: 3%;
+    color: black;
+    text-decoration: none;
+    margin-bottom: 10%;
+    border: 2px solid transparent;
+    transition: color 0.2s ease-in;
+}
+
+
+.boton-interdiseño{
+    padding: 3%;
+    width: 77px; 
+    height: 97px;
+    transition: 0.3s all ease; /*importante hover*/
+}
+.boton-menu:hover{
+    border: 2px solid;
+    border-radius: 20px;
+    color: #FF0068;
+}
+
+.logo-uaa{
+    padding-top: 3%;
+    padding-right: 16%;
+}
+
+.boton-interdiseño:hover{    /*HOVER*/
+    content: url(./Imagenesinterdiseño/Intes\ diseño\ logo\ rosa.svg);
+    scale: 110%;
+}
+
+            /*Introduccion*/
+
+.div-inicio{
+    display: flex;
+}
+
+.div-textointro{
+    margin-left: 100px;
+    margin-right: 230px;
+}
+
+.subtitulo-style{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20pt;
+    padding-bottom: 10%;
+}
+
+.interdiseño-style{
+    font-family: "Alexandria", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 100pt;
+}
+
+
+.intro-style{       /*Texto corrido*/
+    font-family: "Assistant", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 14pt;
+}
+
+            /*Cards inicio*/
+
+
+.card-completo{
+    margin-right: 100px;
+    width: 296px;
+    height: 404px;
+    border: 1px solid;
+    border-radius: 20px;
+    background-color: white;
+    position: relative;
+    margin-top: 20%;
+}
+
+.card-completom{
+    margin-right: 100px;
+    width: 296px;
+    height: 404px;
+    border: 1px solid;
+    border-radius: 20px;
+    background-color: white;
+    position: relative;
+    margin-top: 20%;
+}
+
+.card-completocon{
+    margin-right: 100px;
+    width: 296px;
+    height: 423px;
+    border: 1px solid;
+    border-radius: 20px;
+    background-color: white;
+    position: relative;
+    margin-top: 20%;
+}
+
+.card-completocona{
+    margin-right: 100px;
+    width: 296px;
+    height: 423px;
+    border: 1px solid;
+    border-radius: 20px;
+    background-color: white;
+    position: relative;
+    margin-top: 20%;
+}
+
+.card-completocont{
+    margin-right: 100px;
+    width: 296px;
+    height: 423px;
+    border: 1px solid;
+    border-radius: 20px;
+    background-color: white;
+    position: relative;
+    margin-top: 20%;
+}
+
+.chip-taller{ /*Formato chip*/
+    position: absolute;
+    background-color: #FFE6EF;
+    left: 68%;
+    top: 45%;
+    width: 26%;
+    height: 5%;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 12pt;
+    border-radius: 20px;
+}
+
+.chip-conferencia{
+    position: absolute;
+    background-color: #FFE6EF;
+    left: 54%;
+    top: 43%;
+    width: 39%;
+    height: 5%;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 12pt;
+    border-radius: 20px;
+}
+
+.titulo-card{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 14pt;
+    padding-left: 9%;
+}
+
+.frase-card{
+    font-family: "Assistant", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 12pt;
+    padding-left: 9%;
+    padding-right: 7%;
+}
+
+.buton-car{
+    position: absolute;
+    top: 88%;
+    left: 82%;
+    text-decoration: none;
+    transition: 0.5s all ease-out;
+}
+.buton-carcon{
+    position: absolute;
+    top: 90%;
+    left: 82%;
+    text-decoration: none;
+    transition: 0.5s all ease-out;
+}
+.buton-car:hover{
+    content: url(./Imagenesinterdiseño/botoncardshover.png);
+    scale: 120%;
+}
+.buton-car:active{
+    content: url(./Imagenesinterdiseño/botoncardsactive.png);
+}
+
+.subtitulo-card{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 11pt;
+    padding-left: 9%;
+}
+
+    /*Clases cambio de imagen*/
+
+.cotidiano{
+    background-image:url(./Imagenesinterdiseño/amarillo\ talleres.png);
+    /*Tamaño imagnes no cambiar*/
+    background-repeat: no-repeat; 
+    background-size: cover;
+    border-radius: 20px;
+    width: 296px;
+    height: 238px;
+    transition: background-image 0.3s ease-in;
+}
+
+.card-completo:hover .cotidiano{
+    background-image: url(./Imagenesinterdiseño/Diseñando\ lo\ cotidiano.jpg);
+}
+
+.arteciencia{
+    background-image:url(./Imagenesinterdiseño/naranja\ conferencia.png);
+    /*Tamaño imagnes no cambiar*/
+    background-repeat: no-repeat; 
+    background-size: cover;
+    border-radius: 20px;
+    width: 296px;
+    height: 238px;
+    transition: background-image 0.3s ease-in;
+}
+.card-completocona:hover .arteciencia{
+    background-image: url(./Imagenesinterdiseño/arte\ y\ ciencia.jpg);
+}
+
+.tendencias{
+    background-image:url(./Imagenesinterdiseño/azulb\ conferencia.png);
+    /*Tamaño imagnes no cambiar*/
+    background-repeat: no-repeat; 
+    background-size: cover;
+    border-radius: 20px;
+    width: 296px;
+    height: 238px;
+    transition: background-image 0.3s ease-in;
+}
+.card-completocont:hover .tendencias{
+    background-image: url(./Imagenesinterdiseño/tendencias.jpg);
+}
+.materiales{
+    background-image:url(./Imagenesinterdiseño/verde\ taller.png);
+    /*Tamaño imagnes no cambiar*/
+    background-repeat: no-repeat; 
+    background-size: cover;
+    border-radius: 20px;
+    width: 296px;
+    height: 238px;
+    transition: background-image 0.3s ease-in;
+}
+.card-completom:hover .materiales{
+    background-image: url(./Imagenesinterdiseño/materiales.jpg);
+}
+
+/*talleres*/
+
+.colorsitos{
+    background-image: url(./Imagenesinterdiseño/colorsitos.png);
+    width: 1512px;
+    height: 534px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.talleres-style{
+    font-family: "Alexandria", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 80pt;
+}
+
+.subtitulo-centrado{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20pt;
+    padding-bottom: 2%;
+    text-align: center;
+}
+
+.intro-talleres{
+    font-family: "Assistant", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 16pt;
+    text-align: center;
+    margin-left:24%;
+    margin-right:24%;
+    margin-bottom: 5%;
+}
+            /*Cards talleres*/
+
+.div-gris{
+    background-color:#D9D9D9;
+    margin-left: 265px;
+    margin-right: 265px;
+    margin-bottom: 5%;
+    margin-top: 5%;
+    padding: 2px;
+}
+
+.divseparacion{
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    margin-top: 3%;
+    margin-bottom: 3%;
+}
+
+.divcompleto-cards{
+    position: relative;
+    width: 282px;
+    height:444px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+
+.boton-cards{
+    position: absolute;
+    top:91%;
+    left:82%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.boton-cards:hover{
+    content: url(./Imagenesinterdiseño/botoncardshover.png);
+    scale: 120%;
+}
+.boton-cards:active{
+    content: url(./Imagenesinterdiseño/botoncardsactive.png);
+}
+
+.divcompleto-cards:hover{
+    scale: 105%;
+}
+.divcompleto-cards:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-cards:hover .morado{
+    background-image: url(./Imagenesinterdiseño/desing\ thinking.jpg);
+}
+
+.morado{
+    background-image: url(./Imagenesinterdiseño/Talleresmorado.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+
+.chip-gratuito{
+    position: absolute;
+    background-color: #FFE6EF;
+    left: 54%;
+    top: 43%;
+    width: 39%;
+    height: 5%;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 12pt;
+    border-radius: 20px;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+                                            /*Divcard*/
+.rosa{
+    background-image: url(./Imagenesinterdiseño/Tallerrosa.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-rosa{
+    position: relative;
+    width: 282px;
+    height:444px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-rosa:hover{
+    scale: 105%;
+}
+.divcompleto-rosa:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-rosa:hover .rosa{
+    background-image: url(./Imagenesinterdiseño/diseño\ y\ arte.jpg);
+}
+
+.naranja{
+    background-image: url(./Imagenesinterdiseño/Talleresnaranja.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-naranja{
+    position: relative;
+    width: 282px;
+    height:444px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-naranja:hover{
+    scale: 105%;
+}
+.divcompleto-naranja:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-naranja:hover .naranja{
+    background-image: url(./Imagenesinterdiseño/mindfulness.jpg);
+}
+
+.amarillo{
+    background-image: url(./Imagenesinterdiseño/Talleresamarillo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-amarillo{
+    position: relative;
+    width: 282px;
+    height:444px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-amarillo:hover{
+    scale: 105%;
+}
+.divcompleto-amarillo:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-amarillo:hover .amarillo{
+    background-image: url(./Imagenesinterdiseño/Diseñando\ lo\ cotidiano.jpg);
+}
+
+.azul{
+    background-image: url(./Imagenesinterdiseño/Tallersazul.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-azul{
+    position: relative;
+    width: 282px;
+    height:444px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-azul:hover{
+    scale: 105%;
+}
+.divcompleto-azul:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-azul:hover .azul{
+    background-image: url(./Imagenesinterdiseño/ilustración.jpg);
+}
+
+.verde{
+    background-image: url(./Imagenesinterdiseño/Talleresverde.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-verde{
+    position: relative;
+    width: 282px;
+    height:444px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-verde:hover{
+    scale: 105%;
+}
+.divcompleto-verde:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-verde:hover .verde{
+    background-image: url(./Imagenesinterdiseño/materiales.jpg);
+}
+
+/*REGISTRO*/
+
+.columnas{
+    display: flex;
+    margin-bottom: 5%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    margin-left: 250px;
+}
+
+.tituloreg{
+    border: 2px solid;
+    border-radius: 30px;
+    width: 189px;
+    height: 700px;
+    writing-mode: vertical-lr;
+    text-orientation: mixed;
+    padding-top: 2%;
+}
+
+.titulo-style{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30pt;
+}
+
+.span-reg{
+    font-family: "Alexandria", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 60pt;
+}
+
+.zonagris{
+    background-color: #D9D9D9;
+    border-radius: 30px;
+    height: 700px;
+    padding-top: 3%;
+    padding-left: 3%;
+    padding-right: 6%;
+    position: relative;
+}
+
+.label-style{
+    font-family: "Assistant", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 14pt;
+}
+.input-style{
+    border-radius:10px;
+    background-color: white;
+    border: 0px;
+    margin-bottom: 14%;
+    width: 295px;
+    height: 30px;
+    padding-bottom: 2%;
+    font-family: "Assistant", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 14pt;
+}
+
+select{
+    font-family: "Assistant", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 14pt;
+    background-color: white;
+    height: 30px;
+    width: 300px;
+    border: 0px;
+    border-radius: 10px;
+}
+
+.imagenreg{
+    height: 500px;
+    opacity: 10%;
+    margin-left: 5%;
+}
+
+.boton-enviar{
+    font-family: "Alexandria", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 13pt;
+    background-color: #FF0068;
+    color: white;
+    height: 48px;
+    width: 119px;
+    border: 0px;
+    border-radius: 30px;
+    position: absolute;
+    top: 88%;
+    left: 46%;
+    transition: background-color width 0.5s ease-out;
+}
+.boton-enviar:hover{
+    background-color: #FF7FB3;
+    width: 140px;
+}
+.boton-enviar:active{
+    background-color: #FFE6F0;
+    width: 140px;
+}
+
+.boton-cancelar{
+    position: absolute;
+    top: 88%;
+    left: 81%;
+    text-decoration: none;
+    background-color: transparent;
+    border: 0px;
+    transition: all 0.3s ease-out;
+}
+.boton-cancelar:hover{
+    scale: 125%;
+    content: url(./Imagenesinterdiseño/botoncancelarhover.png);
+}
+.boton-cancelar:active{
+    content: url(./Imagenesinterdiseño/botoncancelaractive.png);
+}
+
+/*CONFERENCIAS*/
+
+.azulcielo{
+    background-image: url(./Imagenesinterdiseño/conferenciasazulcielito.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-azulcielo{
+    position: relative;
+    width: 282px;
+    height:492px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-azulcielo:hover{
+    scale: 105%;
+}
+.divcompleto-azulcielo:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-azulcielo:hover .azulcielo{
+    background-image: url(./Imagenesinterdiseño/tendencias.jpg);
+}
+
+
+.anaranjado{
+    background-image: url(./Imagenesinterdiseño/Conferenciaanaranjado.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-anaranjado{
+    position: relative;
+    width: 282px;
+    height:492px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-anaranjado:hover{
+    scale: 105%;
+}
+.divcompleto-anaranjado:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-anaranjado:hover .anaranjado{
+    background-image: url(./Imagenesinterdiseño/arte\ y\ ciencia.jpg);
+}
+
+.rojo{
+    background-image: url(./Imagenesinterdiseño/Conferenciasrojo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-rojo{
+    position: relative;
+    width: 282px;
+    height:492px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-rojo:hover{
+    scale: 105%;
+}
+.divcompleto-rojo:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-rojo:hover .rojo{
+    background-image: url(./Imagenesinterdiseño/cliente.jpg);
+}
+
+.moradoso{
+    background-image: url(./Imagenesinterdiseño/Conferenciamoradoso.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-moradoso{
+    position: relative;
+    width: 282px;
+    height:492px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-moradoso:hover{
+    scale: 105%;
+}
+.divcompleto-moradoso:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-moradoso:hover .moradoso{
+    background-image: url(./Imagenesinterdiseño/meximalismo.jpg);
+}
+
+.rosita{
+    background-image: url(./Imagenesinterdiseño/Conferenciarosita.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-rosita{
+    position: relative;
+    width: 282px;
+    height:492px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-rosita:hover{
+    scale: 105%;
+}
+.divcompleto-rosita:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-rosita:hover .rosita{
+    background-image: url(./Imagenesinterdiseño/david\ car.jpg);
+}
+
+.verdesoto{
+    background-image: url(./Imagenesinterdiseño/conferenciaverdesoto.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 280px;
+    height: 275px;
+    transition: background-image 0.3s ease-in;
+}
+.divcompleto-verdesoto{
+    position: relative;
+    width: 282px;
+    height:492px;
+    background-color: white;
+    transition: scale 0.5s ease-in;
+}
+.divcompleto-verdesoto:hover{
+    scale: 105%;
+}
+.divcompleto-verdesoto:hover .chip-gratuito{
+    opacity: 1;
+}
+.divcompleto-verdesoto:hover .verdesoto{
+    background-image: url(./Imagenesinterdiseño/estudiar\ diseño.jpg);
+}
+
+
+
+
+
+
+
+
+

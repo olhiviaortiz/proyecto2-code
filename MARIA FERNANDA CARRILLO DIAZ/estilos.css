@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+header {
+  background: linear-gradient(#FFA82E, #F39B18);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  color: #0D1C4C;
+}
+
+/* BOTONES */
+.btn-primary {
+  background: #0D1C4C;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.btn-sec {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 2px solid #0D1C4C;
+  color: #0D1C4C;
+  text-decoration: none;
+  background: white;
+}
+
+/* HOME */
+.hero {
+  display: flex;
+  padding: 60px;
+  align-items: center;
+}
+
+.hero img {
+  width: 400px;
+  border-radius: 15px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  color: #0D1C4C;
+}
+
+/* SECCIONES TARJETAS */
+.section {
+  padding: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #e6eefc;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card p {
+  font-weight: bold;
+  margin: 10px 0;
+}
